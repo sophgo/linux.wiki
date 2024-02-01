@@ -1,1 +1,55 @@
-Welcome to the linux wiki!
+Welcome to the Sophgo linux wiki!
+
+
+# Upstream Status
+
+Note: "Patch Submitted Date" and "Link" refer to the time when the latest patchset was submitted and the corresponding mailist link.
+
+## Milk-V Duo family
+
+| Component      | Patch Submitted Date | Status       | Link     | In mainline since version x |
+|----------------|----------------------|--------------|----------|-----------------------------|
+| Minimal        | Oct/6/2023           | Accepted     | [v2][4]  | 6.7                         |
+| Clock          | Jan/14/2024          | Under Review | [v6][5]  | N/A                         |
+| Reset          | Nov/13/2023          | Under Review | [v1][6]  | N/A                         |
+| eFuse          | Nov/19/2023          | Under Review | [v1][7]  | N/A                         |
+| RTC            | Jan/22/2024          | Under Review | [v7][8]  | N/A                         |
+| Timer          | Jan/25/2024          | Under Review | [v2][9]  | N/A                         |
+| Watchdog       | Jan/25/2024          | Under Review | [v2][10] | N/A                         |
+| PinCtrl        | Nov/13/2024          | Under Review | [v1][11] | N/A                         |
+| SPI & I2C      | Jan/29/2024          | Under Review | [v1][12] | N/A                         |
+
+
+## Milk-V Pioneer
+
+| Component      | Patch Submitted Date | Status       | Link     | In mainline since version x |
+|----------------|----------------------|--------------|----------|-----------------------------|
+| Minimal        | Oct/7/2023           | Accepted     | [v5][1]  | 6.7                         |
+| Clock          | Jan/16/2024          | Under Review | [v8][2]  | N/A                         |
+| Reset          | Jan/30/2024          | Under Review | [v3][3]  | N/A                         |
+| PinMux         | N/A                  | Not Started  |          | N/A                         |
+| GPIO           | N/A                  | Not Started  |          | N/A                         |
+| MMC            | N/A                  | Not Started  |          | N/A                         |
+| I2C            | N/A                  | Not Started  |          | N/A                         |
+| PWM            | N/A                  | Not Started  |          | N/A                         |
+| MCU            | N/A                  | Not Started  |          | N/A                         |
+| Thermal Control| N/A                  | Not Started  |          | N/A                         |
+| MTD            | N/A                  | Not Started  |          | N/A                         |
+| Network        | N/A                  | Not Started  |          | N/A                         |
+| PCIe           | N/A                  | Not Started  |          | N/A                         |
+| System Poweroff| N/A                  | Not Started  |          | N/A                         |
+
+
+
+[1]:https://lore.kernel.org/linux-riscv/cover.1696663037.git.unicorn_wang@outlook.com/
+[2]:https://lore.kernel.org/linux-riscv/cover.1705388518.git.unicorn_wang@outlook.com/
+[3]:https://lore.kernel.org/linux-riscv/cover.1706577450.git.unicorn_wang@outlook.com/
+[4]:https://lore.kernel.org/linux-riscv/20231006121449.721-1-jszhang@kernel.org/
+[5]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953C774D41EDF1EADB6EC18BB6D2@IA1PR20MB4953.namprd20.prod.outlook.com/
+[6]:https://lore.kernel.org/linux-riscv/20231113005503.2423-1-jszhang@kernel.org/
+[7]:https://lore.kernel.org/linux-riscv/20231119131332.999-1-jszhang@kernel.org/
+[8]:https://lore.kernel.org/linux-riscv/20240122080500.2621-1-qiujingbao.dlmu@gmail.com/
+[9]:https://lore.kernel.org/linux-riscv/DM6PR20MB23167ABF18C1F004A5710D4FAB7A2@DM6PR20MB2316.namprd20.prod.outlook.com/
+[10]:https://lore.kernel.org/linux-riscv/DM6PR20MB2316366FC9ADCBC7B6E9C289AB7A2@DM6PR20MB2316.namprd20.prod.outlook.com/
+[11]:https://lore.kernel.org/linux-riscv/20231113005702.2467-1-jszhang@kernel.org/
+[12]:https://lore.kernel.org/linux-riscv/IA1PR20MB49533BACE8D47590C1C341D2BB7E2@IA1PR20MB4953.namprd20.prod.outlook.com/

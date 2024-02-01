@@ -3,7 +3,7 @@ Welcome to the Sophgo linux wiki!
 
 # Upstream Status
 
-Note: "Patch Submitted Date" and "Link" refer to the time when the latest patchset was submitted and the corresponding mailist link.
+Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the latest patchset was submitted and the corresponding mailist link.
 
 ## Milk-V Duo family
 
@@ -20,7 +20,7 @@ Note: "Patch Submitted Date" and "Link" refer to the time when the latest patchs
 | SPI & I2C      | Jan/29/2024          | Under Review | [v1][12] | N/A                         |
 
 
-## Milk-V Pioneer
+## Milk-V Pioneer (SG2042)
 
 | Component      | Patch Submitted Date | Status       | Link     | In mainline since version x |
 |----------------|----------------------|--------------|----------|-----------------------------|

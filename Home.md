@@ -26,7 +26,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 | Component      | Patch Submitted Date | Status       | Link     | In mainline since version x |
 |----------------|----------------------|--------------|----------|-----------------------------|
 | Minimal        | Oct/7/2023           | Accepted     | [v5][1]  | 6.7                         |
-| Clock          | Jan/16/2024          | Under Review | [v8][2]  | N/A                         |
+| Clock          | Feb/2/2024           | Under Review | [v9][2]  | N/A                         |
 | Reset          | Jan/30/2024          | Under Review | [v3][3]  | N/A                         |
 | PinMux         | N/A                  | Not Started  |          | N/A                         |
 | GPIO           | N/A                  | Not Started  |          | N/A                         |
@@ -43,7 +43,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 
 
 [1]:https://lore.kernel.org/linux-riscv/cover.1696663037.git.unicorn_wang@outlook.com/
-[2]:https://lore.kernel.org/linux-riscv/cover.1705388518.git.unicorn_wang@outlook.com/
+[2]:https://lore.kernel.org/linux-riscv/cover.1706854074.git.unicorn_wang@outlook.com/
 [3]:https://lore.kernel.org/linux-riscv/cover.1706577450.git.unicorn_wang@outlook.com/
 [4]:https://lore.kernel.org/linux-riscv/20231006121449.721-1-jszhang@kernel.org/
 [5]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953C774D41EDF1EADB6EC18BB6D2@IA1PR20MB4953.namprd20.prod.outlook.com/

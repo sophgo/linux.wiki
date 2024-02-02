@@ -1,5 +1,6 @@
 Welcome to the Sophgo linux wiki!
 
+If you find any information that needs to be updated, please contact: Chen Wang <unicorn_wang@outlook.com>
 
 # Upstream Status
 

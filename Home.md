@@ -11,7 +11,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 | Component      | Patch Submitted Date | Status       | Link     | In mainline since version x |
 |----------------|----------------------|--------------|----------|-----------------------------|
 | Minimal        | Oct/6/2023           | Accepted     | [v2][4]  | 6.7                         |
-| Clock          | Jan/14/2024          | Under Review | [v6][5]  | N/A                         |
+| Clock          | Feb/13/2024          | Under Review | [v8][5]  | N/A                         |
 | Reset          | Nov/13/2023          | Under Review | [v1][6]  | N/A                         |
 | eFuse          | Nov/19/2023          | Under Review | [v1][7]  | N/A                         |
 | RTC            | Jan/22/2024          | Under Review | [v7][8]  | N/A                         |
@@ -19,7 +19,10 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 | Watchdog       | Jan/25/2024          | Under Review | [v2][10] | N/A                         |
 | PinCtrl        | Nov/13/2024          | Under Review | [v1][11] | N/A                         |
 | SPI & I2C      | Feb/8/2024           | Under Review | [v2][12] | N/A                         |
-| PWM            | Feb/7/2024           | Under Review | [v1][13] | N/A                         |
+| PWM            | Feb/12/2024          | Under Review | [v2][13] | N/A                         |
+| SysCtrl        | Feb/14/2024          | Under Review | [v3][17] | N/A                         |
+| MMC(driver)    | Feb/17/2024          | Under Review | [v1][18] | N/A                         |
+| MMC(DTS)       | Feb/17/2024          | Under Review | [RFC][19]| N/A                         |
 
 ## Milk-V Pioneer (SG2042)
 
@@ -54,7 +57,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 [2]:https://lore.kernel.org/linux-riscv/cover.1706854074.git.unicorn_wang@outlook.com/
 [3]:https://lore.kernel.org/linux-riscv/cover.1706577450.git.unicorn_wang@outlook.com/
 [4]:https://lore.kernel.org/linux-riscv/20231006121449.721-1-jszhang@kernel.org/
-[5]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953C774D41EDF1EADB6EC18BB6D2@IA1PR20MB4953.namprd20.prod.outlook.com/
+[5]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953366482FEBFC5E7F6F34BBB4F2@IA1PR20MB4953.namprd20.prod.outlook.com/
 [6]:https://lore.kernel.org/linux-riscv/20231113005503.2423-1-jszhang@kernel.org/
 [7]:https://lore.kernel.org/linux-riscv/20231119131332.999-1-jszhang@kernel.org/
 [8]:https://lore.kernel.org/linux-riscv/20240122080500.2621-1-qiujingbao.dlmu@gmail.com/
@@ -62,7 +65,10 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 [10]:https://lore.kernel.org/linux-riscv/DM6PR20MB2316366FC9ADCBC7B6E9C289AB7A2@DM6PR20MB2316.namprd20.prod.outlook.com/
 [11]:https://lore.kernel.org/linux-riscv/20231113005702.2467-1-jszhang@kernel.org/
 [12]:https://lore.kernel.org/linux-riscv/IA1PR20MB49539A9C5F5CFF6644ED2C2ABB442@IA1PR20MB4953.namprd20.prod.outlook.com/
-[13]:https://lore.kernel.org/linux-riscv/20240207055856.672184-1-qiujingbao.dlmu@gmail.com/
+[13]:https://lore.kernel.org/linux-riscv/20240212121729.1086718-1-qiujingbao.dlmu@gmail.com/
 [14]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953B158F6F575840F3D4267BB7D2@IA1PR20MB4953.namprd20.prod.outlook.com/
 [15]:https://lore.kernel.org/linux-riscv/20231024-maternity-slang-fd3dcfb211c0@spud/
 [16]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953C912FC58C0D248976564BB86A@IA1PR20MB4953.namprd20.prod.outlook.com/
+[17]:https://lore.kernel.org/linux-riscv/PH7PR20MB4962F822A64CB127911978AABB4E2@PH7PR20MB4962.namprd20.prod.outlook.com/
+[18]:https://lore.kernel.org/linux-riscv/20240217144202.3808-1-jszhang@kernel.org/
+[19]:https://lore.kernel.org/linux-riscv/20240217144826.3944-1-jszhang@kernel.org/

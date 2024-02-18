@@ -26,22 +26,22 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 
 ## Milk-V Pioneer (SG2042)
 
-| Component      | Patch Submitted Date | Status       | Link     | In mainline since version x |
-|----------------|----------------------|--------------|----------|-----------------------------|
-| Minimal        | Oct/7/2023           | Accepted     | [v5][p1] | 6.7                         |
-| Clock          | Feb/2/2024           | Under Review | [v9][p2] | N/A                         |
-| Reset          | Jan/30/2024          | Under Review | [v3][p3] | N/A                         |
-| PinMux         | N/A                  | Not Started  |          | N/A                         |
-| GPIO           | N/A                  | Not Started  |          | N/A                         |
-| MMC            | N/A                  | Not Started  |          | N/A                         |
-| I2C            | N/A                  | Not Started  |          | N/A                         |
-| PWM            | N/A                  | Not Started  |          | N/A                         |
-| MCU            | N/A                  | Not Started  |          | N/A                         |
-| Thermal Control| N/A                  | Not Started  |          | N/A                         |
-| MTD            | N/A                  | Not Started  |          | N/A                         |
-| Network        | N/A                  | Not Started  |          | N/A                         |
-| PCIe           | N/A                  | Not Started  |          | N/A                         |
-| System Poweroff| N/A                  | Not Started  |          | N/A                         |
+| Component      | Patch Submitted Date | Status       | Link      | In mainline since version x |
+|----------------|----------------------|--------------|-----------|-----------------------------|
+| Minimal        | Oct/7/2023           | Accepted     | [v5][p1]  | 6.7                         |
+| Clock          | Feb/2/2024           | Under Review | [v10][p2] | N/A                         |
+| Reset          | Jan/30/2024          | Under Review | [v3][p3]  | N/A                         |
+| PinMux         | N/A                  | Not Started  |           | N/A                         |
+| GPIO           | N/A                  | Not Started  |           | N/A                         |
+| MMC            | N/A                  | Not Started  |           | N/A                         |
+| I2C            | N/A                  | Not Started  |           | N/A                         |
+| PWM            | N/A                  | Not Started  |           | N/A                         |
+| MCU            | N/A                  | Not Started  |           | N/A                         |
+| Thermal Control| N/A                  | Not Started  |           | N/A                         |
+| MTD            | N/A                  | Not Started  |           | N/A                         |
+| Network        | N/A                  | Not Started  |           | N/A                         |
+| PCIe           | N/A                  | Not Started  |           | N/A                         |
+| System Poweroff| N/A                  | Not Started  |           | N/A                         |
 
 
 ## Misc
@@ -54,7 +54,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 
 
 [p1]:https://lore.kernel.org/linux-riscv/cover.1696663037.git.unicorn_wang@outlook.com/
-[p2]:https://lore.kernel.org/linux-riscv/cover.1706854074.git.unicorn_wang@outlook.com/
+[p2]:https://lore.kernel.org/linux-riscv/cover.1708223519.git.unicorn_wang@outlook.com/
 [p3]:https://lore.kernel.org/linux-riscv/cover.1706577450.git.unicorn_wang@outlook.com/
 
 [d1]:https://lore.kernel.org/linux-riscv/20231006121449.721-1-jszhang@kernel.org/

@@ -17,7 +17,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 | RTC            | Jan/22/2024          | Under Review | [v7][d5]   | N/A                         |
 | Timer          | Jan/25/2024          | Under Review | [v2][d6]   | N/A                         |
 | Watchdog       | Jan/25/2024          | Under Review | [v2][d7]   | N/A                         |
-| PinCtrl        | Nov/13/2024          | Under Review | [v1][d8]   | N/A                         |
+| PinCtrl        | Nov/13/2023          | Under Review | [v1][d8]   | N/A                         |
 | SPI & I2C      | Feb/8/2024           | Under Review | [v2][d9]   | N/A                         |
 | PWM            | Feb/12/2024          | Under Review | [v2][d10]  | N/A                         |
 | SysCtrl        | Feb/14/2024          | Under Review | [v3][d11]  | N/A                         |

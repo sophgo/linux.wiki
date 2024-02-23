@@ -1,6 +1,8 @@
 Welcome to the Sophgo linux wiki!
 
-If you find any information that needs to be updated, please contact: Chen Wang <unicorn_wang@outlook.com>
+**This wiki will collect activities related to Linux upstream for Sophgo products.**
+
+If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
 # Upstream Status
 

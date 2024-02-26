@@ -13,6 +13,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 | Component      | Patch Submitted Date | Status       | Link       | In mainline since version x |
 |----------------|----------------------|--------------|------------|-----------------------------|
 | Minimal        | Oct/6/2023           | Accepted     | [v2][d1]   | 6.7                         |
+| GPIO           | Oct/19/2023          | Accepted     | [v4][d14]  | 6.8
 | Clock          | Feb/13/2024          | Under Review | [v8][d2]   | N/A                         |
 | Reset          | Nov/13/2023          | Under Review | [v1][d3]   | N/A                         |
 | eFuse          | Nov/19/2023          | Under Review | [v1][d4]   | N/A                         |
@@ -21,10 +22,11 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 | Watchdog       | Jan/25/2024          | Under Review | [v2][d7]   | N/A                         |
 | PinCtrl        | Nov/13/2023          | Under Review | [v1][d8]   | N/A                         |
 | SPI & I2C      | Feb/8/2024           | Under Review | [v2][d9]   | N/A                         |
-| PWM            | Feb/12/2024          | Under Review | [v2][d10]  | N/A                         |
+| PWM            | Feb/23/2024          | Under Review | [v3][d10]  | N/A                         |
 | SysCtrl        | Feb/14/2024          | Under Review | [v3][d11]  | N/A                         |
 | MMC(driver)    | Feb/17/2024          | Under Review | [v1][d12]  | N/A                         |
 | MMC(DTS)       | Feb/17/2024          | Under Review | [RFC][d13] | N/A                         |
+| DMA            | Feb/20/2024          | Under Review | [v2][d15]  | N/A                         |
 
 ## Milk-V Pioneer (SG2042)
 
@@ -68,10 +70,12 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 [d7]:https://lore.kernel.org/linux-riscv/DM6PR20MB2316366FC9ADCBC7B6E9C289AB7A2@DM6PR20MB2316.namprd20.prod.outlook.com/
 [d8]:https://lore.kernel.org/linux-riscv/20231113005702.2467-1-jszhang@kernel.org/
 [d9]:https://lore.kernel.org/linux-riscv/IA1PR20MB49539A9C5F5CFF6644ED2C2ABB442@IA1PR20MB4953.namprd20.prod.outlook.com/
-[d10]:https://lore.kernel.org/linux-riscv/20240212121729.1086718-1-qiujingbao.dlmu@gmail.com/
+[d10]:https://lore.kernel.org/linux-riscv/20240223082014.109385-1-qiujingbao.dlmu@gmail.com/
 [d11]:https://lore.kernel.org/linux-riscv/PH7PR20MB4962F822A64CB127911978AABB4E2@PH7PR20MB4962.namprd20.prod.outlook.com/
 [d12]:https://lore.kernel.org/linux-riscv/20240217144202.3808-1-jszhang@kernel.org/
 [d13]:https://lore.kernel.org/linux-riscv/20240217144826.3944-1-jszhang@kernel.org/
+[d14]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953C1E5F9EAA3699EA1D3DDBBD5A@IA1PR20MB4953.namprd20.prod.outlook.com/
+[d15]:https://lore.kernel.org/lkml/PH7PR20MB49624AFE44E26F26490DC827BB502@PH7PR20MB4962.namprd20.prod.outlook.com/
 
 [m1]:https://lore.kernel.org/linux-riscv/20231024-maternity-slang-fd3dcfb211c0@spud/
 [m2]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953C912FC58C0D248976564BB86A@IA1PR20MB4953.namprd20.prod.outlook.com/

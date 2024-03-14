@@ -52,9 +52,9 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 
 | Component      | Patch Submitted Date | Status       | Link     | In mainline since version x |
 |----------------|----------------------|--------------|----------|-----------------------------|
-| N/A            | Oct/24/2023          | Under Review | [v1][m1] | 6.7                         |
+| N/A            | Oct/24/2023          | Accepted     | [v1][m1] | 6.7                         |
 | N/A            | Dec/4/2023           | Accepted     | [v5][m2] | 6.8                         |
-| N/A            | Jan/30/2024          | Under Review | [v2][m3] | N/A                         |
+| N/A            | Jan/30/2024          | Accepted     | [v2][m3] | 6.9                         |
 
 
 [p1]:https://lore.kernel.org/linux-riscv/cover.1696663037.git.unicorn_wang@outlook.com/

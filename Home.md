@@ -26,7 +26,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 | SysCtrl        | Feb/14/2024          | Under Review | [v3][d11]  | N/A                         |
 | MMC(driver)    | Feb/17/2024          | Accepted     | [v1][d12]  | 6.9                         |
 | MMC(DTS)       | Feb/17/2024          | Under Review | [RFC][d13] | N/A                         |
-| DMA            | Feb/20/2024          | Under Review | [v2][d15]  | N/A                         |
+| DMA            | Feb/20/2024          | Under Review | [v5][d15]  | N/A                         |
 
 ## Milk-V Pioneer (SG2042)
 
@@ -75,7 +75,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 [d12]:https://lore.kernel.org/linux-riscv/20240217144202.3808-1-jszhang@kernel.org/
 [d13]:https://lore.kernel.org/linux-riscv/20240217144826.3944-1-jszhang@kernel.org/
 [d14]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953C1E5F9EAA3699EA1D3DDBBD5A@IA1PR20MB4953.namprd20.prod.outlook.com/
-[d15]:https://lore.kernel.org/lkml/PH7PR20MB49624AFE44E26F26490DC827BB502@PH7PR20MB4962.namprd20.prod.outlook.com/
+[d15]:https://lore.kernel.org/all/IA1PR20MB49534FCC5AC11EDB3D74CE0CBB352@IA1PR20MB4953.namprd20.prod.outlook.com/
 
 [m1]:https://lore.kernel.org/linux-riscv/20231024-maternity-slang-fd3dcfb211c0@spud/
 [m2]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953C912FC58C0D248976564BB86A@IA1PR20MB4953.namprd20.prod.outlook.com/

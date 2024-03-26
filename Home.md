@@ -75,7 +75,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 [d12]:https://lore.kernel.org/linux-riscv/20240217144202.3808-1-jszhang@kernel.org/
 [d13]:https://lore.kernel.org/linux-riscv/20240217144826.3944-1-jszhang@kernel.org/
 [d14]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953C1E5F9EAA3699EA1D3DDBBD5A@IA1PR20MB4953.namprd20.prod.outlook.com/
-[d15]:https://lore.kernel.org/all/IA1PR20MB49534FCC5AC11EDB3D74CE0CBB352@IA1PR20MB4953.namprd20.prod.outlook.com/
+[d15]:https://lore.kernel.org/all/IA1PR20MB4953B500D7451964EE37DA4CBB352@IA1PR20MB4953.namprd20.prod.outlook.com/
 
 [m1]:https://lore.kernel.org/linux-riscv/20231024-maternity-slang-fd3dcfb211c0@spud/
 [m2]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953C912FC58C0D248976564BB86A@IA1PR20MB4953.namprd20.prod.outlook.com/

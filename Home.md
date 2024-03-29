@@ -25,15 +25,16 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 | PWM            | Mar/14/2024          | Under Review | [v5][d10]  | N/A                         |
 | SysCtrl        | Feb/14/2024          | Under Review | [v3][d11]  | N/A                         |
 | MMC(driver)    | Feb/17/2024          | Accepted     | [v1][d12]  | 6.9                         |
-| MMC(DTS)       | Feb/17/2024          | Under Review | [RFC][d13] | N/A                         |
-| DMA            | Feb/20/2024          | Under Review | [v5][d15]  | N/A                         |
+| MMC(DTS)       | Feb/17/2024          | Accepted     | [RFC][d13] | N/A                         |
+| DMA            | Mar/29/2024          | Under Review | [v6][d15]  | N/A                         |
+| USB            | Mar/26/2024          | Accepted     | [v1][d16]  | 6.10                        |
 
 ## Milk-V Pioneer (SG2042)
 
 | Component      | Patch Submitted Date | Status       | Link      | In mainline since version x |
 |----------------|----------------------|--------------|-----------|-----------------------------|
 | Minimal        | Oct/7/2023           | Accepted     | [v5][p1]  | 6.7                         |
-| Clock          | Feb/20/2024          | Under Review | [v11][p2] | N/A                         |
+| Clock          | Feb/20/2024          | Under Review | [v13][p2] | N/A                         |
 | Reset          | Jan/30/2024          | Accepted     | [v3][p3]  | 6.9                         |
 | PinMux         | N/A                  | Not Started  |           | N/A                         |
 | GPIO           | N/A                  | Not Started  |           | N/A                         |
@@ -58,7 +59,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 
 
 [p1]:https://lore.kernel.org/linux-riscv/cover.1696663037.git.unicorn_wang@outlook.com/
-[p2]:https://lore.kernel.org/lkml/cover.1708397315.git.unicorn_wang@outlook.com/
+[p2]:https://lore.kernel.org/linux-riscv/cover.1711692169.git.unicorn_wang@outlook.com/
 [p3]:https://lore.kernel.org/linux-riscv/cover.1706577450.git.unicorn_wang@outlook.com/
 
 [d1]:https://lore.kernel.org/linux-riscv/20231006121449.721-1-jszhang@kernel.org/
@@ -75,7 +76,8 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 [d12]:https://lore.kernel.org/linux-riscv/20240217144202.3808-1-jszhang@kernel.org/
 [d13]:https://lore.kernel.org/linux-riscv/20240217144826.3944-1-jszhang@kernel.org/
 [d14]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953C1E5F9EAA3699EA1D3DDBBD5A@IA1PR20MB4953.namprd20.prod.outlook.com/
-[d15]:https://lore.kernel.org/all/IA1PR20MB4953B500D7451964EE37DA4CBB352@IA1PR20MB4953.namprd20.prod.outlook.com/
+[d15]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953F0FAED4373660C7873A2BB3A2@IA1PR20MB4953.namprd20.prod.outlook.com/
+[d16]:https://lore.kernel.org/linux-riscv/IA1PR20MB49537ED844CEBF19880326CEBB352@IA1PR20MB4953.namprd20.prod.outlook.com/
 
 [m1]:https://lore.kernel.org/linux-riscv/20231024-maternity-slang-fd3dcfb211c0@spud/
 [m2]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953C912FC58C0D248976564BB86A@IA1PR20MB4953.namprd20.prod.outlook.com/

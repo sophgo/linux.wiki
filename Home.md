@@ -12,22 +12,25 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 
 | Component      | Patch Submitted Date | Status       | Link       | In mainline since version x |
 |----------------|----------------------|--------------|------------|-----------------------------|
-| Minimal        | Oct/6/2023           | Accepted     | [v2][d1]   | 6.7                         |
-| GPIO           | Oct/19/2023          | Accepted     | [v4][d14]  | 6.8
-| Clock          | Mar/9/2024           | Under Review | [v9][d2]   | N/A                         |
+| Minimal        | Oct/06/2023          | Accepted     | [v2][d1]   | 6.7                         |
+| GPIO           | Oct/19/2023          | Accepted     | [v4][d14]  | 6.8                         |
+| Clock          | Mar/09/2024          | Accepted     | [v9][d2]   | 6.10                        |
 | Reset          | Nov/13/2023          | Under Review | [v1][d3]   | N/A                         |
 | eFuse          | Nov/19/2023          | Under Review | [v1][d4]   | N/A                         |
 | RTC            | Jan/22/2024          | Under Review | [v7][d5]   | N/A                         |
 | Timer          | Jan/25/2024          | Under Review | [v2][d6]   | N/A                         |
 | Watchdog       | Jan/25/2024          | Under Review | [v2][d7]   | N/A                         |
 | PinCtrl        | Nov/13/2023          | Under Review | [v1][d8]   | N/A                         |
-| SPI & I2C      | Feb/8/2024           | Under Review | [v2][d9]   | N/A                         |
-| PWM            | Mar/14/2024          | Under Review | [v5][d10]  | N/A                         |
+| SPI & I2C      | Feb/08/2024          | Accepted     | [v2][d9]   | 6.10                        |
+| PWM            | Apr/06/2024          | Under Review | [v6][d10]  | N/A                         |
 | SysCtrl        | Feb/14/2024          | Under Review | [v3][d11]  | N/A                         |
 | MMC(driver)    | Feb/17/2024          | Accepted     | [v1][d12]  | 6.9                         |
-| MMC(DTS)       | Feb/17/2024          | Accepted     | [RFC][d13] | N/A                         |
-| DMA            | Mar/29/2024          | Under Review | [v6][d15]  | N/A                         |
+| MMC(DTS)       | Feb/17/2024          | Accepted     | [RFC][d13] | 6.10                        |
+| DMA(driver)    | Apr/12/2024          | Under Review | [v8][d15]  | N/A                         |
+| DMA(DTS)       | Apr/12/2024          | Under Review | [v1][d17]  | N/A                         |
 | USB            | Mar/26/2024          | Accepted     | [v1][d16]  | 6.10                        |
+| USB phy        | Apr/12/2024          | Under Review | [v1][d18]  | N/A                         |
+| Duo-S Minimal  | Apr/10/2024          | Under Review | [v3][d19]  | N/A                         |
 
 ## Milk-V Pioneer (SG2042)
 
@@ -71,13 +74,16 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 [d7]:https://lore.kernel.org/linux-riscv/DM6PR20MB2316366FC9ADCBC7B6E9C289AB7A2@DM6PR20MB2316.namprd20.prod.outlook.com/
 [d8]:https://lore.kernel.org/linux-riscv/20231113005702.2467-1-jszhang@kernel.org/
 [d9]:https://lore.kernel.org/linux-riscv/IA1PR20MB49539A9C5F5CFF6644ED2C2ABB442@IA1PR20MB4953.namprd20.prod.outlook.com/
-[d10]:https://lore.kernel.org/linux-riscv/20240314100131.323540-1-qiujingbao.dlmu@gmail.com/
+[d10]:https://lore.kernel.org/linux-riscv/20240406063413.3334639-1-qiujingbao.dlmu@gmail.com/
 [d11]:https://lore.kernel.org/linux-riscv/PH7PR20MB4962F822A64CB127911978AABB4E2@PH7PR20MB4962.namprd20.prod.outlook.com/
 [d12]:https://lore.kernel.org/linux-riscv/20240217144202.3808-1-jszhang@kernel.org/
 [d13]:https://lore.kernel.org/linux-riscv/20240217144826.3944-1-jszhang@kernel.org/
 [d14]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953C1E5F9EAA3699EA1D3DDBBD5A@IA1PR20MB4953.namprd20.prod.outlook.com/
-[d15]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953F0FAED4373660C7873A2BB3A2@IA1PR20MB4953.namprd20.prod.outlook.com/
+[d15]:https://lore.kernel.org/linux-riscv/IA1PR20MB495359880A3A8C4947702BB5BB042@IA1PR20MB4953.namprd20.prod.outlook.com/
 [d16]:https://lore.kernel.org/linux-riscv/IA1PR20MB49537ED844CEBF19880326CEBB352@IA1PR20MB4953.namprd20.prod.outlook.com/
+[d17]:https://lore.kernel.org/lkml/IA1PR20MB4953BD73E12B8A1CDBD9E1A3BB042@IA1PR20MB4953.namprd20.prod.outlook.com/
+[d18]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953780F4617823F7173B6D6BB042@IA1PR20MB4953.namprd20.prod.outlook.com/
+[d19]:https://lore.kernel.org/linux-riscv/20240410062254.2955647-1-michael.opdenacker@bootlin.com/
 
 [m1]:https://lore.kernel.org/linux-riscv/20231024-maternity-slang-fd3dcfb211c0@spud/
 [m2]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953C912FC58C0D248976564BB86A@IA1PR20MB4953.namprd20.prod.outlook.com/

@@ -4,11 +4,11 @@ It is not permitted to submit vendor code directly.
 
 In addition to keeping the rule of the upstream project (Linux, SBI, U-boot and others), it is necessary to keep the code and design generic.
 
-If you want to abandon your patch (only related to Sophgo), please contact me. I will take care of the rest.
+If you want to abandon your patch (only related to Sophgo), please email [inochisa](inochiama@outlook.com). I will take care of the rest.
 
 ## Introduction
 
-This howto mainly focus on how to avoid some problem When first submitting a contribution to the open source community. I will take the mainline Linux as an example to show how to design the driver and others.
+This howto mainly focus on how to avoid some problem when first submitting a contribution to the open source community. I will take the mainline Linux as an example to show how to design the driver and others.
 
 ## Binding and DTS
 
@@ -59,4 +59,4 @@ Please attach a document link when you submit your patched if possible.
 
 ### Maintenance
 
-Please keep maintaining your patch until it is accepted (or dropped). If you do not have time (only patch related to Sophgo), you could contact me. I will take care of the abandoned patch.
+Please keep maintaining your patch until it is accepted (or dropped). If you do not have time (only patch related to Sophgo), you could contact [me](inochiama@outlook.com). I will take care of the abandoned patch.

@@ -55,7 +55,7 @@ At last, it is necessary for you to test your code on all the affected platform.
 
 ### Document
 
-Please attach a document link when you submit your patched if possible.
+If possible, please attach a document link when you submit your patches.
 
 ### Maintenance
 

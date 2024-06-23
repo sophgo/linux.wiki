@@ -8,7 +8,7 @@ If you want to add something on this wiki or find something wrong on this wiki, 
 
 Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the latest patchset was submitted and the corresponding mailist link.
 
-Last updated: Jun/23/2024
+**Last updated: Jun/23/2024**
 
 ## Milk-V Duo family
 

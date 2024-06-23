@@ -8,6 +8,8 @@ If you want to add something on this wiki or find something wrong on this wiki, 
 
 Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the latest patchset was submitted and the corresponding mailist link.
 
+Last updated: Jun/23/2024
+
 ## Milk-V Duo family
 
 | Component      | Patch Submitted Date | Status       | Link       | In mainline since version x |
@@ -29,11 +31,12 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 | DMA(driver)    | Apr/12/2024          | Under Review | [v8][d15]  | N/A                         |
 | DMA(DTS)       | Apr/12/2024          | Under Review | [v1][d17]  | N/A                         |
 | USB            | Mar/26/2024          | Accepted     | [v1][d16]  | 6.10                        |
-| USB phy        | Apr/29/2024          | Under Review | [v3][d18]  | N/A                         |
+| USB phy        | May/5/2024           | Under Review | [v3][d18]  | N/A                         |
 | Duo-S Minimal  | Apr/21/2024          | Under Review | [v6][d19]  | N/A                         |
 | SPI Nor        | Apr/27/2024          | Under Review | [v1][d20]  | N/A                         |
 | Thermal        | Jun/4/2024           | Under Review | [v2][d21]  | N/A                         |
-| LicheeRV Nano  | May/27/2024          | Under Review | [v1][d22]  | N/A                         |
+| LicheeRV Nano  | Jun/12/2024          | Under Review | [v2][d22]  | N/A                         |
+| Mailbox        | Jun/18/2024          | Under Review | [v1][d23]  | N/A                         |
 
 ## Milk-V Pioneer (SG2042)
 
@@ -44,7 +47,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 | Reset          | Jan/30/2024          | Accepted     | [v3][p3]  | 6.9                         |
 | PinMux         | N/A                  | Not Started  |           | N/A                         |
 | GPIO           | N/A                  | Not Started  |           | N/A                         |
-| MMC            | Apr/16/2024          | Under Review | [v1][p5]  | N/A                         |
+| MMC            | Jun/18/2024          | Under Review | [v4][p5]  | N/A                         |
 | I2C            | N/A                  | Not Started  |           | N/A                         |
 | PWM            | N/A                  | Not Started  |           | N/A                         |
 | MCU            | Apr/29/2024          | Under Review | [v5][p4]  | N/A                         |
@@ -67,7 +70,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 [p2]:https://lore.kernel.org/linux-riscv/cover.1714101547.git.unicorn_wang@outlook.com/
 [p3]:https://lore.kernel.org/linux-riscv/cover.1706577450.git.unicorn_wang@outlook.com/
 [p4]:https://lore.kernel.org/linux-riscv/PH7PR20MB4962C6D8FD6989BC79F9483FBB1D2@PH7PR20MB4962.namprd20.prod.outlook.com/
-[p5]:https://lore.kernel.org/linux-riscv/cover.1713258948.git.unicorn_wang@outlook.com/
+[p5]:https://lore.kernel.org/linux-riscv/cover.1718697954.git.unicorn_wang@outlook.com/
 
 [d1]:https://lore.kernel.org/linux-riscv/20231006121449.721-1-jszhang@kernel.org/
 [d2]:https://lore.kernel.org/lkml/IA1PR20MB4953512A4DCAF293D7B1CBC2BB262@IA1PR20MB4953.namprd20.prod.outlook.com/
@@ -90,7 +93,8 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 [d19]:https://lore.kernel.org/linux-riscv/20240421055710.143617-1-michael.opdenacker@bootlin.com/
 [d20]:https://lore.kernel.org/linux-riscv/20240427075426.662671-1-qiujingbao.dlmu@gmail.com/
 [d21]:https://lore.kernel.org/linux-kernel/SG2PR01MB4218013241B3EED779D3BAE8D7F82@SG2PR01MB4218.apcprd01.prod.exchangelabs.com/
-[d22]:https://lore.kernel.org/linux-riscv/20240527-sg2002-v1-0-1b6cb38ce8f4@bootlin.com/
+[d22]:https://lore.kernel.org/linux-riscv/20240612-sg2002-v2-0-19a585af6846@bootlin.com/
+[d23]:https://lore.kernel.org/linux-riscv/SYBP282MB2238DE0DA19C6EF411B2356CC4CE2@SYBP282MB2238.AUSP282.PROD.OUTLOOK.COM/
 
 [m1]:https://lore.kernel.org/linux-riscv/20231024-maternity-slang-fd3dcfb211c0@spud/
 [m2]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953C912FC58C0D248976564BB86A@IA1PR20MB4953.namprd20.prod.outlook.com/

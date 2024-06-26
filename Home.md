@@ -43,7 +43,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 | Component      | Patch Submitted Date | Status       | Link      | In mainline since version x |
 |----------------|----------------------|--------------|-----------|-----------------------------|
 | Minimal        | Oct/7/2023           | Accepted     | [v5][p1]  | 6.7                         |
-| Clock          | Apr/26/2024          | Under Review | [v15][p2] | N/A                         |
+| Clock          | Jun/6/2024           | Under Review | [v16][p2] | N/A                         |
 | Reset          | Jan/30/2024          | Accepted     | [v3][p3]  | 6.9                         |
 | PinMux         | N/A                  | Not Started  |           | N/A                         |
 | GPIO           | N/A                  | Not Started  |           | N/A                         |
@@ -67,7 +67,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 
 
 [p1]:https://lore.kernel.org/linux-riscv/cover.1696663037.git.unicorn_wang@outlook.com/
-[p2]:https://lore.kernel.org/linux-riscv/cover.1714101547.git.unicorn_wang@outlook.com/
+[p2]:https://lore.kernel.org/linux-riscv/cover.1717661798.git.unicorn_wang@outlook.com/
 [p3]:https://lore.kernel.org/linux-riscv/cover.1706577450.git.unicorn_wang@outlook.com/
 [p4]:https://lore.kernel.org/linux-riscv/PH7PR20MB4962C6D8FD6989BC79F9483FBB1D2@PH7PR20MB4962.namprd20.prod.outlook.com/
 [p5]:https://lore.kernel.org/linux-riscv/cover.1718697954.git.unicorn_wang@outlook.com/

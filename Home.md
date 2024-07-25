@@ -50,7 +50,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 | MMC            | Jul/19/2024          | Under Review | [v5][p5]  | N/A                         |
 | I2C            | N/A                  | Not Started  |           | N/A                         |
 | PWM            | N/A                  | Not Started  |           | N/A                         |
-| MCU            | Jul/3/2024           | Under Review | [v6][p4]  | N/A                         |
+| HWMON MCU      | Jul/3/2024           | Under Review | [v6][p4]  | N/A                         |
 | Thermal Control| N/A                  | Not Started  |           | N/A                         |
 | MTD            | N/A                  | Not Started  |           | N/A                         |
 | Network        | N/A                  | Not Started  |           | N/A                         |

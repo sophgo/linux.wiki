@@ -61,14 +61,14 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 
 | Component      | Patch Submitted Date | Status       | Link     | In mainline since version x |
 |----------------|----------------------|--------------|----------|-----------------------------|
-| Minimal        | Oct/19/2023          | Accept       | [v4][h1] | 6.8                         |
+| Minimal        | Oct/19/2023          | Accepted     | [v4][h1] | 6.8                         |
 | SDHCI          | Jul/23/2024          | Under Review | [v1][h2] | N/A                         |
 
 ## [LicheeRV Nano](https://wiki.sipeed.com/hardware/zh/lichee/RV_Nano/1_intro.html)
 
 | Component      | Patch Submitted Date | Status       | Link     | In mainline since version x |
 |----------------|----------------------|--------------|----------|-----------------------------|
-| Minimal        | Jul/11/2024          | Accept       | [v4][l1] | 6.12                        |
+| Minimal        | Jul/11/2024          | Accepted     | [v4][l1] | 6.12                        |
 
 
 [p1]:https://lore.kernel.org/linux-riscv/cover.1696663037.git.unicorn_wang@outlook.com/

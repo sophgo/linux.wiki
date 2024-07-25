@@ -8,9 +8,9 @@ If you want to add something on this wiki or find something wrong on this wiki, 
 
 Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the latest patchset was submitted and the corresponding mailist link.
 
-**Last updated: Jul/9/2024**
+**Last updated: Jul/25/2024**
 
-## Milk-V Duo family
+## [Milk-V Duo family](https://milkv.io/duo)
 
 | Component      | Patch Submitted Date | Status       | Link       | In mainline since version x |
 |----------------|----------------------|--------------|------------|-----------------------------|
@@ -22,7 +22,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 | RTC            | Apr/28/2024          | Under Review | [v9][d5]   | N/A                         |
 | Timer          | Jan/25/2024          | Under Review | [v2][d6]   | N/A                         |
 | Watchdog       | Jan/25/2024          | Under Review | [v2][d7]   | N/A                         |
-| PinCtrl        | Jul/4/2024           | Under Review | [v1][d8]   | N/A                         |
+| PinCtrl        | Jul/22/2024          | Under Review | [v2][d8]   | N/A                         |
 | SPI & I2C      | Feb/08/2024          | Accepted     | [v2][d9]   | 6.10                        |
 | PWM            | May/01/2024          | Under Review | [v7][d10]  | N/A                         |
 | SysCtrl        | Feb/14/2024          | Under Review | [v3][d11]  | N/A                         |
@@ -34,21 +34,20 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 | USB phy        | May/5/2024           | Under Review | [v3][d18]  | N/A                         |
 | Duo-S Minimal  | Apr/21/2024          | Under Review | [v6][d19]  | N/A                         |
 | SPI Nor        | Apr/27/2024          | Under Review | [v1][d20]  | N/A                         |
-| Thermal        | Jul/2/2024           | Under Review | [v3][d21]  | N/A                         |
-| LicheeRV Nano  | Jun/12/2024          | Under Review | [v2][d22]  | N/A                         |
-| Mailbox        | Jun/18/2024          | Under Review | [v1][d23]  | N/A                         |
+| Thermal        | Jul/16/2024          | Under Review | [v4][d21]  | N/A                         |
+| Mailbox        | Jul/15/2024          | Under Review | [v2][d23]  | N/A                         |
 | SARADC         | Jul/5/2024           | Under Review | [v2][d24]  | N/A                         |
 
-## Milk-V Pioneer (SG2042)
+## [Milk-V Pioneer (SG2042)](https://milkv.io/docs/pioneer/overview)
 
 | Component      | Patch Submitted Date | Status       | Link      | In mainline since version x |
 |----------------|----------------------|--------------|-----------|-----------------------------|
 | Minimal        | Oct/7/2023           | Accepted     | [v5][p1]  | 6.7                         |
-| Clock          | Jun/6/2024           | Under Review | [v16][p2] | N/A                         |
+| Clock          | Jun/6/2024           | Accepted     | [v16][p2] | 6.11                        |
 | Reset          | Jan/30/2024          | Accepted     | [v3][p3]  | 6.9                         |
 | PinMux         | N/A                  | Not Started  |           | N/A                         |
 | GPIO           | N/A                  | Not Started  |           | N/A                         |
-| MMC            | Jun/18/2024          | Under Review | [v4][p5]  | N/A                         |
+| MMC            | Jul/19/2024          | Under Review | [v5][p5]  | N/A                         |
 | I2C            | N/A                  | Not Started  |           | N/A                         |
 | PWM            | N/A                  | Not Started  |           | N/A                         |
 | MCU            | Jul/3/2024           | Under Review | [v6][p4]  | N/A                         |
@@ -58,20 +57,25 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 | PCIe           | N/A                  | Not Started  |           | N/A                         |
 | System Poweroff| N/A                  | Not Started  |           | N/A                         |
 
-## Misc
+## [Huashan Pi](https://en.sophgo.com/product/introduce/huashan.html)
 
 | Component      | Patch Submitted Date | Status       | Link     | In mainline since version x |
 |----------------|----------------------|--------------|----------|-----------------------------|
-| N/A            | Oct/24/2023          | Accepted     | [v1][m1] | 6.7                         |
-| N/A            | Dec/4/2023           | Accepted     | [v5][m2] | 6.8                         |
-| N/A            | Jan/30/2024          | Accepted     | [v2][m3] | 6.9                         |
+| Minimal        | Oct/19/2023          | Accept       | [v4][h1] | 6.8                         |
+| SDHCI          | Jul/23/2024          | Under Review | [v1][h2] | N/A                         |
+
+## [LicheeRV Nano](https://wiki.sipeed.com/hardware/zh/lichee/RV_Nano/1_intro.html)
+
+| Component      | Patch Submitted Date | Status       | Link     | In mainline since version x |
+|----------------|----------------------|--------------|----------|-----------------------------|
+| Minimal        | Jul/11/2024          | Accept       | [v4][l1] | 6.12                        |
 
 
 [p1]:https://lore.kernel.org/linux-riscv/cover.1696663037.git.unicorn_wang@outlook.com/
 [p2]:https://lore.kernel.org/linux-riscv/cover.1717661798.git.unicorn_wang@outlook.com/
 [p3]:https://lore.kernel.org/linux-riscv/cover.1706577450.git.unicorn_wang@outlook.com/
 [p4]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953967EA6AF3A6EFAE6AB10BBDD2@IA1PR20MB4953.namprd20.prod.outlook.com/
-[p5]:https://lore.kernel.org/linux-riscv/cover.1718697954.git.unicorn_wang@outlook.com/
+[p5]:https://lore.kernel.org/linux-riscv/cover.1721377374.git.unicorn_wang@outlook.com/
 
 [d1]:https://lore.kernel.org/linux-riscv/20231006121449.721-1-jszhang@kernel.org/
 [d2]:https://lore.kernel.org/lkml/IA1PR20MB4953512A4DCAF293D7B1CBC2BB262@IA1PR20MB4953.namprd20.prod.outlook.com/
@@ -80,7 +84,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 [d5]:https://lore.kernel.org/linux-riscv/20240428060848.706573-1-qiujingbao.dlmu@gmail.com/
 [d6]:https://lore.kernel.org/linux-riscv/DM6PR20MB23167ABF18C1F004A5710D4FAB7A2@DM6PR20MB2316.namprd20.prod.outlook.com/
 [d7]:https://lore.kernel.org/linux-riscv/DM6PR20MB2316366FC9ADCBC7B6E9C289AB7A2@DM6PR20MB2316.namprd20.prod.outlook.com/
-[d8]:https://lore.kernel.org/linux-riscv/IA1PR20MB49530F0476B98DBB835B344FBBDE2@IA1PR20MB4953.namprd20.prod.outlook.com/
+[d8]:https://lore.kernel.org/linux-riscv/IA1PR20MB49535F9918829FA524BDB02ABBA82@IA1PR20MB4953.namprd20.prod.outlook.com/
 [d9]:https://lore.kernel.org/linux-riscv/IA1PR20MB49539A9C5F5CFF6644ED2C2ABB442@IA1PR20MB4953.namprd20.prod.outlook.com/
 [d10]:https://lore.kernel.org/linux-pwm/20240501083242.773305-1-qiujingbao.dlmu@gmail.com/
 [d11]:https://lore.kernel.org/linux-riscv/PH7PR20MB4962F822A64CB127911978AABB4E2@PH7PR20MB4962.namprd20.prod.outlook.com/
@@ -93,11 +97,11 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 [d18]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953C1876484E149AA390DD5BB1D2@IA1PR20MB4953.namprd20.prod.outlook.com/
 [d19]:https://lore.kernel.org/linux-riscv/20240421055710.143617-1-michael.opdenacker@bootlin.com/
 [d20]:https://lore.kernel.org/linux-riscv/20240427075426.662671-1-qiujingbao.dlmu@gmail.com/
-[d21]:https://lore.kernel.org/linux-riscv/SEYPR01MB42213F3A032C60C6AF5EB677D7DC2@SEYPR01MB4221.apcprd01.prod.exchangelabs.com/
-[d22]:https://lore.kernel.org/linux-riscv/20240612-sg2002-v2-0-19a585af6846@bootlin.com/
-[d23]:https://lore.kernel.org/linux-riscv/SYBP282MB2238DE0DA19C6EF411B2356CC4CE2@SYBP282MB2238.AUSP282.PROD.OUTLOOK.COM/
+[d21]:https://lore.kernel.org/linux-riscv/SEYPR01MB422158B2766DA03728AD90CBD7A22@SEYPR01MB4221.apcprd01.prod.exchangelabs.com/
+[d23]:https://lore.kernel.org/linux-riscv/SYBP282MB223825D5903777B937A8A377C4A02@SYBP282MB2238.AUSP282.PROD.OUTLOOK.COM/
 [d24]:https://lore.kernel.org/linux-riscv/20240705-sg2002-adc-v2-0-83428c20a9b2@bootlin.com/
 
-[m1]:https://lore.kernel.org/linux-riscv/20231024-maternity-slang-fd3dcfb211c0@spud/
-[m2]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953C912FC58C0D248976564BB86A@IA1PR20MB4953.namprd20.prod.outlook.com/
-[m3]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953B158F6F575840F3D4267BB7D2@IA1PR20MB4953.namprd20.prod.outlook.com/
+[h1]:https://lore.kernel.org/linux-riscv/IA1PR20MB495399CAF2EEECC206ADA7ABBBD5A@IA1PR20MB4953.namprd20.prod.outlook.com/
+[h2]:https://lore.kernel.org/linux-riscv/IA1PR20MB49538AC83C5DB314D10F7186BBA92@IA1PR20MB4953.namprd20.prod.outlook.com/
+
+[l1]:https://lore.kernel.org/linux-riscv/20240711-sg2002-v4-0-d97ec2367095@bootlin.com/

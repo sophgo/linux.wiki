@@ -8,7 +8,7 @@ If you want to add something on this wiki or find something wrong on this wiki, 
 
 Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the latest patchset was submitted and the corresponding mailist link.
 
-**Last updated: Aug/30/2024**
+**Last updated: Sep/06/2024**
 
 ## [Milk-V Duo family](https://milkv.io/duo)
 
@@ -28,7 +28,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 | SysCtrl        | Feb/14/2024          | Under Review | [v3][d11]  | N/A                         |
 | MMC(driver)    | Feb/17/2024          | **Accepted** | [v1][d12]  | 6.9                         |
 | MMC(DTS)       | Feb/17/2024          | **Accepted** | [RFC][d13] | 6.10                        |
-| DMA-MUX        | Aug/27/2024          | Under Review | [v12][d15] | N/A                         |
+| DMA-MUX        | Sep/02/2024          | Under Review | [v13][d15] | N/A                         |
 | DMA            | Apr/12/2024          | **Accepted** | [v1][d17]  | Applied to sophgo/for-next，expected to be picked in 6.12 |
 | USB            | Mar/26/2024          | **Accepted** | [v1][d16]  | 6.10                        |
 | USB phy        | May/05/2024          | Under Review | [v3][d18]  | N/A                         |
@@ -49,7 +49,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 | GPIO           | Aug/19/2024          | **Accepted** | [v1][p7]  | Applied to sophgo/for-next，expected to be picked in 6.12 |
 | MMC            | Aug/05/2024          | **Accepted** | [v6][p5]  | Applied to mmc/next & sophgo/for-next，expected to be picked in 6.12 |
 | I2C            | Jul/29/2024          | **Accepted** | [v2][p6]  | Applied to sophgo/for-next，expected to be picked in 6.12 |
-| PWM            | N/A                  | Not Started  |           | N/A                         |
+| PWM            | Sep/05/2024          | Under Review | [v1][p8]  | N/A                         |
 | HWMON MCU      | Aug/17/2024          | **Accepted** | [v11][p4] | Applied to linux-staging/hwmon-next & sophgo/for-next，expected to be picked in 6.12 |
 | Thermal Control| N/A                  | Not Started  |           | N/A                         |
 | MTD            | N/A                  | Not Started  |           | N/A                         |
@@ -68,7 +68,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 
 | Component      | Patch Submitted Date | Status       | Link     | In mainline since version x |
 |----------------|----------------------|--------------|----------|-----------------------------|
-| Minimal        | Jul/11/2024          | **Accepted** | [v4][l1] | expected to be picked in 6.12 |
+| Minimal        | Jul/11/2024          | **Accepted** | [v4][l1] | Bindings part is expected to be picked in 6.12, DTS part needs rework |
 
 
 [p1]:https://lore.kernel.org/linux-riscv/cover.1696663037.git.unicorn_wang@outlook.com/
@@ -78,6 +78,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 [p5]:https://lore.kernel.org/linux-riscv/cover.1722847198.git.unicorn_wang@outlook.com/
 [p6]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953DB82FB7D75BF8409FFF4BBB72@IA1PR20MB4953.namprd20.prod.outlook.com/
 [p7]:https://lore.kernel.org/linux-riscv/20240819080851.1954691-1-unicornxw@gmail.com/
+[p8]:https://lore.kernel.org/linux-riscv/cover.1725536870.git.unicorn_wang@outlook.com/
 
 [d1]:https://lore.kernel.org/linux-riscv/20231006121449.721-1-jszhang@kernel.org/
 [d2]:https://lore.kernel.org/lkml/IA1PR20MB4953512A4DCAF293D7B1CBC2BB262@IA1PR20MB4953.namprd20.prod.outlook.com/
@@ -93,7 +94,7 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 [d12]:https://lore.kernel.org/linux-riscv/20240217144202.3808-1-jszhang@kernel.org/
 [d13]:https://lore.kernel.org/linux-riscv/20240217144826.3944-1-jszhang@kernel.org/
 [d14]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953C1E5F9EAA3699EA1D3DDBBD5A@IA1PR20MB4953.namprd20.prod.outlook.com/
-[d15]:https://lore.kernel.org/linux-riscv/IA1PR20MB495396729244074C36E51E11BB942@IA1PR20MB4953.namprd20.prod.outlook.com/
+[d15]:https://lore.kernel.org/linux-riscv/IA1PR20MB49539E5AB43E44E9DE5473F1BB922@IA1PR20MB4953.namprd20.prod.outlook.com/
 [d16]:https://lore.kernel.org/linux-riscv/IA1PR20MB49537ED844CEBF19880326CEBB352@IA1PR20MB4953.namprd20.prod.outlook.com/
 [d17]:https://lore.kernel.org/lkml/IA1PR20MB4953BD73E12B8A1CDBD9E1A3BB042@IA1PR20MB4953.namprd20.prod.outlook.com/
 [d18]:https://lore.kernel.org/linux-riscv/IA1PR20MB4953C1876484E149AA390DD5BB1D2@IA1PR20MB4953.namprd20.prod.outlook.com/

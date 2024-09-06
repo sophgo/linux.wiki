@@ -51,11 +51,11 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 | I2C            | Jul/29/2024          | **Accepted** | [v2][p6]  | Applied to sophgo/for-next，expected to be picked in 6.12 |
 | PWM            | Sep/05/2024          | Under Review | [v1][p8]  | N/A                         |
 | HWMON MCU      | Aug/17/2024          | **Accepted** | [v11][p4] | Applied to linux-staging/hwmon-next & sophgo/for-next，expected to be picked in 6.12 |
-| Thermal Control| N/A                  | Not Started  |           | N/A                         |
+| Thermal Control| N/A                  | Under Dev~   |           | N/A                         |
 | MTD            | N/A                  | Not Started  |           | N/A                         |
 | Network        | N/A                  | Not Started  |           | N/A                         |
 | PCIe           | N/A                  | Not Started  |           | N/A                         |
-| Key Poweroff   | N/A                  | Not Started  |           | N/A                         |
+| Key Poweroff   | N/A                  | Under Dev~   |           | N/A                         |
 
 ## [Huashan Pi](https://en.sophgo.com/product/introduce/huashan.html)
 

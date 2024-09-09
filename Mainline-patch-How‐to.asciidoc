@@ -16,29 +16,11 @@ The most important thing of driver design is the binding, which is why you will 
 
 ### Compatible
 
-Before writing your binding, you should identify what your driver is specific for. It may be SoC specific, series specific, vendor specific, or even CPU specific, ISA specific. But remember, you should keep generic. Now let's take CV1800 as an example:
-
-```
-USB (series specific): 
-    sophgo,cv1800-usb
-
-PINCTRL (SoC specific): 
-    sophgo,cv1800b-pinctrl
-    sophgo,cv1812h-pinctrl
-    sophgo,sg2000-pinctrl
-    sophgo,sg2002-pinctrl
-
-CPU (CPU specific):
-    thead,c906
-```
-
-The whole series use the same USB ip, so it is better to use the `cv1800-usb` as generic solution.
-But for pin control, things are different. Different SoC use different pin layout, so it will be good to have different compatible for the pinctrl.
-As for CPU, you see it use `thead` as vendor. This is because it use the C906 from T-HEAD as the CPU core.
+Before writing your binding, you should identify what your driver is specific for. It is common to use widest ip compatible to represent the whole series, let us take the USB phy ip as compatiable. The whole CV1800 series use the same USB phy ip, so it is better to use the `sophgo,cv1800b-usb` as generic solution since the cv1800b is minimum one.
 
 ### Other Properties
 
-Aside from those generic properties (clock, reset, pinctrl, interrupt), it will be good to keep a clean and generic design. There is a guide from kernel for you to check your bindings:
+It will be good to keep a clean and generic design. There is a guide from kernel for you to check your bindings:
 https://www.kernel.org/doc/html/latest/devicetree/bindings/submitting-patches.html
 
 ## Drivers
@@ -59,4 +41,4 @@ If possible, please attach a document link when you submit your patches.
 
 ### Maintenance
 
-Please keep maintaining your patch until it is accepted (or dropped). If you do not have time (only patch related to Sophgo), you could contact [me](inochiama@outlook.com). I will take care of the abandoned patch.
+Please keep maintaining your patch until it is accepted (or dropped). If you do not have time (only patch related to Sophgo), you could contact inochiama@outlook.com. I will take care of the abandoned patch.

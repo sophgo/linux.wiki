@@ -6,74 +6,82 @@ If you want to add something on this wiki or find something wrong on this wiki, 
 
 # Upstream Status
 
-Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the latest patchset was submitted and the corresponding mailist link.
+Notes: 
+
+- **"Patch Submitted Date"** and **"Link"** refer to the time when the latest patchset was submitted and the corresponding mailist link.
+- If the **"Comments"** column is marked as "Inactive", it means that the patch submitter is no longer active and hopes that someone new will take over. If you wish to take over, please contact the original author privately to ensure that there are no conflicts and a smooth handover.
 
 **Last updated: Sep/06/2024**
 
 ## [Milk-V Duo family](https://milkv.io/duo)
 
-| Component      | Patch Submitted Date | Status       | Link       | In mainline since version x |
-|----------------|----------------------|--------------|------------|-----------------------------|
-| Minimal        | Oct/06/2023          | **Accepted** | [v2][d1]   | 6.7                         |
-| GPIO           | Oct/19/2023          | **Accepted** | [v4][d14]  | 6.8                         |
-| Clock          | Mar/09/2024          | **Accepted** | [v9][d2]   | 6.10                        |
-| Reset          | Nov/13/2023          | Under Review | [v1][d3]   | N/A                         |
-| eFuse          | Nov/19/2023          | Under Review | [v1][d4]   | N/A                         |
-| RTC            | Apr/28/2024          | Under Review | [v9][d5]   | N/A                         |
-| Timer          | Jan/25/2024          | Under Review | [v2][d6]   | N/A                         |
-| Watchdog       | Jan/25/2024          | Under Review | [v2][d7]   | N/A                         |
-| PinCtrl        | Aug/02/2024          | **Accepted** | [v4][d8]   | Applied to linux-pinctrl/for-next and sophgo/for-next，expected to be picked in 6.12 |
-| SPI & I2C      | Feb/08/2024          | **Accepted** | [v2][d9]   | 6.10                        |
-| PWM            | May/01/2024          | Under Review | [v7][d10]  | N/A                         |
-| SysCtrl        | Feb/14/2024          | Under Review | [v3][d11]  | N/A                         |
-| MMC(driver)    | Feb/17/2024          | **Accepted** | [v1][d12]  | 6.9                         |
-| MMC(DTS)       | Feb/17/2024          | **Accepted** | [RFC][d13] | 6.10                        |
-| DMA-MUX        | Sep/02/2024          | Under Review | [v13][d15] | N/A                         |
-| DMA            | Apr/12/2024          | **Accepted** | [v1][d17]  | Applied to sophgo/for-next，expected to be picked in 6.12 |
-| USB            | Mar/26/2024          | **Accepted** | [v1][d16]  | 6.10                        |
-| USB phy        | May/05/2024          | Under Review | [v3][d18]  | N/A                         |
-| Duo-S Minimal  | Apr/21/2024          | Under Review | [v6][d19]  | N/A                         |
-| SPI Nor        | Apr/27/2024          | Under Review | [v1][d20]  | N/A                         |
-| Thermal        | Jul/16/2024          | Under Review | [v4][d21]  | N/A                         |
-| Mailbox        | Jul/15/2024          | Under Review | [v2][d23]  | N/A                         |
-| SARADC         | Aug/29/2024          | Under Review | [v5][d24]  | N/A                         |
-| DRM            | -                    | -            | -          | N/A                         |
-| Media          | -                    | -            | -          | N/A                         |
-| TPU            | -                    | -            | -          | N/A                         |
-| Remote-proc    | -                    | -            | -          | N/A                         |
-| ETH            | -                    | -            | -          | N/A                         |
+| Component      | Patch Submitted Date | Status       | Link       | In mainline since version x | Comments |
+|----------------|----------------------|--------------|------------|-----------------------------|----------|
+| Minimal        | Oct/06/2023          | **Accepted** | [v2][d1]   | 6.7                         |          |
+| GPIO           | Oct/19/2023          | **Accepted** | [v4][d14]  | 6.8                         |          |
+| Clock          | Mar/09/2024          | **Accepted** | [v9][d2]   | 6.10                        |          |
+| Reset          | Nov/13/2023          | Under Review | [v1][d3]   | N/A                         | Inactive |
+| eFuse          | Nov/19/2023          | Under Review | [v1][d4]   | N/A                         | Inactive |
+| RTC            | Apr/28/2024          | Under Review | [v9][d5]   | N/A                         | Inochi   |
+| Timer          | Jan/25/2024          | Under Review | [v2][d6]   | N/A                         | Inochi   |
+| Watchdog       | Jan/25/2024          | Under Review | [v2][d7]   | N/A                         | Inochi   |
+| PinCtrl        | Aug/02/2024          | **Accepted** | [v4][d8]   | Applied to linux-pinctrl/for-next and sophgo/for-next，expected to be picked in 6.12 |          |
+| SPI & I2C      | Feb/08/2024          | **Accepted** | [v2][d9]   | 6.10                        |          |
+| PWM            | May/01/2024          | Under Review | [v7][d10]  | N/A                         | Inactive |
+| SysCtrl        | Feb/14/2024          | Under Review | [v3][d11]  | N/A                         | Inochi   |
+| MMC(driver)    | Feb/17/2024          | **Accepted** | [v1][d12]  | 6.9                         |          |
+| MMC(DTS)       | Feb/17/2024          | **Accepted** | [RFC][d13] | 6.10                        |          |
+| DMA-MUX        | Sep/02/2024          | Under Review | [v13][d15] | N/A                         | Inochi   |
+| DMA            | Apr/12/2024          | **Accepted** | [v1][d17]  | Applied to sophgo/for-next，expected to be picked in 6.12 |          |
+| USB            | Mar/26/2024          | **Accepted** | [v1][d16]  | 6.10                        | Inochi   |
+| USB phy        | May/05/2024          | Under Review | [v3][d18]  | N/A                         | Inochi   |
+| SPI Nor        | Apr/27/2024          | Under Review | [v1][d20]  | N/A                         | Inactive |
+| Thermal        | Jul/16/2024          | Under Review | [v4][d21]  | N/A                         | Inactive |
+| Mailbox        | Jul/15/2024          | Under Review | [v2][d23]  | N/A                         | Inactive |
+| SARADC         | Aug/29/2024          | Under Review | [v5][d24]  | N/A                         | Thomas Bonnefille |
+| DRM            | N/A                  | Not Started  | -          | N/A                         |          |
+| Media          | N/A                  | Not Started  | -          | N/A                         |          |
+| TPU            | N/A                  | Not Started  | -          | N/A                         |          |
+| Remote-proc    | N/A                  | Not Started  | -          | N/A                         |          |
+| ETH            | N/A                  | Not Started  | -          | N/A                         |          |
 
 ## [Milk-V Pioneer (SG2042)](https://milkv.io/docs/pioneer/overview)
 
-| Component      | Patch Submitted Date | Status       | Link      | In mainline since version x |
-|----------------|----------------------|--------------|-----------|-----------------------------|
-| Minimal        | Oct/07/2023          | **Accepted** | [v5][p1]  | 6.7                         |
-| Clock          | Jun/06/2024          | **Accepted** | [v16][p2] | 6.11                        |
-| Reset          | Jan/30/2024          | **Accepted** | [v3][p3]  | 6.9                         |
-| PinMux         | N/A                  | Not Started  |           | N/A                         |
-| GPIO           | Aug/19/2024          | **Accepted** | [v1][p7]  | Applied to sophgo/for-next，expected to be picked in 6.12 |
-| MMC            | Aug/05/2024          | **Accepted** | [v6][p5]  | Applied to mmc/next & sophgo/for-next，expected to be picked in 6.12 |
-| I2C            | Jul/29/2024          | **Accepted** | [v2][p6]  | Applied to sophgo/for-next，expected to be picked in 6.12 |
-| PWM            | Sep/05/2024          | Under Review | [v1][p8]  | N/A                         |
-| HWMON MCU      | Aug/17/2024          | **Accepted** | [v11][p4] | Applied to linux-staging/hwmon-next & sophgo/for-next，expected to be picked in 6.12 |
-| Thermal Control| N/A                  | Under Dev~   |           | N/A                         |
-| MTD            | N/A                  | Not Started  |           | N/A                         |
-| Network        | N/A                  | Not Started  |           | N/A                         |
-| PCIe           | N/A                  | Not Started  |           | N/A                         |
-| Key Poweroff   | N/A                  | Under Dev~   |           | N/A                         |
+| Component      | Patch Submitted Date | Status       | Link      | In mainline since version x |Comments |
+|----------------|----------------------|--------------|-----------|-----------------------------|---------|
+| Minimal        | Oct/07/2023          | **Accepted** | [v5][p1]  | 6.7                         |         |
+| Clock          | Jun/06/2024          | **Accepted** | [v16][p2] | 6.11                        |         |
+| Reset          | Jan/30/2024          | **Accepted** | [v3][p3]  | 6.9                         |         |
+| PinMux         | N/A                  | Not Started  |           | N/A                         | Inochi  |
+| GPIO           | Aug/19/2024          | **Accepted** | [v1][p7]  | Applied to sophgo/for-next，expected to be picked in 6.12 |         |
+| MMC            | Aug/05/2024          | **Accepted** | [v6][p5]  | Applied to mmc/next & sophgo/for-next，expected to be picked in 6.12 |         |
+| I2C            | Jul/29/2024          | **Accepted** | [v2][p6]  | Applied to sophgo/for-next，expected to be picked in 6.12 |         |
+| PWM            | Sep/05/2024          | Under Review | [v1][p8]  | N/A                         | Chen    |
+| HWMON MCU      | Aug/17/2024          | **Accepted** | [v11][p4] | Applied to linux-staging/hwmon-next & sophgo/for-next，expected to be picked in 6.12 |         |
+| Thermal Control| N/A                  | Under Dev~   |           | N/A                         | Chen    |
+| MTD            | N/A                  | Not Started  |           | N/A                         |         |
+| Network        | N/A                  | Not Started  |           | N/A                         |         |
+| PCIe           | N/A                  | Not Started  |           | N/A                         |         |
+| Key Poweroff   | N/A                  | Under Dev~   |           | N/A                         | Chen    |
+
+## [Duo-S](https://milkv.io/docs/duo/getting-started/duos)
+
+| Component      | Patch Submitted Date | Status       | Link     | In mainline since version x | Comments |
+|----------------|----------------------|--------------|----------|-----------------------------|----------|
+| Minimal        | Apr/21/2024          | Under Review | [v6][d19]| N/A                         | Inactive |
 
 ## [Huashan Pi](https://en.sophgo.com/product/introduce/huashan.html)
 
-| Component      | Patch Submitted Date | Status       | Link     | In mainline since version x |
-|----------------|----------------------|--------------|----------|-----------------------------|
-| Minimal        | Oct/19/2023          | **Accepted** | [v4][h1] | 6.8                         |
-| SDHCI          | Jul/23/2024          | **Accepted** | [v1][h2] | Applied to sophgo/for-next，expected to be picked in 6.12 |
+| Component      | Patch Submitted Date | Status       | Link     | In mainline since version x | Comments |
+|----------------|----------------------|--------------|----------|-----------------------------|----------|
+| Minimal        | Oct/19/2023          | **Accepted** | [v4][h1] | 6.8                         |          |
+| SDHCI          | Jul/23/2024          | **Accepted** | [v1][h2] | Applied to sophgo/for-next，expected to be picked in 6.12 |          |
 
 ## [LicheeRV Nano](https://wiki.sipeed.com/hardware/zh/lichee/RV_Nano/1_intro.html)
 
-| Component      | Patch Submitted Date | Status       | Link     | In mainline since version x |
-|----------------|----------------------|--------------|----------|-----------------------------|
-| Minimal        | Jul/11/2024          | **Accepted** | [v4][l1] | Bindings part is expected to be picked in 6.12, DTS part needs rework |
+| Component      | Patch Submitted Date | Status       | Link     | In mainline since version x | Comments |
+|----------------|----------------------|--------------|----------|-----------------------------|----------|
+| Minimal        | Jul/11/2024          | **Accepted** | [v4][l1] | Bindings part is expected to be picked in 6.12, DTS part needs rework |          |
 
 
 [p1]:https://lore.kernel.org/linux-riscv/cover.1696663037.git.unicorn_wang@outlook.com/

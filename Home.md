@@ -22,7 +22,7 @@ Notes:
 | Clock          | Mar/09/2024          | **Accepted** | [v9][d2]   | 6.10                        |          |
 | Reset          | Nov/13/2023          | Under Review | [v1][d3]   | N/A                         | Inactive |
 | eFuse          | Nov/19/2023          | Under Review | [v1][d4]   | N/A                         | Inactive |
-| RTC            | Apr/28/2024          | Under Review | [v9][d5]   | N/A                         | Inochi   |
+| RTC            | Apr/28/2024          | Under Review | [v9][d5]   | N/A                         | Inactive |
 | Timer          | Jan/25/2024          | Under Review | [v2][d6]   | N/A                         | Inochi   |
 | Watchdog       | Jan/25/2024          | Under Review | [v2][d7]   | N/A                         | Inochi   |
 | PinCtrl        | Aug/02/2024          | **Accepted** | [v4][d8]   | Applied to linux-pinctrl/for-next and sophgo/for-next，expected to be picked in 6.12 |          |

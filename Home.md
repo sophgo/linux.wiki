@@ -36,7 +36,7 @@ Notes:
 | USB            | Mar/26/2024          | **Accepted** | [v1][d16]  | 6.10                        | Inochi   |
 | USB phy        | May/05/2024          | Under Review | [v3][d18]  | N/A                         | Inochi   |
 | SPI Nor        | Apr/27/2024          | Under Review | [v1][d20]  | N/A                         | Inactive |
-| Thermal        | Jul/16/2024          | Under Review | [v4][d21]  | N/A                         | Inactive |
+| Thermal        | Jul/16/2024          | Under Review | [v4][d21]  | N/A                         | Haylen Chu |
 | Mailbox        | Jul/15/2024          | Under Review | [v2][d23]  | N/A                         | Inactive |
 | SARADC         | Aug/29/2024          | Under Review | [v5][d24]  | N/A                         | Thomas Bonnefille |
 | DRM            | N/A                  | Not Started  | -          | N/A                         |          |

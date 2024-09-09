@@ -37,11 +37,11 @@ Note: **"Patch Submitted Date"** and **"Link"** refer to the time when the lates
 | Thermal        | Jul/16/2024          | Under Review | [v4][d21]  | N/A                         |
 | Mailbox        | Jul/15/2024          | Under Review | [v2][d23]  | N/A                         |
 | SARADC         | Aug/29/2024          | Under Review | [v5][d24]  | N/A                         |
-| drm         | -          | - | - | N/A                         |
-| media         | -          | - | - | N/A                         |
-| tpu         | -          | - | - | N/A                         |
-| remoteproc         | -          | - | - | N/A                         |
-| eth         | -          | - | - | N/A                         |
+| DRM            | -                    | -            | -          | N/A                         |
+| Media          | -                    | -            | -          | N/A                         |
+| TPU            | -                    | -            | -          | N/A                         |
+| Remote-proc    | -                    | -            | -          | N/A                         |
+| ETH            | -                    | -            | -          | N/A                         |
 
 ## [Milk-V Pioneer (SG2042)](https://milkv.io/docs/pioneer/overview)
 

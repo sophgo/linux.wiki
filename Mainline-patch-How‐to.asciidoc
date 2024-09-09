@@ -4,7 +4,7 @@ It is not permitted to submit vendor code directly.
 
 In addition to keeping the rule of the upstream project (Linux, SBI, U-boot and others), it is necessary to keep the code and design generic.
 
-If you want to abandon your patch (only related to Sophgo), please email inochiama@outlook.com. I will take care of the rest.
+If you want to abandon your patch (only related to Sophgo), please email inochiama@outlook.com[Inochi]. I will take care of the rest.
 
 ## Introduction
 

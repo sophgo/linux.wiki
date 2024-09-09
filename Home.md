@@ -29,8 +29,8 @@ Notes:
 | SPI & I2C      | Feb/08/2024          | **Accepted** | [v2][d9]   | 6.10                        |          |
 | PWM            | May/01/2024          | Under Review | [v7][d10]  | N/A                         | Inactive |
 | SysCtrl        | Feb/14/2024          | Under Review | [v3][d11]  | N/A                         | Inochi   |
-| MMC(driver)    | Feb/17/2024          | **Accepted** | [v1][d12]  | 6.9                         |          |
-| MMC(DTS)       | Feb/17/2024          | **Accepted** | [RFC][d13] | 6.10                        |          |
+| SDHCI (driver) | Feb/17/2024          | **Accepted** | [v1][d12]  | 6.9                         |          |
+| SDHCI (DTS)    | Feb/17/2024          | **Accepted** | [RFC][d13] | 6.10                        |          |
 | DMA-MUX        | Sep/02/2024          | Under Review | [v13][d15] | N/A                         | Inochi   |
 | DMA            | Apr/12/2024          | **Accepted** | [v1][d17]  | Applied to sophgo/for-next，expected to be picked in 6.12 |          |
 | USB            | Mar/26/2024          | **Accepted** | [v1][d16]  | 6.10                        | Inochi   |
@@ -54,7 +54,7 @@ Notes:
 | Reset          | Jan/30/2024          | **Accepted** | [v3][p3]  | 6.9                         |         |
 | PinMux         | N/A                  | Not Started  |           | N/A                         | Inochi  |
 | GPIO           | Aug/19/2024          | **Accepted** | [v1][p7]  | Applied to sophgo/for-next，expected to be picked in 6.12 |         |
-| MMC            | Aug/05/2024          | **Accepted** | [v6][p5]  | Applied to mmc/next & sophgo/for-next，expected to be picked in 6.12 |         |
+| SDHCI           | Aug/05/2024          | **Accepted** | [v6][p5]  | Applied to mmc/next & sophgo/for-next，expected to be picked in 6.12 |         |
 | I2C            | Jul/29/2024          | **Accepted** | [v2][p6]  | Applied to sophgo/for-next，expected to be picked in 6.12 |         |
 | PWM            | Sep/05/2024          | Under Review | [v1][p8]  | N/A                         | Chen    |
 | HWMON MCU      | Aug/17/2024          | **Accepted** | [v11][p4] | Applied to linux-staging/hwmon-next & sophgo/for-next，expected to be picked in 6.12 |         |

@@ -1,0 +1,383 @@
+Welcome to the Sophgo linux wiki!
+
+**This wiki will collect activities related to Linux upstream for Sophgo products.**
+
+If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
+
+== Upstream Status
+
+Notes:
+
+- **"Patch Submitted Date"** and **"Link"** refer to the time when the latest patchset was submitted and the corresponding mailist link.
+- If the **"Comments"** column is marked as "Inactive", it means that the patch submitter is no longer active and hopes that someone new will take over. If you wish to take over, please contact the original author privately to ensure that there are no conflicts and a smooth handover. Please contact us (Chen Wang <unicorn_wang@outlook.com>) after confirmation of handover to update the content of "Comments" column.
+
+**Last updated: Sep/06/2024**
+
+
+=== CV18XX Series
+
+.Peripherals Status
+|===
+2+| Component | Patch Submitted Date | Status | Link | In mainline since version x | Comments
+
+2+| GPIO
+| Oct/19/2023
+| **Accepted**
+| https://lore.kernel.org/linux-riscv/IA1PR20MB4953C1E5F9EAA3699EA1D3DDBBD5A@IA1PR20MB4953.namprd20.prod.outlook.com/[v4]
+| 6.8
+|
+
+2+| Clock
+| Mar/09/2024
+| **Accepted**
+| https://lore.kernel.org/lkml/IA1PR20MB4953512A4DCAF293D7B1CBC2BB262@IA1PR20MB4953.namprd20.prod.outlook.com/[v9]
+| 6.10
+|
+
+2+| Reset
+| Nov/13/2023
+| Under Review
+| https://lore.kernel.org/linux-riscv/20231113005503.2423-1-jszhang@kernel.org/[v1]
+| N/A
+| Inactive
+
+2+| eFuse
+| Nov/19/2023
+| Under Review
+| https://lore.kernel.org/linux-riscv/20231119131332.999-1-jszhang@kernel.org/[v1]
+| N/A
+| Inactive
+
+2+| RTC
+| Apr/28/2024
+| Under Review
+| https://lore.kernel.org/linux-riscv/20240428060848.706573-1-qiujingbao.dlmu@gmail.com/[v9]
+| N/A
+| Inactive
+
+2+| Timer
+| Jan/25/2024
+| Under Review
+| https://lore.kernel.org/linux-riscv/DM6PR20MB23167ABF18C1F004A5710D4FAB7A2@DM6PR20MB2316.namprd20.prod.outlook.com/[v2]
+| N/A
+| Inochi
+
+2+| Watchdog
+| Jan/25/2024
+| Under Review
+| https://lore.kernel.org/linux-riscv/DM6PR20MB2316366FC9ADCBC7B6E9C289AB7A2@DM6PR20MB2316.namprd20.prod.outlook.com/[v2]
+| N/A
+| Inochi
+
+2+| PinCtrl
+| Aug/02/2024
+| **Accepted**
+| https://lore.kernel.org/linux-riscv/IA1PR20MB4953DC78BB0FE0C57EA94F91BBB32@IA1PR20MB4953.namprd20.prod.outlook.com/[v4]
+| Applied to linux-pinctrl/for-next and sophgo/for-next，expected to be picked in 6.12
+|
+
+2+| SPI
+| Feb/08/2024
+| **Accepted**
+| https://lore.kernel.org/linux-riscv/IA1PR20MB49539A9C5F5CFF6644ED2C2ABB442@IA1PR20MB4953.namprd20.prod.outlook.com/[v2]
+| 6.10
+|
+
+2+| I2C
+| Feb/08/2024
+| **Accepted**
+| https://lore.kernel.org/linux-riscv/IA1PR20MB49539A9C5F5CFF6644ED2C2ABB442@IA1PR20MB4953.namprd20.prod.outlook.com/[v2]
+| 6.10
+|
+
+2+| PWM
+| May/01/2024
+| Under Review
+| https://lore.kernel.org/linux-pwm/20240501083242.773305-1-qiujingbao.dlmu@gmail.com/[v7]
+| N/A
+| Inactive
+
+2+| SysCtrl
+| Feb/14/2024
+| Under Review
+| https://lore.kernel.org/linux-riscv/PH7PR20MB4962F822A64CB127911978AABB4E2@PH7PR20MB4962.namprd20.prod.outlook.com/[v3]
+| N/A
+| Inochi
+
+.2+| SDHCI
+| driver
+| Feb/17/2024
+| **Accepted**
+| https://lore.kernel.org/linux-riscv/20240217144202.3808-1-jszhang@kernel.org/[v1]
+| 6.9
+|
+
+| DTS (SD)
+| Feb/17/2024
+| **Accepted**
+| https://lore.kernel.org/linux-riscv/20240217144826.3944-1-jszhang@kernel.org/[RFC]
+| 6.10
+|
+
+2+| DMA-MUX
+| Sep/02/2024
+| Under Review
+| https://lore.kernel.org/linux-riscv/IA1PR20MB49539E5AB43E44E9DE5473F1BB922@IA1PR20MB4953.namprd20.prod.outlook.com/[v13]
+| N/A
+| Inochi
+
+2+| DMA
+| Apr/12/2024
+| **Accepted**
+| https://lore.kernel.org/lkml/IA1PR20MB4953BD73E12B8A1CDBD9E1A3BB042@IA1PR20MB4953.namprd20.prod.outlook.com/[v1]
+| Applied to sophgo/for-next，expected to be picked in 6.12
+|
+
+.2+| USB
+| driver
+| Mar/26/2024
+| **Accepted**
+| https://lore.kernel.org/linux-riscv/IA1PR20MB49537ED844CEBF19880326CEBB352@IA1PR20MB4953.namprd20.prod.outlook.com/[v1]
+| 6.10
+| Inochi
+
+| phy
+| May/05/2024
+| Under Review
+| https://lore.kernel.org/linux-riscv/IA1PR20MB4953C1876484E149AA390DD5BB1D2@IA1PR20MB4953.namprd20.prod.outlook.com/[v3]
+| N/A
+| Inochi
+
+2+| SPI Nor
+| Apr/27/2024
+| Under Review
+| https://lore.kernel.org/linux-riscv/20240427075426.662671-1-qiujingbao.dlmu@gmail.com/[v1]
+| N/A
+| Inactive
+
+2+| Thermal
+| Jul/16/2024
+| Under Review
+| https://lore.kernel.org/linux-riscv/SEYPR01MB422158B2766DA03728AD90CBD7A22@SEYPR01MB4221.apcprd01.prod.exchangelabs.com/[v4]
+| N/A
+| Haylen Chu
+
+
+2+| SARADC
+| Aug/29/2024
+| Under Review
+| https://lore.kernel.org/linux-riscv/20240829-sg2002-adc-v5-0-aacb381e869b@bootlin.com/[v5]
+| N/A
+| Thomas Bonnefille
+
+2+| ETH
+| N/A
+| Not Started
+| -
+| N/A
+|
+
+.3+| Remote-proc
+| Mailbox
+| Jul/15/2024
+| Under Review
+| https://lore.kernel.org/linux-riscv/SYBP282MB223825D5903777B937A8A377C4A02@SYBP282MB2238.AUSP282.PROD.OUTLOOK.COM/[v2]
+| N/A
+| Inactive
+
+| small core
+| N/A
+| Not Started
+| -
+| N/A
+|
+
+| 8051
+| N/A
+| Not Started
+| -
+| N/A
+|
+
+2+| DRM
+| N/A
+| Not Started
+| -
+| N/A
+|
+
+2+| Media
+| N/A
+| Not Started
+| -
+| N/A
+|
+
+2+| TPU
+| N/A
+| Not Started
+| -
+| N/A
+|
+
+|===
+
+.Board Status
+|===
+2+| Board | Patch Submitted Date | Status | Link | In mainline since version x | Comments
+
+| https://milkv.io/duo[Duo]
+| Minimal
+| Oct/06/2023
+| **Accepted**
+| https://lore.kernel.org/linux-riscv/20231006121449.721-1-jszhang@kernel.org/[v2]
+| 6.7
+|
+
+
+| https://milkv.io/docs/duo/getting-started/duos[Duo-S]
+| Minimal
+| Apr/21/2024
+| Under Review
+| https://lore.kernel.org/linux-riscv/20240421055710.143617-1-michael.opdenacker@bootlin.com/[v6]
+| N/A
+| Inactive
+
+.2+| https://en.sophgo.com/product/introduce/huashan.html[Huashan Pi]
+| Minimal
+| Oct/19/2023
+| **Accepted**
+| https://lore.kernel.org/linux-riscv/IA1PR20MB495399CAF2EEECC206ADA7ABBBD5A@IA1PR20MB4953.namprd20.prod.outlook.com/[v4]
+| 6.8
+|
+
+| SDHCI (SD)
+| Jul/23/2024
+| **Accepted**
+| https://lore.kernel.org/linux-riscv/IA1PR20MB49538AC83C5DB314D10F7186BBA92@IA1PR20MB4953.namprd20.prod.outlook.com/[v1]
+| Applied to sophgo/for-next，expected to be picked in 6.12
+|
+
+
+| https://wiki.sipeed.com/hardware/zh/lichee/RV_Nano/1_intro.html[LicheeRV Nano]
+| Minimal
+| Jul/11/2024
+| **Accepted**
+| https://lore.kernel.org/linux-riscv/20240711-sg2002-v4-0-d97ec2367095@bootlin.com/[v4]
+| Bindings part is expected to be picked in 6.12, DTS part needs rework
+|
+
+|===
+
+=== SG2042
+
+.Peripherals Status
+|===
+2+| Component | Patch Submitted Date | Status | Link | In mainline since version x | Comments
+
+2+| Clock
+| Jun/06/2024
+| **Accepted**
+| https://lore.kernel.org/linux-riscv/cover.1717661798.git.unicorn_wang@outlook.com/[v16]
+| 6.11
+|
+
+2+| Reset
+| Jan/30/2024
+| **Accepted**
+| https://lore.kernel.org/linux-riscv/cover.1706577450.git.unicorn_wang@outlook.com/[v3]
+| 6.9
+|
+
+2+| PinMux
+| N/A
+| Not Started
+|
+| N/A
+| Inochi
+
+2+| GPIO
+| Aug/19/2024
+| **Accepted**
+| https://lore.kernel.org/linux-riscv/20240819080851.1954691-1-unicornxw@gmail.com/[v1]
+| Applied to sophgo/for-next，expected to be picked in 6.12
+|
+
+2+| SDHCI
+| Aug/05/2024
+| **Accepted**
+| https://lore.kernel.org/linux-riscv/cover.1722847198.git.unicorn_wang@outlook.com/[v6]
+| Applied to mmc/next & sophgo/for-next，expected to be picked in 6.12
+|
+
+2+| I2C
+| Jul/29/2024
+| **Accepted**
+| https://lore.kernel.org/linux-riscv/IA1PR20MB4953DB82FB7D75BF8409FFF4BBB72@IA1PR20MB4953.namprd20.prod.outlook.com/[v2]
+| Applied to sophgo/for-next，expected to be picked in 6.12
+|
+
+2+| PWM
+| Sep/05/2024
+| Under Review
+| https://lore.kernel.org/linux-riscv/cover.1725536870.git.unicorn_wang@outlook.com/[v1]
+| N/A
+| Chen
+
+2+| HWMON MCU
+| Aug/17/2024
+| **Accepted**
+| https://lore.kernel.org/linux-riscv/IA1PR20MB4953DF0AE7210A6D74162952BB822@IA1PR20MB4953.namprd20.prod.outlook.com/[v11]
+| Applied to linux-staging/hwmon-next & sophgo/for-next，expected to be picked in 6.12
+|
+
+2+| Thermal Control
+| N/A
+| Under Dev~
+|
+| N/A
+| Chen
+
+2+| MTD
+| N/A
+| Not Started
+|
+| N/A
+|
+
+2+| Network
+| N/A
+| Not Started
+|
+| N/A
+|
+
+2+| PCIe
+| N/A
+| Not Started
+|
+| N/A
+|
+
+2+| Key Poweroff
+| N/A
+| Under Dev~
+|
+| N/A
+| Chen
+
+|===
+
+.Board Status
+|===
+2+| Board | Patch Submitted Date | Status | Link | In mainline since version x | Comments
+
+| https://milkv.io/docs/pioneer/overview[Milk-V Pioneer]
+| Minimal
+| Oct/07/2023
+| **Accepted**
+| https://lore.kernel.org/linux-riscv/cover.1696663037.git.unicorn_wang@outlook.com/[v5]
+| 6.7
+|
+
+|===

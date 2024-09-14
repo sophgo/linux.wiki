@@ -11,7 +11,7 @@ Notes:
 - **"Patch Submitted Date"** and **"Link"** refer to the time when the latest patchset was submitted and the corresponding mailist link.
 - If the **"Comments"** column is marked as "Inactive", it means that the patch submitter is no longer active and hopes that someone new will take over. If you wish to take over, please contact the original author privately to ensure that there are no conflicts and a smooth handover. Please contact us (Chen Wang <unicorn_wang@outlook.com>) after confirmation of handover to update the content of "Comments" column.
 
-**Last updated: Sep/06/2024**
+**Last updated: Sep/14/2024**
 
 
 === CV18XX Series
@@ -73,7 +73,7 @@ Notes:
 | Aug/02/2024
 | **Accepted**
 | https://lore.kernel.org/linux-riscv/IA1PR20MB4953DC78BB0FE0C57EA94F91BBB32@IA1PR20MB4953.namprd20.prod.outlook.com/[v4]
-| Applied to linux-pinctrl/for-next and sophgo/for-next，expected to be picked in 6.12
+| Applied to linux-pinctrl/for-next and sophgo/for-next, expected to be picked in 6.12. DTS part may be delayed to 6.13.
 |
 
 2+| SPI
@@ -320,7 +320,7 @@ Notes:
 2+| PWM
 | Sep/05/2024
 | Under Review
-| https://lore.kernel.org/linux-riscv/cover.1725536870.git.unicorn_wang@outlook.com/[v1]
+| https://lore.kernel.org/linux-riscv/cover.1725931796.git.unicorn_wang@outlook.com/[v2]
 | N/A
 | Chen
 
@@ -354,10 +354,10 @@ Notes:
 
 2+| PCIe
 | N/A
-| Not Started
+| Under Dev~
 |
 | N/A
-|
+| Chen
 
 2+| Key Poweroff
 | N/A

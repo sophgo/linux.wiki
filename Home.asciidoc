@@ -366,6 +366,20 @@ Notes:
 | N/A
 | Chen
 
+2+| SPI
+| N/A
+| Not Started
+|
+| N/A
+|
+
+2+| RTC
+| N/A
+| Not Started
+|
+| N/A
+|
+
 |===
 
 .Board Status

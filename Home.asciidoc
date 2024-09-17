@@ -395,3 +395,98 @@ Notes:
 |
 
 |===
+
+=== SG2044
+
+.Peripherals Status
+|===
+2+| Component | Patch Submitted Date | Status | Link | In mainline since version x | Comments
+
+.3+| Syscon _(XXX)_
+| Clock
+|
+|
+|
+|
+|
+
+| Pinctrl
+|
+|
+|
+|
+|
+
+| Reset
+|
+|
+|
+|
+|
+
+2+| GPIO
+|
+|
+|
+|
+|
+
+2+| SPI
+|
+|
+|
+|
+|
+
+2+| I2C
+|
+|
+|
+|
+|
+
+2+| HWMON MCU
+| Follow SG2042
+| -
+| -
+| -
+| -
+
+.2+| PCIe
+| host
+|
+|
+|
+|
+|
+
+| intc
+|
+|
+|
+|
+|
+
+.2+| Ethernet
+| gmac
+|
+|
+|
+|
+|
+
+| phy
+|
+|
+|
+|
+|
+
+2+| PWM
+| _Unknown, Maybe Follow SG2042_
+| -
+| -
+| -
+| -
+
+|===

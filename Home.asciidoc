@@ -402,7 +402,7 @@ Notes:
 |===
 2+| Component | Patch Submitted Date | Status | Link | In mainline since version x | Comments
 
-.3+| Syscon _(XXX)_
+| Syscon _(XXX)_
 | Clock
 |
 |
@@ -410,14 +410,14 @@ Notes:
 |
 |
 
-| Pinctrl
+2+| Pinctrl
 |
 |
 |
 |
 |
 
-| Reset
+2+| Reset
 |
 |
 |

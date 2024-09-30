@@ -11,7 +11,7 @@ Notes:
 - **"Patch Submitted Date"** and **"Link"** refer to the time when the latest patchset was submitted and the corresponding mailist link.
 - If the **"Comments"** column is marked as "Inactive", it means that the patch submitter is no longer active and hopes that someone new will take over. If you wish to take over, please contact the original author privately to ensure that there are no conflicts and a smooth handover. Please contact us (Chen Wang <unicorn_wang@outlook.com>) after confirmation of handover to update the content of "Comments" column.
 
-**Last updated: Sep/14/2024**
+**Last updated: Sep/30/2024**
 
 
 === CV18XX Series
@@ -73,8 +73,8 @@ Notes:
 | Aug/02/2024
 | **Accepted**
 | https://lore.kernel.org/linux-riscv/IA1PR20MB4953DC78BB0FE0C57EA94F91BBB32@IA1PR20MB4953.namprd20.prod.outlook.com/[v4]
-| Applied to linux-pinctrl/for-next and sophgo/for-next, expected to be picked in 6.12. DTS part may be delayed to 6.13.
-|
+| 6.12
+| DTS part will be delayed to 6.13.
 
 2+| SPI
 | Feb/08/2024
@@ -130,7 +130,7 @@ Notes:
 | Apr/12/2024
 | **Accepted**
 | https://lore.kernel.org/lkml/IA1PR20MB4953BD73E12B8A1CDBD9E1A3BB042@IA1PR20MB4953.namprd20.prod.outlook.com/[v1]
-| Applied to sophgo/for-next，expected to be picked in 6.12
+| 6.12
 |
 
 .2+| USB
@@ -255,17 +255,24 @@ Notes:
 | Jul/23/2024
 | **Accepted**
 | https://lore.kernel.org/linux-riscv/IA1PR20MB49538AC83C5DB314D10F7186BBA92@IA1PR20MB4953.namprd20.prod.outlook.com/[v1]
-| Applied to sophgo/for-next，expected to be picked in 6.12
+| 6.12
 |
 
 
-| https://wiki.sipeed.com/hardware/zh/lichee/RV_Nano/1_intro.html[LicheeRV Nano]
-| Minimal
+.2+| https://wiki.sipeed.com/hardware/zh/lichee/RV_Nano/1_intro.html[LicheeRV Nano]
+| Minimal (bindings part)
 | Jul/11/2024
 | **Accepted**
 | https://lore.kernel.org/linux-riscv/20240711-sg2002-v4-0-d97ec2367095@bootlin.com/[v4]
-| Bindings part is expected to be picked in 6.12, DTS part needs rework
+| 6.12
 |
+
+| Minimal (DTS part)
+| Jul/11/2024
+| Under Review
+| https://lore.kernel.org/linux-riscv/20240711-sg2002-v4-0-d97ec2367095@bootlin.com/[v4]
+| N/A
+| Needs rework
 
 |===
 
@@ -300,21 +307,21 @@ Notes:
 | Aug/19/2024
 | **Accepted**
 | https://lore.kernel.org/linux-riscv/20240819080851.1954691-1-unicornxw@gmail.com/[v1]
-| Applied to sophgo/for-next，expected to be picked in 6.12
+| 6.12
 |
 
 2+| SDHCI
 | Aug/05/2024
 | **Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1722847198.git.unicorn_wang@outlook.com/[v6]
-| Applied to mmc/next & sophgo/for-next，expected to be picked in 6.12
+| 6.12
 |
 
 2+| I2C
 | Jul/29/2024
 | **Accepted**
 | https://lore.kernel.org/linux-riscv/IA1PR20MB4953DB82FB7D75BF8409FFF4BBB72@IA1PR20MB4953.namprd20.prod.outlook.com/[v2]
-| Applied to sophgo/for-next，expected to be picked in 6.12
+| 6.12
 |
 
 2+| PWM
@@ -328,7 +335,7 @@ Notes:
 | Aug/17/2024
 | **Accepted**
 | https://lore.kernel.org/linux-riscv/IA1PR20MB4953DF0AE7210A6D74162952BB822@IA1PR20MB4953.namprd20.prod.outlook.com/[v11]
-| Applied to linux-staging/hwmon-next & sophgo/for-next，expected to be picked in 6.12
+| 6.12
 |
 
 2+| Thermal Control

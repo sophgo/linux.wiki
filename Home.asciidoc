@@ -409,8 +409,36 @@ Notes:
 |===
 2+| Component | Patch Submitted Date | Status | Link | In mainline since version x | Comments
 
-| Syscon _(XXX)_
-| Clock
+2+| SSWI
+|
+|
+|
+|
+|
+
+.3+| Minimal
+| UART
+|
+|
+|
+|
+|
+
+| SDHCI
+|
+|
+|
+|
+|
+
+| DTS
+|
+|
+|
+|
+|
+
+2+| Clock
 |
 |
 |
@@ -425,11 +453,11 @@ Notes:
 |
 
 2+| Reset
-|
-|
-|
-|
-|
+| -
+| -
+| -
+| -
+| Only DTS file
 
 2+| GPIO
 |
@@ -438,7 +466,7 @@ Notes:
 |
 |
 
-2+| SPI
+2+| SPI FMC
 |
 |
 |

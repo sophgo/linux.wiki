@@ -345,7 +345,7 @@ Notes:
 | N/A
 | Chen
 
-2+| MTD
+2+| SPI FMC
 | N/A
 | Not Started
 |
@@ -446,18 +446,18 @@ Notes:
 |
 
 2+| Pinctrl
+| 
 |
 |
 |
-|
-|
+| Should Follow SG2042, with different value reported
 
 2+| Reset
 | -
 | -
 | -
 | -
-| Only DTS file
+| Only DTS file, Follow minimum DTS
 
 2+| GPIO
 |
@@ -481,14 +481,21 @@ Notes:
 |
 
 2+| HWMON MCU
-| Follow SG2042
 | -
 | -
 | -
 | -
+| Should Follow SG2042
 
-.2+| PCIe
+.3+| PCIe
 | host
+|
+|
+|
+|
+|
+
+| phy
 |
 |
 |
@@ -518,10 +525,16 @@ Notes:
 |
 
 2+| PWM
+| 
+| 
+| 
+| 
 | _Unknown, Maybe Follow SG2042_
-| -
-| -
-| -
-| -
+
+|===
+
+.Board Status
+|===
+2+| Board | Patch Submitted Date | Status | Link | In mainline since version x | Comments
 
 |===

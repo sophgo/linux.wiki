@@ -410,10 +410,10 @@ Notes:
 2+| Component | Patch Submitted Date | Status | Link | In mainline since version x | Comments
 
 2+| SSWI
-|
-|
-|
-|
+| Oct/05/2024
+| Under Review
+| https://lore.kernel.org/all/20241004080557.2262872-1-inochiama@gmail.com/[v1]
+| 
 |
 
 .3+| Minimal

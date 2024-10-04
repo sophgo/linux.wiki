@@ -466,13 +466,6 @@ Notes:
 |
 |
 
-2+| SPI FMC
-|
-|
-|
-|
-|
-
 2+| I2C
 |
 |
@@ -509,7 +502,7 @@ Notes:
 |
 |
 
-.2+| Ethernet
+.2+| Ethernet (1G)
 | gmac
 |
 |
@@ -530,6 +523,13 @@ Notes:
 | 
 | 
 | _Unknown, Maybe Follow SG2042_
+
+2+| SPI FMC
+|
+|
+|
+|
+|
 
 |===
 

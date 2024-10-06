@@ -12,7 +12,7 @@ We are currently mainly responsible for reviewing and collecting DTS changes und
 
 - Starting from RC1 (**"checkpoint 2"** in the picture), we will begin to collect "new feature" patches for the next cycle. After the patches pass review and are approved, we will collect it under branch "for-next" in <https://github.com/sophgo/linux>.
 
-**Note: The above "fixes"/"for-next" branch has been registered to linux-next and will be automatically pulled by the linux-next warehouse. **
+**Note: The above "fixes"/"for-next" branch has been registered to linux-next and will be automatically pulled by the linux-next warehouse.**
 
 - Starting from RC6 (**"checkpoint 3"** in the picture), we will collect DTS changes under `arch/riscv/boot/dts/sophgo/` and submitting Pull Request to Upstream. The pre-condition of these changes will be collected is that the relevant bindings definitions and drivers are already in the kernel mainline, or have been reviewed and picked into the relevant next branch warehouse by corresponding subsystem maintainers.
 

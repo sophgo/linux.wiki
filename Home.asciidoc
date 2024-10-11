@@ -2,6 +2,8 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
+**[Last updated: Oct/11/2024]**
+
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
 == Upstream Status
@@ -10,8 +12,6 @@ Notes:
 
 - **"Patch Submitted Date"** and **"Link"** refer to the time when the latest patchset was submitted and the corresponding mailist link.
 - If the **"Comments"** column is marked as "Inactive", it means that the patch submitter is no longer active and hopes that someone new will take over. If you wish to take over, please contact the original author privately to ensure that there are no conflicts and a smooth handover. Please contact us (Chen Wang <unicorn_wang@outlook.com>) after confirmation of handover to update the content of "Comments" column.
-
-**Last updated: Sep/30/2024**
 
 
 === CV18XX Series
@@ -268,11 +268,11 @@ Notes:
 |
 
 | Minimal (DTS part)
-| Jul/11/2024
+| Oct/10/2024
 | Under Review
-| https://lore.kernel.org/linux-riscv/20240711-sg2002-v4-0-d97ec2367095@bootlin.com/[v4]
+| https://lore.kernel.org/linux-riscv/20241010-sg2002-v5-0-a0f2e582b932@bootlin.com/[v5]
 | N/A
-| Needs rework
+|
 
 |===
 
@@ -327,7 +327,7 @@ Notes:
 2+| PWM
 | Sep/05/2024
 | Under Review
-| https://lore.kernel.org/linux-riscv/cover.1725931796.git.unicorn_wang@outlook.com/[v2]
+| https://lore.kernel.org/linux-riscv/cover.1728355974.git.unicorn_wang@outlook.com/[v3]
 | N/A
 | Chen
 
@@ -368,8 +368,8 @@ Notes:
 
 2+| Key Poweroff
 | N/A
-| Under Dev~
-|
+| Under Review
+| https://lore.kernel.org/linux-riscv/cover.1728350655.git.unicorn_wang@outlook.com/[v1]
 | N/A
 | Chen
 
@@ -410,17 +410,17 @@ Notes:
 2+| Component | Patch Submitted Date | Status | Link | In mainline since version x | Comments
 
 2+| SSWI
-| Oct/05/2024
+| Oct/10/2024
 | Under Review
-| https://lore.kernel.org/all/20241004080557.2262872-1-inochiama@gmail.com/[v1]
+| https://lore.kernel.org/linux-riscv/20241009224410.53188-1-inochiama@gmail.com/[v2]
 | 
 |
 
 .3+| Minimal
 | UART
-|
-|
-|
+| Oct/10/2024
+| Under Review
+| https://lore.kernel.org/linux-serial/20241009233908.153188-1-inochiama@gmail.com/[v1]
 |
 |
 

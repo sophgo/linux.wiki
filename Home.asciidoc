@@ -325,7 +325,7 @@ Notes:
 |
 
 2+| PWM
-| Sep/05/2024
+| Oct/08/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/cover.1728355974.git.unicorn_wang@outlook.com/[v3]
 | N/A
@@ -367,7 +367,7 @@ Notes:
 | Chen
 
 2+| Key Poweroff
-| N/A
+| Oct/08/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/cover.1728350655.git.unicorn_wang@outlook.com/[v1]
 | N/A

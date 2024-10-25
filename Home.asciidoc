@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Oct/11/2024]**
+**[Last updated: Oct/25/2024]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -74,7 +74,7 @@ Notes:
 | **Accepted**
 | https://lore.kernel.org/linux-riscv/IA1PR20MB4953DC78BB0FE0C57EA94F91BBB32@IA1PR20MB4953.namprd20.prod.outlook.com/[v4]
 | 6.12
-| DTS part will be delayed to 6.13.
+| DTS part has been applied on for-next of dts, will be pulled in 6.13.
 
 2+| SPI
 | Feb/08/2024
@@ -156,19 +156,19 @@ Notes:
 | Inactive
 
 2+| Thermal
-| Jul/16/2024
+| Oct/14/2024
 | Under Review
-| https://lore.kernel.org/linux-riscv/SEYPR01MB422158B2766DA03728AD90CBD7A22@SEYPR01MB4221.apcprd01.prod.exchangelabs.com/[v4]
+| https://lore.kernel.org/linux-riscv/20241014073813.23984-1-heylenay@4d2.org/[v5]
 | N/A
 | Haylen Chu
 
 
 2+| SARADC
 | Aug/29/2024
-| Under Review
+| **Accepted**
 | https://lore.kernel.org/linux-riscv/20240829-sg2002-adc-v5-0-aacb381e869b@bootlin.com/[v5]
-| N/A
-| Thomas Bonnefille
+| 6.12
+| DTS part will be pulled in v6.13.
 
 2+| ETH
 | N/A
@@ -269,10 +269,10 @@ Notes:
 
 | Minimal (DTS part)
 | Oct/10/2024
-| Under Review
+| **Accepted**
 | https://lore.kernel.org/linux-riscv/20241010-sg2002-v5-0-a0f2e582b932@bootlin.com/[v5]
-| N/A
-|
+| 
+| Appled on for-next of dts tree, will be pulled in v6.13.
 
 |===
 
@@ -296,10 +296,10 @@ Notes:
 | 6.9
 |
 
-2+| PinMux
-| N/A
-| Not Started
-|
+2+| PinCtrl
+| Oct/24/2024
+| Under Review
+| https://lore.kernel.org/linux-riscv/20241024064356.865055-1-inochiama@gmail.com/[v1]
 | N/A
 | Inochi
 
@@ -325,9 +325,9 @@ Notes:
 |
 
 2+| PWM
-| Oct/08/2024
+| Oct/25/2024
 | Under Review
-| https://lore.kernel.org/linux-riscv/cover.1728355974.git.unicorn_wang@outlook.com/[v3]
+| https://lore.kernel.org/linux-riscv/cover.1729843087.git.unicorn_wang@outlook.com/[v5]
 | N/A
 | Chen
 
@@ -371,7 +371,7 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-riscv/cover.1728350655.git.unicorn_wang@outlook.com/[v1]
 | N/A
-| Chen
+| Applied to for-next of dts tree, expected to be pulled in v6.13.
 
 2+| SPI
 | N/A
@@ -410,17 +410,17 @@ Notes:
 2+| Component | Patch Submitted Date | Status | Link | In mainline since version x | Comments
 
 2+| SSWI
-| Oct/10/2024
+| Oct/22/2024
 | Under Review
-| https://lore.kernel.org/linux-riscv/20241009224410.53188-1-inochiama@gmail.com/[v2]
+| https://lore.kernel.org/linux-riscv/20241022040218.450573-1-inochiama@gmail.com/[v4]
 | 
 |
 
 .3+| Minimal
 | UART
-| Oct/10/2024
+| Oct/24/2024
 | Under Review
-| https://lore.kernel.org/linux-serial/20241009233908.153188-1-inochiama@gmail.com/[v1]
+| https://lore.kernel.org/linux-serial/20241024062105.782330-1-inochiama@gmail.com/[v3]
 |
 |
 
@@ -504,9 +504,9 @@ Notes:
 
 .2+| Ethernet (1G)
 | gmac
-|
-|
-|
+| Oct/25/2024
+| Under Review
+| https://lore.kernel.org/linux-riscv/20241025011000.244350-1-inochiama@gmail.com/[v2]
 |
 |
 

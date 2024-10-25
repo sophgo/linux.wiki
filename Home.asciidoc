@@ -38,35 +38,35 @@ Notes:
 | Nov/13/2023
 | Under Review
 | https://lore.kernel.org/linux-riscv/20231113005503.2423-1-jszhang@kernel.org/[v1]
-| N/A
+| 
 | Inactive
 
 2+| eFuse
 | Nov/19/2023
 | Under Review
 | https://lore.kernel.org/linux-riscv/20231119131332.999-1-jszhang@kernel.org/[v1]
-| N/A
+| 
 | Inactive
 
 2+| RTC
 | Apr/28/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/20240428060848.706573-1-qiujingbao.dlmu@gmail.com/[v9]
-| N/A
+| 
 | Inactive
 
 2+| Timer
 | Jan/25/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/DM6PR20MB23167ABF18C1F004A5710D4FAB7A2@DM6PR20MB2316.namprd20.prod.outlook.com/[v2]
-| N/A
+| 
 | Inochi
 
 2+| Watchdog
 | Jan/25/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/DM6PR20MB2316366FC9ADCBC7B6E9C289AB7A2@DM6PR20MB2316.namprd20.prod.outlook.com/[v2]
-| N/A
+| 
 | Inochi
 
 2+| PinCtrl
@@ -94,14 +94,14 @@ Notes:
 | May/01/2024
 | Under Review
 | https://lore.kernel.org/linux-pwm/20240501083242.773305-1-qiujingbao.dlmu@gmail.com/[v7]
-| N/A
+| 
 | Inactive
 
 2+| SysCtrl
 | Feb/14/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/PH7PR20MB4962F822A64CB127911978AABB4E2@PH7PR20MB4962.namprd20.prod.outlook.com/[v3]
-| N/A
+| 
 | Inochi
 
 .2+| SDHCI
@@ -123,7 +123,7 @@ Notes:
 | Sep/02/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/IA1PR20MB49539E5AB43E44E9DE5473F1BB922@IA1PR20MB4953.namprd20.prod.outlook.com/[v13]
-| N/A
+| 
 | Inochi
 
 2+| DMA
@@ -145,21 +145,21 @@ Notes:
 | May/05/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/IA1PR20MB4953C1876484E149AA390DD5BB1D2@IA1PR20MB4953.namprd20.prod.outlook.com/[v3]
-| N/A
+| 
 | Inochi
 
 2+| SPI Nor
 | Apr/27/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/20240427075426.662671-1-qiujingbao.dlmu@gmail.com/[v1]
-| N/A
+| 
 | Inactive
 
 2+| Thermal
 | Oct/14/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/20241014073813.23984-1-heylenay@4d2.org/[v5]
-| N/A
+| 
 | Haylen Chu
 
 
@@ -174,7 +174,7 @@ Notes:
 | N/A
 | Not Started
 | -
-| N/A
+| 
 |
 
 .3+| Remote-proc
@@ -182,42 +182,42 @@ Notes:
 | Jul/15/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/SYBP282MB223825D5903777B937A8A377C4A02@SYBP282MB2238.AUSP282.PROD.OUTLOOK.COM/[v2]
-| N/A
+| 
 | Inactive
 
 | small core
 | N/A
 | Not Started
 | -
-| N/A
+| 
 |
 
 | 8051
 | N/A
 | Not Started
 | -
-| N/A
+| 
 |
 
 2+| DRM
 | N/A
 | Not Started
 | -
-| N/A
+| 
 |
 
 2+| Media
 | N/A
 | Not Started
 | -
-| N/A
+| 
 |
 
 2+| TPU
 | N/A
 | Not Started
 | -
-| N/A
+| 
 |
 
 |===
@@ -240,7 +240,7 @@ Notes:
 | Apr/21/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/20240421055710.143617-1-michael.opdenacker@bootlin.com/[v6]
-| N/A
+| 
 | Inactive
 
 .2+| https://en.sophgo.com/product/introduce/huashan.html[Huashan Pi]
@@ -300,7 +300,7 @@ Notes:
 | Oct/24/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/20241024064356.865055-1-inochiama@gmail.com/[v1]
-| N/A
+| 
 | Inochi
 
 2+| GPIO
@@ -328,7 +328,7 @@ Notes:
 | Oct/25/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/cover.1729843087.git.unicorn_wang@outlook.com/[v5]
-| N/A
+| 
 | Chen
 
 2+| HWMON MCU
@@ -342,49 +342,49 @@ Notes:
 | N/A
 | Under Dev~
 |
-| N/A
+| 
 | Chen
 
 2+| SPI FMC
 | N/A
 | Not Started
 |
-| N/A
+| 
 |
 
 2+| Network
 | N/A
 | Not Started
 |
-| N/A
+| 
 |
 
 2+| PCIe
 | N/A
 | Under Dev~
 |
-| N/A
+| 
 | Chen
 
 2+| Key Poweroff
 | Oct/08/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/cover.1728350655.git.unicorn_wang@outlook.com/[v1]
-| N/A
+| 
 | Applied to for-next of dts tree, expected to be pulled in v6.13.
 
 2+| SPI
 | N/A
 | Not Started
 |
-| N/A
+| 
 |
 
 2+| RTC
 | N/A
 | Not Started
 |
-| N/A
+| 
 |
 
 |===

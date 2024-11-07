@@ -412,7 +412,7 @@ Notes:
 2+| SSWI
 | Oct/22/2024
 | Accepted
-| https://lore.kernel.org/linux-riscv/20241022040218.450573-1-inochiama@gmail.com/[v4]
+| https://lore.kernel.org/all/20241031060859.722258-1-inochiama@gmail.com/[v5]
 | 6.13
 |
 
@@ -427,7 +427,7 @@ Notes:
 | ISA bindings
 | Nov/3/2024
 | Under Review
-| https://lore.kernel.org/linux-riscv/20241103074959.1135240-1-inochiama@gmail.com/
+| https://lore.kernel.org/linux-riscv/20241103074959.1135240-1-inochiama@gmail.com/[v2]
 |
 |
 

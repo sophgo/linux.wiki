@@ -411,16 +411,23 @@ Notes:
 
 2+| SSWI
 | Oct/22/2024
-| Under Review
+| Accepted
 | https://lore.kernel.org/linux-riscv/20241022040218.450573-1-inochiama@gmail.com/[v4]
-| 
+| 6.13
 |
 
-.3+| Minimal
+.4+| Minimal
 | UART
 | Oct/24/2024
-| Under Review
+| Accepted
 | https://lore.kernel.org/linux-serial/20241024062105.782330-1-inochiama@gmail.com/[v3]
+| 6.13
+|
+
+| ISA bindings
+| Nov/3/2024
+| Under Review
+| https://lore.kernel.org/linux-riscv/20241103074959.1135240-1-inochiama@gmail.com/
 |
 |
 

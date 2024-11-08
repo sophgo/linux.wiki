@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Oct/25/2024]**
+**[Last updated: Nov/8/2024]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -171,9 +171,9 @@ Notes:
 | DTS part will be pulled in v6.13.
 
 2+| ETH
-| N/A
-| Not Started
-| -
+| Oct/28/2024
+| Under Review
+| https://lore.kernel.org/linux-riscv/20241028011312.274938-1-inochiama@gmail.com/
 | 
 |
 

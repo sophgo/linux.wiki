@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Nov/27/2024]**
+**[Last updated: Dec/11/2024]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -325,9 +325,9 @@ Notes:
 |
 
 2+| PWM
-| Oct/25/2024
+| Dec/04/2024
 | Under Review
-| https://lore.kernel.org/linux-riscv/cover.1729843087.git.unicorn_wang@outlook.com/[v5]
+| https://lore.kernel.org/linux-riscv/cover.1733281657.git.unicorn_wang@outlook.com/[v6]
 | 
 | Chen
 
@@ -360,16 +360,16 @@ Notes:
 |
 
 2+| MSI Controller
-| Nov/11/2024
+| Dec/09/2024
 | Under Review
-| https://lore.kernel.org/linux-riscv/cover.1731296803.git.unicorn_wang@outlook.com/[v1]
+| https://lore.kernel.org/linux-riscv/cover.1733726057.git.unicorn_wang@outlook.com/[v2]
 |
 | Chen
 
 2+| PCIe
-| Nov/11/2024
+| Dec/09/2024
 | Under Review
-| https://lore.kernel.org/linux-riscv/cover.1731303328.git.unicorn_wang@outlook.com/[v1]
+| https://lore.kernel.org/linux-riscv/cover.1733726572.git.unicorn_wang@outlook.com/[v2]
 | 
 | Chen
 
@@ -453,9 +453,9 @@ Notes:
 |
 
 2+| Clock
-|
-|
-|
+|Dec/09/2024
+|Under Review
+|https://lore.kernel.org/linux-clk/20241209082132.752775-1-inochiama@gmail.com/[v1]
 |
 |
 

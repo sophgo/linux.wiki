@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Dec/11/2024]**
+**[Last updated: Dec/25/2024]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -518,9 +518,9 @@ Notes:
 
 .2+| Ethernet (1G)
 | gmac
-| Oct/25/2024
+| Dec/23/2024
 | Under Review
-| https://lore.kernel.org/linux-riscv/20241025011000.244350-1-inochiama@gmail.com/[v2]
+| https://lore.kernel.org/linux-riscv/20241223005843.483805-1-inochiama@gmail.com/[v3]
 |
 |
 

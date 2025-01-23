@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Jan/14/2025]**
+**[Last updated: Jan/23/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -360,16 +360,16 @@ Notes:
 |
 
 2+| MSI Controller
-| Dec/09/2024
+| Jan/15/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/cover.1733726057.git.unicorn_wang@outlook.com/[v2]
+| https://lore.kernel.org/linux-riscv/cover.1736921549.git.unicorn_wang@outlook.com/[v3]
 |
 | Chen
 
 2+| PCIe
-| Dec/09/2024
+| Jan/15/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/cover.1733726572.git.unicorn_wang@outlook.com/[v2]
+| https://lore.kernel.org/linux-riscv/cover.1736923025.git.unicorn_wang@outlook.com/[v3]
 | 
 | Chen
 

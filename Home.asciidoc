@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Jan/23/2025]**
+**[Last updated: Feb/09/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -325,11 +325,11 @@ Notes:
 |
 
 2+| PWM
-| Dec/04/2024
-| Under Review
-| https://lore.kernel.org/linux-riscv/cover.1733281657.git.unicorn_wang@outlook.com/[v6]
+| Feb/05/2025
+| **Accepted**
+| https://lore.kernel.org/linux-riscv/cover.1738737617.git.unicorn_wang@outlook.com/[v7]
 | 
-| Chen
+| Driver part has been accepted in pwm/for-next, expected to be merged in v6.15. Dts part has been accepted in sophgo/for-next, expected to be merged in v6.16.
 
 2+| HWMON MCU
 | Aug/17/2024
@@ -343,7 +343,7 @@ Notes:
 | Under Dev~
 |
 | 
-| Chen
+| Chen. Only DTS changes, depends on PWM.
 
 2+| SPI FMC
 | N/A
@@ -453,9 +453,9 @@ Notes:
 |
 
 2+| Clock
-|Dec/09/2024
+|Feb/04/2025
 |Under Review
-|https://lore.kernel.org/linux-clk/20241209082132.752775-1-inochiama@gmail.com/[v1]
+|https://lore.kernel.org/linux-clk/20250204084439.1602440-1-inochiama@gmail.com/[v2]
 |
 |
 
@@ -518,9 +518,9 @@ Notes:
 
 .2+| Ethernet (1G)
 | gmac
-| Dec/23/2024
+| Feb/09/2024
 | Under Review
-| https://lore.kernel.org/linux-riscv/20241223005843.483805-1-inochiama@gmail.com/[v3]
+| https://lore.kernel.org/linux-riscv/20250209013054.816580-1-inochiama@gmail.com/[v4]
 |
 |
 

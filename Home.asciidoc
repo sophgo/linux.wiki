@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Feb/09/2025]**
+**[Last updated: Feb/10/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -35,11 +35,11 @@ Notes:
 |
 
 2+| Reset
-| Nov/13/2023
+| Feb/09/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20231113005503.2423-1-jszhang@kernel.org/[v1]
+| https://lore.kernel.org/linux-riscv/20250209122936.2338821-1-inochiama@gmail.com/[v1]
 | 
-| Inactive
+| It was originally authored by jisheng, now taken over by Inochi.
 
 2+| eFuse
 | Nov/19/2023
@@ -234,7 +234,6 @@ Notes:
 | 6.7
 |
 
-
 | https://milkv.io/docs/duo/getting-started/duos[Duo-S]
 | Minimal
 | Apr/21/2024
@@ -242,6 +241,14 @@ Notes:
 | https://lore.kernel.org/linux-riscv/20240421055710.143617-1-michael.opdenacker@bootlin.com/[v6]
 | 
 | Inactive
+
+| https://milkv.io/docs/duo/getting-started/duo-module-01[Duo Module 01 EVB]
+| Minimal
+| Feb/09/2025
+| Under Review
+| https://lore.kernel.org/linux-riscv/20250209220646.1090868-1-alexander.sverdlin@gmail.com/[v1]
+|
+|
 
 .2+| https://en.sophgo.com/product/introduce/huashan.html[Huashan Pi]
 | Minimal

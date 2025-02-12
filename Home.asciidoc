@@ -6,6 +6,8 @@ Welcome to the Sophgo linux wiki!
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
+Public mail list: sophgo@lists.linux.dev
+
 == Upstream Status
 
 Notes:
@@ -33,7 +35,7 @@ Notes:
 | https://lore.kernel.org/lkml/IA1PR20MB4953512A4DCAF293D7B1CBC2BB262@IA1PR20MB4953.namprd20.prod.outlook.com/[v9]
 | 6.10
 |
-
+〔方案選單〕
 2+| Reset
 | Feb/09/2025
 | Under Review

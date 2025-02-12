@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Feb/10/2025]**
+**[Last updated: Feb/12/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -38,35 +38,35 @@ Notes:
 | Feb/09/2025
 | Under Review
 | https://lore.kernel.org/linux-riscv/20250209122936.2338821-1-inochiama@gmail.com/[v1]
-| 
+|
 | It was originally authored by jisheng, now taken over by Inochi.
 
 2+| eFuse
 | Nov/19/2023
 | Under Review
 | https://lore.kernel.org/linux-riscv/20231119131332.999-1-jszhang@kernel.org/[v1]
-| 
+|
 | Inactive
 
 2+| RTC
 | Apr/28/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/20240428060848.706573-1-qiujingbao.dlmu@gmail.com/[v9]
-| 
+|
 | Inactive
 
 2+| Timer
 | Jan/25/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/DM6PR20MB23167ABF18C1F004A5710D4FAB7A2@DM6PR20MB2316.namprd20.prod.outlook.com/[v2]
-| 
+|
 | Inochi
 
 2+| Watchdog
 | Jan/25/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/DM6PR20MB2316366FC9ADCBC7B6E9C289AB7A2@DM6PR20MB2316.namprd20.prod.outlook.com/[v2]
-| 
+|
 | Inochi
 
 2+| PinCtrl
@@ -94,14 +94,14 @@ Notes:
 | May/01/2024
 | Under Review
 | https://lore.kernel.org/linux-pwm/20240501083242.773305-1-qiujingbao.dlmu@gmail.com/[v7]
-| 
+|
 | Inactive
 
 2+| SysCtrl
 | Feb/14/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/PH7PR20MB4962F822A64CB127911978AABB4E2@PH7PR20MB4962.namprd20.prod.outlook.com/[v3]
-| 
+|
 | Inochi
 
 .2+| SDHCI
@@ -123,7 +123,7 @@ Notes:
 | Sep/02/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/IA1PR20MB49539E5AB43E44E9DE5473F1BB922@IA1PR20MB4953.namprd20.prod.outlook.com/[v13]
-| 
+|
 | Inochi
 
 2+| DMA
@@ -145,21 +145,21 @@ Notes:
 | May/05/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/IA1PR20MB4953C1876484E149AA390DD5BB1D2@IA1PR20MB4953.namprd20.prod.outlook.com/[v3]
-| 
+|
 | Inochi
 
 2+| SPI Nor
 | Apr/27/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/20240427075426.662671-1-qiujingbao.dlmu@gmail.com/[v1]
-| 
+|
 | Inactive
 
 2+| Thermal
 | Oct/14/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/20241014073813.23984-1-heylenay@4d2.org/[v5]
-| 
+|
 | Haylen Chu
 
 
@@ -174,7 +174,7 @@ Notes:
 | Oct/28/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/20241028011312.274938-1-inochiama@gmail.com/[v1]
-| 
+|
 |
 
 .3+| Remote-proc
@@ -182,42 +182,42 @@ Notes:
 | Jul/15/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/SYBP282MB223825D5903777B937A8A377C4A02@SYBP282MB2238.AUSP282.PROD.OUTLOOK.COM/[v2]
-| 
+|
 | Inactive
 
 | small core
 | N/A
 | Not Started
 | -
-| 
+|
 |
 
 | 8051
 | N/A
 | Not Started
 | -
-| 
+|
 |
 
 2+| DRM
 | N/A
 | Not Started
 | -
-| 
+|
 |
 
 2+| Media
 | N/A
 | Not Started
 | -
-| 
+|
 |
 
 2+| TPU
 | N/A
 | Not Started
 | -
-| 
+|
 |
 
 |===
@@ -239,7 +239,7 @@ Notes:
 | Apr/21/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/20240421055710.143617-1-michael.opdenacker@bootlin.com/[v6]
-| 
+|
 | Inactive
 
 | https://milkv.io/docs/duo/getting-started/duo-module-01[Duo Module 01 EVB]
@@ -304,10 +304,10 @@ Notes:
 |
 
 2+| PinCtrl
-| Oct/24/2024
+| Feb/11/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20241024064356.865055-1-inochiama@gmail.com/[v1]
-| 
+| https://lore.kernel.org/linux-riscv/20250211051801.470800-1-inochiama@gmail.com/[v2]
+|
 | Inochi
 
 2+| GPIO
@@ -335,7 +335,7 @@ Notes:
 | Feb/05/2025
 | **Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1738737617.git.unicorn_wang@outlook.com/[v7]
-| 
+|
 | Driver part has been accepted in pwm/for-next, expected to be merged in v6.15. Dts part has been accepted in sophgo/for-next, expected to be merged in v6.16.
 
 2+| HWMON MCU
@@ -349,21 +349,21 @@ Notes:
 | N/A
 | Under Dev~
 |
-| 
+|
 | Chen. Only DTS changes, depends on PWM.
 
 2+| SPI FMC
 | N/A
 | Not Started
 |
-| 
+|
 |
 
 2+| Network
 | N/A
 | Not Started
 |
-| 
+|
 |
 
 2+| MSI Controller
@@ -377,7 +377,7 @@ Notes:
 | Jan/15/2025
 | Under Review
 | https://lore.kernel.org/linux-riscv/cover.1736923025.git.unicorn_wang@outlook.com/[v3]
-| 
+|
 | Chen
 
 2+| Key Poweroff
@@ -391,14 +391,14 @@ Notes:
 | N/A
 | Not Started
 |
-| 
+|
 |
 
 2+| RTC
 | N/A
 | Not Started
 |
-| 
+|
 |
 
 |===
@@ -446,18 +446,18 @@ Notes:
 |
 
 | SDHCI
-|
-|
-|
-|
-|
+| -
+| -
+| -
+| -
+| In minimum DTS
 
 | DTS
 |
+| Wait for dependency
 |
 |
-|
-|
+| Require ISA bindings upstreams, include sdhci, reset, hwmon mcu (only binding)
 
 2+| Clock
 |Feb/04/2025
@@ -467,83 +467,68 @@ Notes:
 |
 
 2+| Pinctrl
-| 
-|
-|
-|
-| Should Follow SG2042, with different value reported
+| -
+| -
+| -
+| -
+| Follow SG2042, with different value reported
 
 2+| Reset
 | -
 | -
 | -
 | -
-| Only DTS file, Follow minimum DTS
+| Only DTS file, in minimum DTS
 
 2+| GPIO
 |
+| Wait for dependency
 |
 |
-|
-|
+| Require clock driver upstreamed
 
 2+| I2C
 |
-|
+| Wait for dependency
 |
 |
 |
 
 2+| HWMON MCU
-| -
-| -
-| -
-| -
-| Should Follow SG2042
+|
+| Wait for dependency
+|
+|
+| binding file in minimum DTS, DTS require I2C
 
-.3+| PCIe
+.2+| PCIe
 | host
 |
+| Wait for dependency
 |
 |
-|
-|
+| Require clock driver upstreamed
 
-| phy
+| MSI
+|
+| Wait for dependency
 |
 |
-|
-|
-|
+| Require SG2042 MSI upstreamed
 
-| intc
-|
-|
-|
-|
-|
-
-.2+| Ethernet (1G)
-| gmac
+2+| Ethernet (1G)
 | Feb/09/2024
 | Under Review
 | https://lore.kernel.org/linux-riscv/20250209013054.816580-1-inochiama@gmail.com/[v4]
 |
 |
 
-| phy
-|
-|
-|
-|
-|
-
 2+| PWM
-| 
-| 
-| 
-| 
-| _Unknown, Maybe Follow SG2042_
+|
+| Wait for dependency
+|
+|
+| Require SG2042 PWM upstreamed
 
 2+| SPI FMC
 |

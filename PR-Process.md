@@ -17,5 +17,5 @@ We are currently mainly responsible for reviewing and collecting DTS changes und
 - Starting from RC6 (**"checkpoint 3"** in the picture), we will collect DTS changes under `arch/riscv/boot/dts/sophgo/` and submitting Pull Request to Upstream. The pre-condition of these changes will be collected is that the relevant bindings definitions and drivers are already in the kernel mainline, or have been reviewed and picked into the relevant next branch warehouse by corresponding subsystem maintainers.
 
 Other:
-- For questions about **"checkpoint 1"** / **"checkpoint 2"** please contact: Inochi Amaoto <inochiama@outlook.com>
+- For questions about **"checkpoint 1"** / **"checkpoint 2"** please contact: Inochi Amaoto <inochiama@gmail.com>
 - For questions about **"checkpoint 3"**, please contact: Chen Wang <unicorn_wang@outlook.com>

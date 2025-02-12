@@ -15,7 +15,7 @@ Linux 的一个开发周期从 Merge Window 开始（图上 **A** 点处），�
 - 从 RC6 开始（图上 **"checkpoint 3"**），我们会负责收集 `arch/riscv/boot/dts/sophgo/` 下的 DTS 改动并向 Upstream 提交 Pull Request，这些改动会被收集的前提是相关的 bindings 定义和驱动已经在内核主线中，或者已经 review 通过并已经被相关子系统负责人 pick 到相关的 next 分支仓库中。
 
 其他：
-- 有关 **"checkpoint 1"** / **"checkpoint 2"** 的问题，请联系 Inochi Amaoto <inochiama@outlook.com>
+- 有关 **"checkpoint 1"** / **"checkpoint 2"** 的问题，请联系 Inochi Amaoto <inochiama@gmail.com>
 - 有关 **"checkpoint 3"** 的问题，请联系 Chen Wang <unicorn_wang@outlook.com>
 
 

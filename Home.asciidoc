@@ -35,7 +35,7 @@ Notes:
 | https://lore.kernel.org/lkml/IA1PR20MB4953512A4DCAF293D7B1CBC2BB262@IA1PR20MB4953.namprd20.prod.outlook.com/[v9]
 | 6.10
 |
-〔方案選單〕
+
 2+| Reset
 | Feb/09/2025
 | Under Review
@@ -359,14 +359,14 @@ Notes:
 | Not Started
 |
 |
-|
+| Low priority, may not needed.
 
 2+| Network
 | N/A
 | Not Started
 |
 |
-|
+| Required, may reuse ethernet driver from SG2044.
 
 2+| MSI Controller
 | Jan/15/2025
@@ -394,14 +394,14 @@ Notes:
 | Not Started
 |
 |
-|
+| Required.
 
 2+| RTC
 | N/A
 | Not Started
 |
 |
-|
+| Low priority, may not needed.
 
 |===
 

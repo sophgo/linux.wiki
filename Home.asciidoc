@@ -6,7 +6,7 @@ Welcome to the Sophgo linux wiki!
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
-Public mail list: sophgo@lists.linux.dev
+Any question or topic you want to talk about "Linux Sophgo SoC development", please send email to maillist: sophgo@lists.linux.dev. You can also subscribe the maillist here - https://subspace.kernel.org/lists.linux.dev.html or read achived maillists at https://lore.kernel.org/sophgo/.
 
 == Upstream Status
 

@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Feb/12/2025]**
+**[Last updated: Feb/14/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -51,11 +51,11 @@ Notes:
 | Inactive
 
 2+| RTC
-| Apr/28/2024
+| Feb/13/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20240428060848.706573-1-qiujingbao.dlmu@gmail.com/[v9]
+| https://lore.kernel.org/linux-riscv/20250213215655.2311793-1-alexander.sverdlin@gmail.com/[v11]
 |
-| Inactive
+| Re-picked by Alexander Sverdlin <alexander.sverdlin@gmail.com>
 
 2+| Timer
 | Jan/25/2024
@@ -245,10 +245,10 @@ Notes:
 | Inactive
 
 | https://milkv.io/docs/duo/getting-started/duo-module-01[Duo Module 01 EVB]
-| Minimal
-| Feb/09/2025
+| Minimal (arm64 mode)
+| Feb/14/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20250209220646.1090868-1-alexander.sverdlin@gmail.com/[v1]
+| https://lore.kernel.org/linux-riscv/20250213182210.2098718-1-alexander.sverdlin@gmail.com/[v4]
 |
 |
 
@@ -348,9 +348,9 @@ Notes:
 |
 
 2+| Thermal Control
-| N/A
-| Under Dev~
-|
+| Feb/12/2025
+| Under Review
+| https://lore.kernel.org/linux-riscv/cover.1739351437.git.unicorn_wang@outlook.com/[v1]
 |
 | Chen. Only DTS changes, depends on PWM.
 

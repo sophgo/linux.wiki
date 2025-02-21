@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Feb/19/2025]**
+**[Last updated: Feb/21/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -369,9 +369,9 @@ Notes:
 | Required, may reuse ethernet driver from SG2044.
 
 2+| MSI Controller
-| Jan/15/2025
+| Feb/21/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/cover.1736921549.git.unicorn_wang@outlook.com/[v3]
+| https://lore.kernel.org/linux-riscv/cover.1740116190.git.unicorn_wang@outlook.com/[v4]
 |
 | Chen
 
@@ -505,9 +505,9 @@ Notes:
 
 .2+| PCIe
 | host
-|
-| Wait for dependency
-|
+| Feb/21/2025
+| Under Review
+| https://lore.kernel.org/linux-riscv/20250221013758.370936-1-inochiama@gmail.com/[v1]
 |
 | Require clock driver upstreamed
 

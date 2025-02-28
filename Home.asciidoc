@@ -359,14 +359,14 @@ Notes:
 | Not Started
 |
 |
-| Low priority, may not needed.
+| Low priority, may not needed. Zixian Zeng
 
 2+| Network
 | N/A
 | Not Started
 |
 |
-| Required, may reuse ethernet driver from SG2044.
+| Required, may reuse ethernet driver from SG2044. Zixian Zeng.
 
 2+| MSI Controller
 | Feb/26/2025

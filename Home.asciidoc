@@ -394,7 +394,7 @@ Notes:
 | Not Started
 |
 |
-| Required, may reuse upstream "snps,dw-apb-ssi".
+| Required, may reuse upstream "snps,dw-apb-ssi". Zixian Zeng.
 
 2+| RTC
 | N/A

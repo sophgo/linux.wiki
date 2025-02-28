@@ -394,7 +394,7 @@ Notes:
 | Not Started
 |
 |
-| Required.
+| Required, may reuse upstream "snps,dw-apb-ssi".
 
 2+| RTC
 | N/A

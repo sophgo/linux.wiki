@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Feb/21/2025]**
+**[Last updated: Feb/28/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -307,10 +307,10 @@ Notes:
 
 2+| PinCtrl
 | Feb/11/2025
-| Under Review
+| Accepted
 | https://lore.kernel.org/linux-riscv/20250211051801.470800-1-inochiama@gmail.com/[v2]
 |
-| Inochi
+| Applied to the pinctrl tree and expected to be pulled in v6.15
 
 2+| GPIO
 | Aug/19/2024
@@ -369,11 +369,11 @@ Notes:
 | Required, may reuse ethernet driver from SG2044.
 
 2+| MSI Controller
-| Feb/21/2025
-| Under Review
-| https://lore.kernel.org/linux-riscv/cover.1740116190.git.unicorn_wang@outlook.com/[v4]
+| Feb/26/2025
+| Accepted
+| https://lore.kernel.org/linux-riscv/cover.1740535748.git.unicorn_wang@outlook.com/[v5]
 |
-| Chen
+| Applied on irq/drivers branch of tip, expected to be pulled in v6.15.
 
 2+| PCIe
 | Jan/15/2025
@@ -462,9 +462,9 @@ Notes:
 | Require ISA bindings upstreams, include sdhci, reset, hwmon mcu (only binding)
 
 2+| Clock
-|Feb/04/2025
-|Under Review
-|https://lore.kernel.org/linux-clk/20250204084439.1602440-1-inochiama@gmail.com/[v2]
+| Feb/27/2025
+| Under Review
+| https://lore.kernel.org/linux-clk/20250226232320.93791-1-inochiama@gmail.com/[v3]
 |
 |
 
@@ -533,11 +533,11 @@ Notes:
 | Require SG2042 PWM upstreamed
 
 2+| SPI FMC
+| Feb/24/2025
+| Under Review
+| https://lore.kernel.org/linux-riscv/20250224101213.26003-1-looong.bin@gmail.com/[v1]
 |
-|
-|
-|
-|
+| Longbin
 
 |===
 

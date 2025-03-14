@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Mar/05/2025]**
+**[Last updated: Mar/14/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -51,9 +51,9 @@ Notes:
 | Inactive
 
 2+| RTC
-| Mar/02/2025
+| Mar/9/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20250302195205.3183174-3-alexander.sverdlin@gmail.com/[v12]
+| https://lore.kernel.org/linux-rtc/20250309202629.3516822-1-alexander.sverdlin@gmail.com/[v13]
 |
 | Re-picked by Alexander Sverdlin <alexander.sverdlin@gmail.com>
 
@@ -390,10 +390,10 @@ Notes:
 |
 
 2+| SPI
-| Feb/28/2025
+| Mar/13/2025
 | Under Review
 |
-| https://lore.kernel.org/linux-riscv/20250228-sfg-spi-v2-1-8bbf23b85d0e@gmail.com/[v2]
+| https://lore.kernel.org/linux-riscv/20250313-sfg-spi-v3-0-e686427314b2@gmail.com/[v3]
 | Required, may reuse upstream "snps,dw-apb-ssi". Zixian Zeng.
 
 2+| RTC
@@ -512,18 +512,18 @@ Notes:
 | Require clock driver upstreamed
 
 | MSI
-| Mar/03/2025
+| Mar/07/2025
 | Under Review
-| https://lore.kernel.org/lkml/20250303111648.1337543-1-inochiama@gmail.com/[v1]
+| https://lore.kernel.org/linux-kernel/20250307010649.422359-1-inochiama@gmail.com/[v2]
 |
 | Require SG2042 MSI upstreamed
 
 2+| Ethernet (1G)
-| Mar/05/2025
-| Under Review
-| https://lore.kernel.org/linux-riscv/20250305063920.803601-1-inochiama@gmail.com/[v6]
+| Mar/07/2025
+| **Accepted**
+| https://lore.kernel.org/linux-riscv/20250307011623.440792-1-inochiama@gmail.com/[v7]
 |
-|
+| Applied to netdev/net-next.git (main), expcetd to be pulled in v6.15.
 
 2+| PWM
 |
@@ -534,10 +534,10 @@ Notes:
 
 2+| SPI FMC
 | Mar/04/2025
-| Under Review
+| **Accepted**
 | https://lore.kernel.org/linux-riscv/20250304083548.10101-1-looong.bin@gmail.com/[v2]
 |
-| Longbin
+| Longbin. Applied to spi/for-next, expcetd to be pulled in v6.15.
 
 |===
 

@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Mar/14/2025]**
+**[Last updated: Mar/19/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -51,9 +51,9 @@ Notes:
 | Inactive
 
 2+| RTC
-| Mar/9/2025
+| Mar/15/2025
 | Under Review
-| https://lore.kernel.org/linux-rtc/20250309202629.3516822-1-alexander.sverdlin@gmail.com/[v13]
+| https://lore.kernel.org/linux-rtc/20250315224921.3627852-1-alexander.sverdlin@gmail.com/[v14]
 |
 | Re-picked by Alexander Sverdlin <alexander.sverdlin@gmail.com>
 
@@ -246,9 +246,9 @@ Notes:
 
 | https://milkv.io/docs/duo/getting-started/duo-module-01[Duo Module 01 EVB]
 | Minimal (arm64 mode)
-| Feb/14/2025
+| Mar/16/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20250213182210.2098718-1-alexander.sverdlin@gmail.com/[v4]
+| https://lore.kernel.org/linux-riscv/20250316185640.3750873-1-alexander.sverdlin@gmail.com/[v5]
 |
 |
 
@@ -310,7 +310,7 @@ Notes:
 | Accepted
 | https://lore.kernel.org/linux-riscv/20250211051801.470800-1-inochiama@gmail.com/[v2]
 |
-| Applied to the pinctrl tree and expected to be pulled in v6.15
+| Driver part are applied to the pinctrl tree and expected to be pulled in v6.15, DTS part will be pulled in v6.16.
 
 2+| GPIO
 | Aug/19/2024
@@ -392,8 +392,8 @@ Notes:
 2+| SPI
 | Mar/13/2025
 | Under Review
-|
 | https://lore.kernel.org/linux-riscv/20250313-sfg-spi-v3-0-e686427314b2@gmail.com/[v3]
+|
 | Required, may reuse upstream "snps,dw-apb-ssi". Zixian Zeng.
 
 2+| RTC

@@ -24,14 +24,14 @@ Notes:
 
 2+| GPIO
 | Oct/19/2023
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/IA1PR20MB4953C1E5F9EAA3699EA1D3DDBBD5A@IA1PR20MB4953.namprd20.prod.outlook.com/[v4]
 | 6.8
 |
 
 2+| Clock
 | Mar/09/2024
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/lkml/IA1PR20MB4953512A4DCAF293D7B1CBC2BB262@IA1PR20MB4953.namprd20.prod.outlook.com/[v9]
 | 6.10
 |
@@ -73,21 +73,21 @@ Notes:
 
 2+| PinCtrl
 | Aug/02/2024
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/IA1PR20MB4953DC78BB0FE0C57EA94F91BBB32@IA1PR20MB4953.namprd20.prod.outlook.com/[v4]
 | 6.12
 | DTS part is pulled in 6.13.
 
 2+| SPI
 | Feb/08/2024
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/IA1PR20MB49539A9C5F5CFF6644ED2C2ABB442@IA1PR20MB4953.namprd20.prod.outlook.com/[v2]
 | 6.10
 |
 
 2+| I2C
 | Feb/08/2024
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/IA1PR20MB49539A9C5F5CFF6644ED2C2ABB442@IA1PR20MB4953.namprd20.prod.outlook.com/[v2]
 | 6.10
 |
@@ -109,14 +109,14 @@ Notes:
 .2+| SDHCI
 | driver
 | Feb/17/2024
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20240217144202.3808-1-jszhang@kernel.org/[v1]
 | 6.9
 |
 
 | DTS (SD)
 | Feb/17/2024
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20240217144826.3944-1-jszhang@kernel.org/[RFC]
 | 6.10
 |
@@ -130,7 +130,7 @@ Notes:
 
 2+| DMA
 | Apr/12/2024
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/lkml/IA1PR20MB4953BD73E12B8A1CDBD9E1A3BB042@IA1PR20MB4953.namprd20.prod.outlook.com/[v1]
 | 6.12
 |
@@ -138,7 +138,7 @@ Notes:
 .2+| USB
 | driver
 | Mar/26/2024
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/IA1PR20MB49537ED844CEBF19880326CEBB352@IA1PR20MB4953.namprd20.prod.outlook.com/[v1]
 | 6.10
 | Inochi
@@ -167,7 +167,7 @@ Notes:
 
 2+| SARADC
 | Aug/29/2024
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20240829-sg2002-adc-v5-0-aacb381e869b@bootlin.com/[v5]
 | 6.12
 | DTS part is pulled in v6.13.
@@ -231,7 +231,7 @@ Notes:
 | https://milkv.io/duo[Duo]
 | Minimal
 | Oct/06/2023
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20231006121449.721-1-jszhang@kernel.org/[v2]
 | 6.7
 |
@@ -255,14 +255,14 @@ Notes:
 .2+| https://en.sophgo.com/product/introduce/huashan.html[Huashan Pi]
 | Minimal
 | Oct/19/2023
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/IA1PR20MB495399CAF2EEECC206ADA7ABBBD5A@IA1PR20MB4953.namprd20.prod.outlook.com/[v4]
 | 6.8
 |
 
 | SDHCI (SD)
 | Jul/23/2024
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/IA1PR20MB49538AC83C5DB314D10F7186BBA92@IA1PR20MB4953.namprd20.prod.outlook.com/[v1]
 | 6.12
 |
@@ -271,14 +271,14 @@ Notes:
 .2+| https://wiki.sipeed.com/hardware/zh/lichee/RV_Nano/1_intro.html[LicheeRV Nano]
 | Minimal (bindings part)
 | Jul/11/2024
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20240711-sg2002-v4-0-d97ec2367095@bootlin.com/[v4]
 | 6.12
 |
 
 | Minimal (DTS part)
 | Oct/10/2024
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20241010-sg2002-v5-0-a0f2e582b932@bootlin.com/[v5]
 | 6.13
 |
@@ -293,63 +293,63 @@ Notes:
 
 2+| Clock
 | Jun/06/2024
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1717661798.git.unicorn_wang@outlook.com/[v16]
 | 6.11
 |
 
 2+| Reset
 | Jan/30/2024
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1706577450.git.unicorn_wang@outlook.com/[v3]
 | 6.9
 |
 
 2+| PinCtrl
 | Feb/11/2025
-| Accepted
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250211051801.470800-1-inochiama@gmail.com/[v2]
 |
 | Driver part are applied to the pinctrl tree and expected to be pulled in v6.15, DTS part will be pulled in v6.16.
 
 2+| GPIO
 | Aug/19/2024
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20240819080851.1954691-1-unicornxw@gmail.com/[v1]
 | 6.12
 |
 
 2+| SDHCI
 | Aug/05/2024
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1722847198.git.unicorn_wang@outlook.com/[v6]
 | 6.12
 |
 
 2+| I2C
 | Jul/29/2024
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/IA1PR20MB4953DB82FB7D75BF8409FFF4BBB72@IA1PR20MB4953.namprd20.prod.outlook.com/[v2]
 | 6.12
 |
 
 2+| PWM
 | Feb/05/2025
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1738737617.git.unicorn_wang@outlook.com/[v7]
 |
 | Driver part has been accepted in pwm/for-next, expected to be merged in v6.15. Dts part has been accepted in sophgo/for-next, expected to be merged in v6.15.
 
 2+| HWMON MCU
 | Aug/17/2024
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/IA1PR20MB4953DF0AE7210A6D74162952BB822@IA1PR20MB4953.namprd20.prod.outlook.com/[v11]
 | 6.12
 |
 
 2+| Thermal Control
 | Feb/12/2025
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1739351437.git.unicorn_wang@outlook.com/[v1]
 |
 | Chen. Only DTS changes, depends on PWM. Accepted in sophgo/for-next, expected to be merged in v6.15.
@@ -370,7 +370,7 @@ Notes:
 
 2+| MSI Controller
 | Feb/26/2025
-| Accepted
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1740535748.git.unicorn_wang@outlook.com/[v5]
 |
 | Applied on irq/drivers branch of tip, expected to be pulled in v6.15.
@@ -384,7 +384,7 @@ Notes:
 
 2+| Key Poweroff
 | Oct/08/2024
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1728350655.git.unicorn_wang@outlook.com/[v1]
 | 6.13
 |
@@ -412,7 +412,7 @@ Notes:
 | https://milkv.io/docs/pioneer/overview[Milk-V Pioneer]
 | Minimal
 | Oct/07/2023
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1696663037.git.unicorn_wang@outlook.com/[v5]
 | 6.7
 |
@@ -427,7 +427,7 @@ Notes:
 
 2+| SSWI
 | Oct/22/2024
-| Accepted
+| :clap:**Accepted**
 | https://lore.kernel.org/all/20241031060859.722258-1-inochiama@gmail.com/[v5]
 | 6.13
 |
@@ -435,7 +435,7 @@ Notes:
 .4+| Minimal
 | UART
 | Oct/24/2024
-| Accepted
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-serial/20241024062105.782330-1-inochiama@gmail.com/[v3]
 | 6.13
 |
@@ -520,7 +520,7 @@ Notes:
 
 2+| Ethernet (1G)
 | Mar/07/2025
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250307011623.440792-1-inochiama@gmail.com/[v7]
 |
 | Applied to netdev/net-next.git (main), expcetd to be pulled in v6.15.
@@ -534,7 +534,7 @@ Notes:
 
 2+| SPI FMC
 | Mar/04/2025
-| **Accepted**
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250304083548.10101-1-looong.bin@gmail.com/[v2]
 |
 | Longbin. Applied to spi/for-next, expcetd to be pulled in v6.15.

@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Mar/19/2025]**
+**[Last updated: Apr/09/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -97,7 +97,7 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-pwm/20240501083242.773305-1-qiujingbao.dlmu@gmail.com/[v7]
 |
-| Inactive
+| Thomas Bonnefille <thomas.bonnefille@bootlin.com> would like to take it over and continue this work.
 
 2+| SysCtrl
 | Feb/14/2024
@@ -309,8 +309,8 @@ Notes:
 | Feb/11/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250211051801.470800-1-inochiama@gmail.com/[v2]
-|
-| Driver part are applied to the pinctrl tree and expected to be pulled in v6.15, DTS part will be pulled in v6.16.
+| 6.15
+| Driver part are pulled in v6.15, DTS part is planned to be pulled in v6.16.
 
 2+| GPIO
 | Aug/19/2024
@@ -337,8 +337,8 @@ Notes:
 | Feb/05/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1738737617.git.unicorn_wang@outlook.com/[v7]
+| 6.15
 |
-| Driver part has been accepted in pwm/for-next, expected to be merged in v6.15. Dts part has been accepted in sophgo/for-next, expected to be merged in v6.15.
 
 2+| HWMON MCU
 | Aug/17/2024
@@ -351,8 +351,8 @@ Notes:
 | Feb/12/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1739351437.git.unicorn_wang@outlook.com/[v1]
-|
-| Chen. Only DTS changes, depends on PWM. Accepted in sophgo/for-next, expected to be merged in v6.15.
+| 6.15
+| Chen. Only DTS changes, depends on PWM.
 
 2+| SPI FMC
 | N/A
@@ -372,8 +372,8 @@ Notes:
 | Feb/26/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1740535748.git.unicorn_wang@outlook.com/[v5]
+| 6.15
 |
-| Applied on irq/drivers branch of tip, expected to be pulled in v6.15.
 
 2+| PCIe
 | Jan/15/2025
@@ -390,9 +390,9 @@ Notes:
 |
 
 2+| SPI
-| Mar/13/2025
+| Apr/07/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20250313-sfg-spi-v3-0-e686427314b2@gmail.com/[v3]
+| https://lore.kernel.org/linux-riscv/20250407-sfg-spi-v4-0-30ac949a1e35@gmail.com/[v4]
 |
 | Required, may reuse upstream "snps,dw-apb-ssi". Zixian Zeng.
 
@@ -512,37 +512,44 @@ Notes:
 | Require clock driver upstreamed
 
 | MSI
-| Mar/07/2025
+| Apr/08/2025
 | Under Review
-| https://lore.kernel.org/linux-kernel/20250307010649.422359-1-inochiama@gmail.com/[v2]
+| https://lore.kernel.org/lkml/20250408050147.774987-1-inochiama@gmail.com/[v3]
 |
-| Require SG2042 MSI upstreamed
+| Depends on SG2042 MSI
 
 2+| Ethernet (1G)
 | Mar/07/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250307011623.440792-1-inochiama@gmail.com/[v7]
-|
-| Applied to netdev/net-next.git (main), expcetd to be pulled in v6.15.
+| 6.15
+| Inochi
 
 2+| PWM
+| Apr/07/2025
+| Under Review
+| https://lore.kernel.org/linux-riscv/20250407072056.8629-1-looong.bin@gmail.com/[v1]
 |
-| Wait for dependency
-|
-|
-| Require SG2042 PWM upstreamed
+| Depends on SG2042 PWM
 
 2+| SPI FMC
 | Mar/04/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250304083548.10101-1-looong.bin@gmail.com/[v2]
-|
-| Longbin. Applied to spi/for-next, expcetd to be pulled in v6.15.
+| 6.15
+| Longbin
 
 |===
 
 .Board Status
 |===
 2+| Board | Patch Submitted Date | Status | Link | In mainline since version x | Comments
+| SRD3-10
+| Minimal
+| Apr/07/2025
+| Under Review
+| https://lore.kernel.org/linux-riscv/20250407010616.749833-1-inochiama@gmail.com/[v1]
+|
+|
 
 |===

@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Apr/09/2025]**
+**[Last updated: Apr/16/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -462,9 +462,9 @@ Notes:
 | Require ISA bindings upstreams, include sdhci, reset, hwmon mcu (only binding)
 
 2+| Clock
-| Feb/27/2025
+| Apr/14/2025
 | Under Review
-| https://lore.kernel.org/linux-clk/20250226232320.93791-1-inochiama@gmail.com/[v3]
+| https://lore.kernel.org/linux-clk/20250413224450.67244-1-inochiama@gmail.com/[v4]
 |
 |
 
@@ -512,11 +512,11 @@ Notes:
 | Require clock driver upstreamed
 
 | MSI
-| Apr/08/2025
-| Under Review
-| https://lore.kernel.org/lkml/20250408050147.774987-1-inochiama@gmail.com/[v3]
+| Apr/14/2025
+| :clap:**Accepted**
+| https://lore.kernel.org/lkml/20250413224922.69719-1-inochiama@gmail.com/[v4]
 |
-| Depends on SG2042 MSI
+| Depends on SG2042 MSI, has been merged into the irq/drivers branch of tip and expected to be pulled in v6.16.
 
 2+| Ethernet (1G)
 | Mar/07/2025
@@ -546,9 +546,9 @@ Notes:
 2+| Board | Patch Submitted Date | Status | Link | In mainline since version x | Comments
 | SRD3-10
 | Minimal
-| Apr/07/2025
+| Apr/14/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20250407010616.749833-1-inochiama@gmail.com/[v1]
+| https://lore.kernel.org/linux-riscv/20250413223507.46480-1-inochiama@gmail.com/[v2]
 |
 |
 

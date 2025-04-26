@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Apr/16/2025]**
+**[Last updated: Apr/26/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -390,11 +390,11 @@ Notes:
 |
 
 2+| SPI
-| Apr/07/2025
-| Under Review
-| https://lore.kernel.org/linux-riscv/20250407-sfg-spi-v4-0-30ac949a1e35@gmail.com/[v4]
+| Apr/25/2025
+| :clap:**Accepted**
+| https://lore.kernel.org/linux-riscv/20250425-sfg-spi-v6-0-2dbe7bb46013@gmail.com/[v6]
 |
-| Required, may reuse upstream "snps,dw-apb-ssi". Zixian Zeng.
+| Reuse upstream "snps,dw-apb-ssi". Zixian Zeng. Driver part is applied to spi/for-next. DTS part is applied to sophgo/for-next. Expected to be pulled in v6.16.
 
 2+| RTC
 | N/A
@@ -462,9 +462,9 @@ Notes:
 | Require ISA bindings upstreams, include sdhci, reset, hwmon mcu (only binding)
 
 2+| Clock
-| Apr/14/2025
+| Apr/18/2025
 | Under Review
-| https://lore.kernel.org/linux-clk/20250413224450.67244-1-inochiama@gmail.com/[v4]
+| https://lore.kernel.org/linux-clk/20250418020325.421257-1-inochiama@gmail.com/[v5]
 |
 |
 
@@ -526,9 +526,9 @@ Notes:
 | Inochi
 
 2+| PWM
-| Apr/07/2025
+| Apr/24/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20250407072056.8629-1-looong.bin@gmail.com/[v1]
+| https://lore.kernel.org/linux-riscv/20250424012335.6246-1-looong.bin@gmail.com/[v3]
 |
 | Depends on SG2042 PWM
 

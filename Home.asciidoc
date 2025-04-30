@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Apr/26/2025]**
+**[Last updated: Apr/30/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -181,11 +181,11 @@ Notes:
 
 .3+| Remote-proc
 | Mailbox
-| Jul/15/2024
+| Apr/28/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/SYBP282MB223825D5903777B937A8A377C4A02@SYBP282MB2238.AUSP282.PROD.OUTLOOK.COM/[v2]
+| https://lore.kernel.org/linux-riscv/20250428-cv18xx-mbox-v3-0-ed18dfd836d1@pigmoral.tech/[v3]
 |
-| Inactive
+| Junhui Liu takes over and continue. Thank you, Junhui.
 
 | small core
 | N/A
@@ -250,7 +250,7 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-riscv/20250316185640.3750873-1-alexander.sverdlin@gmail.com/[v5]
 |
-|
+| Inochi plans to rewrite cv18xx.dtsi, the work will also affect this patch, so he will work with Alex on this.
 
 .2+| https://en.sophgo.com/product/introduce/huashan.html[Huashan Pi]
 | Minimal
@@ -526,9 +526,9 @@ Notes:
 | Inochi
 
 2+| PWM
-| Apr/24/2025
+| Apr/28/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20250424012335.6246-1-looong.bin@gmail.com/[v3]
+| https://lore.kernel.org/linux-riscv/20250428013501.6354-1-looong.bin@gmail.com/[v4]
 |
 | Depends on SG2042 PWM
 
@@ -550,6 +550,6 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-riscv/20250413223507.46480-1-inochiama@gmail.com/[v2]
 |
-|
+| Review is done. 2/3/4/9/10 will be applied on sophgo/for-next, 7 has been applied on mmc/for-next, 1/8 have been applied on i2c/for-next.
 
 |===

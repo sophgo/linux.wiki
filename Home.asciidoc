@@ -258,7 +258,7 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-riscv/20240421055710.143617-1-michael.opdenacker@bootlin.com/[v6]
 |
-| Inactive
+| Thomas Bamelis <thomas@bamelis.dev> will take this work over and move forward, thanks.
 
 | https://milkv.io/docs/duo/getting-started/duo-module-01[Duo Module 01 EVB]
 | Minimal (arm64 mode)

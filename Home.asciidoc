@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: May/28/2025]**
+**[Last updated: Jun/10/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -37,11 +37,11 @@ Notes:
 |
 
 2+| Reset
-| Feb/09/2025
+| Jun/09/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20250209122936.2338821-1-inochiama@gmail.com/[v1]
+| https://lore.kernel.org/linux-riscv/20250608232214.771855-1-inochiama@gmail.com/[v2]
 |
-| It was originally authored by jisheng, now taken over by Inochi.
+| It was originally authored by jisheng, now taken over by Inochi. See Alex submiited another https://lore.kernel.org/lkml/20250609230417.620089-1-alexander.sverdlin@gmail.com/[reset patchset for SG2000], should we merge them two?
 
 2+| eFuse
 | Nov/19/2023
@@ -55,22 +55,22 @@ Notes:
 | March/16/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-rtc/20250315224921.3627852-1-alexander.sverdlin@gmail.com/[v14]
-|
-| Re-picked by Alexander Sverdlin <alexander.sverdlin@gmail.com>. Original RTC patchset are divided into two part: [1/3] & [2/3] are moved to soc as RTCSYS, and this have been https://lore.kernel.org/lkml/174657845776.270439.14182272430991202072.b4-ty@gmail.com/[picked by sophgo/soc-for-next]
+| 6.16
+| Re-picked by Alexander Sverdlin <alexander.sverdlin@gmail.com>. Original RTC patchset are divided into two part: [1/3] & [2/3] are moved to soc as RTCSYS.
 
 | DTS
 | May/13/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250513203128.620731-1-alexander.sverdlin@gmail.com/[v1]
 |
-| Alexander Sverdlin <alexander.sverdlin@gmail.com>, will be picked to sophgo/for-next, may need rebase?
+| Alexander Sverdlin <alexander.sverdlin@gmail.com>, having been picked to sophgo/for-next, will be pulled in v6.17.
 
 2+| RTC
 | May/08/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-rtc/20250507195626.502240-1-alexander.sverdlin@gmail.com/[v15]
-|
-| Re-picked by Alexander Sverdlin <alexander.sverdlin@gmail.com>. Original RTC patchset are divided into two part: [3/3] is left and handled separatedly, others are handled as RTCSYS. Haved been applied in abelloni/rtc-next, expected to be merged into v6.16.
+| 6.16
+| Re-picked by Alexander Sverdlin <alexander.sverdlin@gmail.com>. Original RTC patchset are divided into two part: [3/3] is left and handled separatedly, others are handled as RTCSYS.
 
 
 2+| Timer
@@ -203,12 +203,12 @@ Notes:
 |
 | Junhui Liu takes over and continue. Thank you, Junhui.
 
-| small core
-| N/A
-| Not Started
-| -
+| remoteproc for C906L
+| Jun/08/2025
+| Under Review
+| https://lore.kernel.org/linux-riscv/20250608-cv1800-rproc-v1-0-57cf66cdf6a3@pigmoral.tech/[v1]
 |
-|
+| Junhui Liu
 
 | 8051
 | N/A
@@ -262,11 +262,11 @@ Notes:
 
 | https://milkv.io/docs/duo/getting-started/duo-module-01[Duo Module 01 EVB]
 | Minimal (arm64 mode)
-| Mar/16/2025
+| Jun/10/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20250316185640.3750873-1-alexander.sverdlin@gmail.com/[v5]
+| https://lore.kernel.org/linux-riscv/20250609234125.722923-1-alexander.sverdlin@gmail.com/[v6]
 |
-| Inochi plans to rewrite cv18xx.dtsi, the work will also affect this patch, so he will work with Alex on this.
+| Since v6, it is based on the new reworked cv18xx dts.
 
 .2+| https://en.sophgo.com/product/introduce/huashan.html[Huashan Pi]
 | Minimal
@@ -310,15 +310,15 @@ Notes:
 | Apr/30/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250430012654.235830-1-inochiama@gmail.com/[v1]
+| 6.16
 |
-| Applied on sophgo/for-next
 
 2+| cv18xx: dts rework, part 2
 | May/4/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250504104553.1447819-1-inochiama@gmail.com/[v2]
+| 6.16
 |
-| Applied on sophgo/for-next
 
 |===
 
@@ -430,8 +430,8 @@ Notes:
 | Apr/25/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250425-sfg-spi-v6-0-2dbe7bb46013@gmail.com/[v6]
-|
-| Reuse upstream "snps,dw-apb-ssi". Zixian Zeng. Driver part is applied to spi/for-next. DTS part is applied to sophgo/for-next. Expected to be pulled in v6.16.
+| 6.16
+| Reuse upstream "snps,dw-apb-ssi". Zixian Zeng.
 
 2+| RTC
 | N/A
@@ -524,8 +524,8 @@ Notes:
 | Apr/18/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-clk/20250418020325.421257-1-inochiama@gmail.com/[v5]
+| 6.16
 |
-| Have been picked into clk-next, will be merged into v6.16.
 
 2+| Pinctrl
 | -
@@ -574,8 +574,8 @@ Notes:
 | Apr/14/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/lkml/20250413224922.69719-1-inochiama@gmail.com/[v4]
-|
-| Depends on SG2042 MSI, has been merged into the irq/drivers branch of tip and expected to be pulled in v6.16.
+| 6.16
+| Depends on SG2042 MSI.
 
 2+| Ethernet (1G)
 | Mar/07/2025
@@ -603,12 +603,19 @@ Notes:
 .Board Status
 |===
 2+| Board | Patch Submitted Date | Status | Link | In mainline since version x | Comments
-| SRD3-10
+.2+| SRD3-10
 | Minimal
 | Apr/14/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250413223507.46480-1-inochiama@gmail.com/[v2]
+| 6.16
 |
-| Review is done. 1/8 have been applied on i2c/for-next, 3/4/9/10 have be applied on sophgo/for-next, 2 has been applied by Daniel Lezcano <daniel.lezcano@linaro.org>, 5 has been applied on reset/next, 6 has been applied on hwmon-next, 7 has been applied on mmc/for-next. Expected to be merged into v6.16.
+
+| Add more DTS nodes after clock is merged
+| Jun/09/2025
+| Under Review
+| https://lore.kernel.org/linux-riscv/20250608232836.784737-1-inochiama@gmail.com/[v1]
+|
+|
 
 |===

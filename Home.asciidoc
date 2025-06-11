@@ -198,9 +198,9 @@ Notes:
 .3+| Remote-proc
 | Mailbox
 | May/20/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250520-cv18xx-mbox-v4-0-fd4f1c676d6e@pigmoral.tech/[v4]
-|
+| 6.16
 | Junhui Liu takes over and continue. Thank you, Junhui.
 
 | remoteproc for C906L

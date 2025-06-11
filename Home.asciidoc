@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Jun/10/2025]**
+**[Last updated: Jun/11/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -37,9 +37,9 @@ Notes:
 |
 
 2+| Reset
-| Jun/09/2025
+| Jun/11/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20250608232214.771855-1-inochiama@gmail.com/[v2]
+| https://lore.kernel.org/linux-riscv/20250611075321.1160973-1-inochiama@gmail.com/[v3]
 |
 | It was originally authored by jisheng, now taken over by Inochi. See Alex submiited another https://lore.kernel.org/lkml/20250609230417.620089-1-alexander.sverdlin@gmail.com/[reset patchset for SG2000], should we merge them two?
 
@@ -49,6 +49,13 @@ Notes:
 | https://lore.kernel.org/linux-riscv/20231119131332.999-1-jszhang@kernel.org/[v1]
 |
 | Inactive
+
+2+| Top syscon
+| June/11/2025
+| Under Review
+| https://lore.kernel.org/all/20250611082452.1218817-1-inochiama@gmail.com/[v1]
+|
+| Top misc system controller provides register access to configure related modules. It includes a usb2 phy and a dma multiplexer.
 
 .2+| RTCSYS
 | driver
@@ -138,9 +145,9 @@ Notes:
 |
 
 2+| DMA-MUX
-| Sep/02/2024
+| Jun/11/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/IA1PR20MB49539E5AB43E44E9DE5473F1BB922@IA1PR20MB4953.namprd20.prod.outlook.com/[v13]
+| https://lore.kernel.org/all/20250611081000.1187374-1-inochiama@gmail.com/[v14]
 |
 | Inochi
 
@@ -160,9 +167,9 @@ Notes:
 | Inochi
 
 | phy
-| May/05/2024
+| Jun/11/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/IA1PR20MB4953C1876484E149AA390DD5BB1D2@IA1PR20MB4953.namprd20.prod.outlook.com/[v3]
+| https://lore.kernel.org/all/20250611081804.1196397-1-inochiama@gmail.com/[v4]
 |
 | Inochi
 
@@ -180,7 +187,6 @@ Notes:
 |
 | Haylen Chu
 
-
 2+| SARADC
 | Aug/29/2024
 | :clap:**Accepted**
@@ -189,9 +195,16 @@ Notes:
 | DTS part is pulled in v6.13.
 
 2+| ETH
-| Oct/28/2024
+| Jun/11/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20241028011312.274938-1-inochiama@gmail.com/[v1]
+| https://lore.kernel.org/all/20250611080709.1182183-1-inochiama@gmail.com/[v1]
+|
+| Just memo, the old https://lore.kernel.org/linux-riscv/20241028011312.274938-1-inochiama@gmail.com/[v1] has been separated into this ETH and anther ETH mdio.
+
+2+| ETH mdio
+| Jun/11/2025
+| Under Review
+| https://lore.kernel.org/all/20250611080228.1166090-1-inochiama@gmail.com/[v1]
 |
 |
 
@@ -262,9 +275,9 @@ Notes:
 
 | https://milkv.io/docs/duo/getting-started/duo-module-01[Duo Module 01 EVB]
 | Minimal (arm64 mode)
-| Jun/10/2025
+| Jun/11/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20250609234125.722923-1-alexander.sverdlin@gmail.com/[v6]
+| https://lore.kernel.org/all/20250610201241.730983-1-alexander.sverdlin@gmail.com/[v7]
 |
 | Since v6, it is based on the new reworked cv18xx dts.
 

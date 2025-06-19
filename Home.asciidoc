@@ -37,9 +37,9 @@ Notes:
 |
 
 2+| Reset
-| Jun/11/2025
+| Jun/17/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20250611075321.1160973-1-inochiama@gmail.com/[v3]
+| https://lore.kernel.org/linux-riscv/20250617070144.1149926-1-inochiama@gmail.com/[v4]
 |
 | It was originally authored by jisheng, now taken over by Inochi. See Alex submiited another https://lore.kernel.org/lkml/20250609230417.620089-1-alexander.sverdlin@gmail.com/[reset patchset for SG2000], should we merge them two?
 
@@ -146,10 +146,10 @@ Notes:
 
 2+| DMA-MUX
 | Jun/11/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/all/20250611081000.1187374-1-inochiama@gmail.com/[v14]
 |
-| Inochi
+| Applied to dmaengine/next, will be pulled in 6.17
 
 2+| DMA
 | Apr/12/2024
@@ -271,13 +271,13 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-riscv/20240421055710.143617-1-michael.opdenacker@bootlin.com/[v6]
 |
-| Thomas Bamelis <thomas@bamelis.dev> will take this work over and move forward, thanks.
+| Inactive
 
 | https://milkv.io/docs/duo/getting-started/duo-module-01[Duo Module 01 EVB]
 | Minimal (arm64 mode)
-| Jun/11/2025
+| Jun/12/2025
 | Under Review
-| https://lore.kernel.org/all/20250610201241.730983-1-alexander.sverdlin@gmail.com/[v7]
+| https://lore.kernel.org/linux-riscv/20250612132844.767216-1-alexander.sverdlin@gmail.com/[v8]
 |
 | Since v6, it is based on the new reworked cv18xx dts.
 
@@ -331,6 +331,13 @@ Notes:
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250504104553.1447819-1-inochiama@gmail.com/[v2]
 | 6.16
+|
+
+2+| rename compatible string of the USB device for cv18xx
+| Jun/18/2025
+| Under Review
+| https://lore.kernel.org/linux-riscv/20250618031132.373216-1-inochiama@gmail.com/[v1]
+|
 |
 
 |===
@@ -568,7 +575,7 @@ Notes:
 | 6.17
 | binding file in minimum DTS, DTS require I2C
 
-.2+| PCIe
+.3+| PCIe
 | host
 | May/04/2025
 | :clap:**Accepted**
@@ -582,6 +589,13 @@ Notes:
 | https://lore.kernel.org/lkml/20250413224922.69719-1-inochiama@gmail.com/[v4]
 | 6.16
 | Depends on SG2042 MSI.
+
+| DTS part for PCIe
+| Jun/18/2025
+| Under Review
+| https://lore.kernel.org/linux-riscv/20250618015851.272188-1-inochiama@gmail.com/[v1]
+|
+|
 
 2+| Ethernet (1G)
 | Mar/07/2025

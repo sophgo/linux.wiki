@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Jun/19/2025]**
+**[Last updated: Jun/25/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -120,7 +120,7 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-pwm/20250509-pwm_sophgo-v8-0-cfaebeb8ee17@bootlin.com/[v8]
 |
-| Thomas Bonnefille <thomas.bonnefille@bootlin.com> would like to take it over and continue this work.
+| Thomas Bonnefille <thomas.bonnefille@bootlin.com> has taken over and continue this work. Inochi suggest use upstreamed sg2042 pwm drivers becasue they share the same IP from sophgo.
 
 2+| SysCtrl
 | Feb/14/2024
@@ -195,9 +195,9 @@ Notes:
 | DTS part is pulled in v6.13.
 
 2+| ETH
-| Jun/11/2025
+| Jun/23/2025
 | Under Review
-| https://lore.kernel.org/all/20250611080709.1182183-1-inochiama@gmail.com/[v1]
+| https://lore.kernel.org/linux-riscv/20250623003049.574821-1-inochiama@gmail.com/[v2]
 |
 | Just memo, the old https://lore.kernel.org/linux-riscv/20241028011312.274938-1-inochiama@gmail.com/[v1] has been separated into this ETH and anther ETH mdio.
 

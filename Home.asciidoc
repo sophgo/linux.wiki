@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Jun/25/2025]**
+**[Last updated: Jun/30/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -38,10 +38,10 @@ Notes:
 
 2+| Reset
 | Jun/17/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250617070144.1149926-1-inochiama@gmail.com/[v4]
 |
-| It was originally authored by jisheng, now taken over by Inochi. See Alex submiited another https://lore.kernel.org/lkml/20250609230417.620089-1-alexander.sverdlin@gmail.com/[reset patchset for SG2000], should we merge them two?
+| It was originally authored by jisheng, now taken over by Inochi. bindings & drivers are applied to reset/next, dts part is applied to sophgo/for-next. Will be pulled in 6.17.
 
 2+| eFuse
 | Nov/19/2023
@@ -195,9 +195,9 @@ Notes:
 | DTS part is pulled in v6.13.
 
 2+| ETH
-| Jun/23/2025
+| Jun/26/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20250623003049.574821-1-inochiama@gmail.com/[v2]
+| https://lore.kernel.org/linux-riscv/20250626080056.325496-1-inochiama@gmail.com/[v3]
 |
 | Just memo, the old https://lore.kernel.org/linux-riscv/20241028011312.274938-1-inochiama@gmail.com/[v1] has been separated into this ETH and anther ETH mdio.
 
@@ -276,10 +276,10 @@ Notes:
 | https://milkv.io/docs/duo/getting-started/duo-module-01[Duo Module 01 EVB]
 | Minimal (arm64 mode)
 | Jun/12/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250612132844.767216-1-alexander.sverdlin@gmail.com/[v8]
 |
-| Since v6, it is based on the new reworked cv18xx dts.
+| Since v6, it is based on the new reworked cv18xx dts. Picked by sophgo/for-next, will be pulled in 6.17.
 
 .2+| https://en.sophgo.com/product/introduce/huashan.html[Huashan Pi]
 | Minimal
@@ -411,12 +411,12 @@ Notes:
 | 6.15
 | Chen. Only DTS changes, depends on PWM.
 
-2+| SPI FMC
-| May/25/2025
+2+| SPI FMC/Nor-flash
+| Jun/29/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20250525-sfg-spifmc-v2-0-a3732b6f5ab4@gmail.com/[v2]
+| https://lore.kernel.org/linux-riscv/20250629-sfg-spifmc-v3-0-28db1f27e999@gmail.com/[v3]
 |
-| Zixian Zeng, [1/3] binding changes are applied on spi/for-next, others are still in reviewing. Pratyush suggested take a deep look at why we can not use the generic driver for spi-nor flash.
+| Zixian Zeng, [1/3] binding changes are applied on spi/for-next but may need change, others are still in reviewing. Pratyush suggested take a deep look at why we can not use the generic driver for spi-nor flash.
 
 2+| Network
 | May/06/2025
@@ -592,10 +592,10 @@ Notes:
 
 | DTS part for PCIe
 | Jun/18/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250618015851.272188-1-inochiama@gmail.com/[v1]
 |
-|
+| Applied to sophgo/for-next, will be pulled in 6.17.
 
 2+| Ethernet (1G)
 | Mar/07/2025
@@ -636,6 +636,6 @@ Notes:
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250608232836.784737-1-inochiama@gmail.com/[v1]
 | 6.17
-|
+| Applied to sophgo/for-next, will be pulled in 6.17.
 
 |===

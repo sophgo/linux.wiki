@@ -197,10 +197,10 @@ Notes:
 .2+| Ethernet
 | dt-binding
 | Jul/03/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250703021220.124195-1-inochiama@gmail.com/[v1]
 |
-| Old RFC serials are dropped.
+| Old RFC serials are dropped. Applied to netdev/net-next.git, will be in v6.17.
 
 | DTS part
 | Jul/03/2025

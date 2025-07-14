@@ -576,21 +576,21 @@ Notes:
 | :clap:**Accepted**
 | https://lore.kernel.org/all/20250608232836.784737-4-inochiama@gmail.com/[v1]
 | 6.17
-| Require clock driver upstreamed
+| Require clock driver upstreamed. Applied on sophgo/for-next.
 
 2+| I2C
 | Jun/9/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/all/20250608232836.784737-5-inochiama@gmail.com/[v1]
 | 6.17
-|
+| Applied on sophgo/for-next.
 
 2+| HWMON MCU
 | Jun/9/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/all/20250608232836.784737-8-inochiama@gmail.com/[v1]
 | 6.17
-| binding file in minimum DTS, DTS require I2C
+| binding file in minimum DTS, DTS require I2C. Applied on sophgo/for-next.
 
 .3+| PCIe
 | host
@@ -598,7 +598,7 @@ Notes:
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250504004420.202685-1-inochiama@gmail.com/[v3]
 | 6.17
-| Require clock driver upstreamed
+| Require clock driver upstreamed. Applied on kernel/git/pci/pci.git branch next.
 
 | MSI
 | Apr/14/2025
@@ -626,7 +626,7 @@ Notes:
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250528101139.28702-1-looong.bin@gmail.com/[v5]
 | 6.17
-| Depends on SG2042 PWM
+| Depends on SG2042 PWM. Applied on pwm/for-nexxt.
 
 2+| SPI FMC
 | Mar/04/2025

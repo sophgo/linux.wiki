@@ -204,7 +204,7 @@ Notes:
 
 | DTS part
 | Jul/03/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250703021600.125550-1-inochiama@gmail.com/[v1]
 |
 | Old RFC serials are dropped. Applied to sophgo/for-next, will be pulled in v6.17.
@@ -430,14 +430,14 @@ Notes:
 .2+| Network
 | Binding/Driver
 | Jul/08/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250708064052.507094-1-inochiama@gmail.com/[v2]
 |
 | Only support x4/x8 evb board, not pioneerbox, due to pioneerbox does not expose ethernet port for SG2042. Applied to netdev/net-next, will be pulled in 6.17.
 
 | DTS part
 | Jul/08/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250708064627.509363-1-inochiama@gmail.com/[v2]
 |
 | Only support x4/x8 evb board, not pioneerbox, due to pioneerbox does not expose ethernet port for SG2042. Applied to sophgo/for-next, will be pulled in 6.17.
@@ -494,7 +494,7 @@ Notes:
 | https://github.com/sophgo/sophgo-hardware/tree/master/SG2042/SG2042-x8-EVB[SG2042_EVB_V1.0], https://github.com/sophgo/sophgo-hardware/tree/master/SG2042/SG2042-x4-EVB[SG2042_EVB_V2.0]
 | DTS
 | Jul/05/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1751700954.git.rabenda.cn@gmail.com/[v3]
 |
 | Applied to sophgo/for-next, will be pulled in v6.17.
@@ -508,7 +508,7 @@ Notes:
 
 2+| riscv: dts: sophgo: add more sg2042 isa extension support
 | Jul/05/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1751698574.git.rabenda.cn@gmail.com/[v3]
 |
 | Applied to sophgo/for-next, will be pulled in v6.17.
@@ -637,7 +637,7 @@ Notes:
 
 2+| PMU
 | Jul/03/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250703003844.84617-1-inochiama@gmail.com/[v1]
 |
 | Applied to sophgo/for-next, will be pulled in v6.17.
@@ -673,14 +673,14 @@ Notes:
 
 2+| riscv: dts: sophgo: sg2044: add ziccrse extension
 | Jul/07/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/0889174f2e013e095b94940614f4a0a6e614b09c.1751858054.git.rabenda.cn@gmail.com/[v1]
 |
 | Applied to sophgo/for-next, will be pulled in v6.17.
 
 2+| riscv: dts: sophgo: sophgo-srd3-10: reserve uart0 device
 | Jul/03/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250703004024.85221-1-inochiama@gmail.com/[v1]
 |
 | Applied to sophgo/for-next, will be pulled in v6.17.

@@ -344,10 +344,10 @@ Notes:
 
 2+| rename compatible string of the USB device for cv18xx
 | Jun/18/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250618031132.373216-1-inochiama@gmail.com/[v1]
 |
-|
+| Applied on usb/usb-next, will be pulled in v6.17.
 
 |===
 

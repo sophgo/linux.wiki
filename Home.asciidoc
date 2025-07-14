@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Jul/10/2025]**
+**[Last updated: Jul/14/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -120,7 +120,7 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-pwm/20250509-pwm_sophgo-v8-0-cfaebeb8ee17@bootlin.com/[v8]
 |
-| Thomas Bonnefille <thomas.bonnefille@bootlin.com> has taken over and continue this work. Inochi suggest use upstreamed sg2042 pwm drivers becasue they share the same IP from sophgo.
+| Thomas Bonnefille <thomas.bonnefille@bootlin.com> has taken over and continue this work. Inochi suggest to reuse upstreamed sg2042 pwm drivers becasue they share the same IP from sophgo.
 
 2+| SysCtrl
 | Feb/14/2024
@@ -207,7 +207,7 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-riscv/20250703021600.125550-1-inochiama@gmail.com/[v1]
 |
-| Old RFC serials are dropped.
+| Old RFC serials are dropped. Applied to sophgo/for-next, will be pulled in v6.17.
 
 
 2+| Ethernet mdio
@@ -433,14 +433,14 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-riscv/20250708064052.507094-1-inochiama@gmail.com/[v2]
 |
-| Only support x4/x8 evb board, not pioneerbox, due to pioneerbox does not expose ethernet port for SG2042.
+| Only support x4/x8 evb board, not pioneerbox, due to pioneerbox does not expose ethernet port for SG2042. Applied to netdev/net-next, will be pulled in 6.17.
 
 | DTS part
 | Jul/08/2025
 | Under Review
 | https://lore.kernel.org/linux-riscv/20250708064627.509363-1-inochiama@gmail.com/[v2]
 |
-| Only support x4/x8 evb board, not pioneerbox, due to pioneerbox does not expose ethernet port for SG2042.
+| Only support x4/x8 evb board, not pioneerbox, due to pioneerbox does not expose ethernet port for SG2042. Applied to sophgo/for-next, will be pulled in 6.17.
 
 2+| MSI Controller
 | Feb/26/2025
@@ -497,7 +497,7 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-riscv/cover.1751700954.git.rabenda.cn@gmail.com/[v3]
 |
-|
+| Applied to sophgo/for-next, will be pulled in v6.17.
 
 |===
 
@@ -511,7 +511,7 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-riscv/cover.1751698574.git.rabenda.cn@gmail.com/[v3]
 |
-|
+| Applied to sophgo/for-next, will be pulled in v6.17.
 
 |===
 
@@ -640,7 +640,7 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-riscv/20250703003844.84617-1-inochiama@gmail.com/[v1]
 |
-| Inochi
+| Applied to sophgo/for-next, will be pulled in v6.17.
 
 |===
 
@@ -676,13 +676,13 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-riscv/0889174f2e013e095b94940614f4a0a6e614b09c.1751858054.git.rabenda.cn@gmail.com/[v1]
 |
-|
+| Applied to sophgo/for-next, will be pulled in v6.17.
 
 2+| riscv: dts: sophgo: sophgo-srd3-10: reserve uart0 device
 | Jul/03/2025
 | Under Review
 | https://lore.kernel.org/linux-riscv/20250703004024.85221-1-inochiama@gmail.com/[v1]
 |
-|
+| Applied to sophgo/for-next, will be pulled in v6.17.
 
 |===

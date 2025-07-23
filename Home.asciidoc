@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Jul/14/2025]**
+**[Last updated: Jul/23/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -421,9 +421,9 @@ Notes:
 | Chen. Only DTS changes, depends on PWM.
 
 2+| SPI FMC/Nor-flash
-| Jun/29/2025
+| Jul/20/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20250629-sfg-spifmc-v3-0-28db1f27e999@gmail.com/[v3]
+| https://lore.kernel.org/linux-riscv/20250720-sfg-spifmc-v4-0-033188ad801e@gmail.com/[v4]
 |
 | Zixian Zeng, [1/3] binding changes are applied on spi/for-next but may need change, others are still in reviewing. Pratyush suggested take a deep look at why we can not use the generic driver for spi-nor flash.
 

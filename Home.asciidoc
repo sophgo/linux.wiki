@@ -454,7 +454,7 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-riscv/cover.1736923025.git.unicorn_wang@outlook.com/[v3]
 |
-| Chen
+| Inactive. Hard to upstream due to cadence IP is not maintained in upstream.
 
 2+| Key Poweroff
 | Oct/08/2024

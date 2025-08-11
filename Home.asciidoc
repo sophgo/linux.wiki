@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Jul/31/2025]**
+**[Last updated: Aug/11/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -40,8 +40,8 @@ Notes:
 | Jun/17/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250617070144.1149926-1-inochiama@gmail.com/[v4]
-|
-| It was originally authored by jisheng, now taken over by Inochi. bindings & drivers are applied to reset/next, dts part is applied to sophgo/for-next. Will be pulled in 6.17.
+| 6.17
+| It was originally authored by jisheng, now taken over by Inochi.
 
 2+| eFuse
 | Nov/19/2023
@@ -69,8 +69,8 @@ Notes:
 | May/13/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250513203128.620731-1-alexander.sverdlin@gmail.com/[v1]
-|
-| Alexander Sverdlin <alexander.sverdlin@gmail.com>, having been picked to sophgo/for-next, will be pulled in v6.17.
+| 6.17
+| Alexander Sverdlin <alexander.sverdlin@gmail.com>
 
 2+| RTC
 | May/08/2025
@@ -148,8 +148,8 @@ Notes:
 | Jun/11/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/all/20250611081000.1187374-1-inochiama@gmail.com/[v14]
+| 6.17
 |
-| Applied to dmaengine/next, will be pulled in 6.17
 
 2+| DMA
 | Apr/12/2024
@@ -199,15 +199,15 @@ Notes:
 | Jul/03/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250703021220.124195-1-inochiama@gmail.com/[v1]
-|
-| Old RFC serials are dropped. Applied to netdev/net-next.git, will be in v6.17.
+| 6.17
+| Old RFC serials are dropped.
 
 | DTS part
 | Jul/03/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250703021600.125550-1-inochiama@gmail.com/[v1]
-|
-| Old RFC serials are dropped. Applied to sophgo/for-next, will be pulled in v6.17.
+| 6.17
+| Old RFC serials are dropped.
 
 
 2+| Ethernet mdio
@@ -287,8 +287,8 @@ Notes:
 | Jun/12/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250612132844.767216-1-alexander.sverdlin@gmail.com/[v8]
-|
-| Since v6, it is based on the new reworked cv18xx dts. Picked by sophgo/for-next, will be pulled in 6.17.
+| 6.17
+| Since v6, it is based on the new reworked cv18xx dts.
 
 .2+| https://en.sophgo.com/product/introduce/huashan.html[Huashan Pi]
 | Minimal
@@ -346,8 +346,8 @@ Notes:
 | Jun/18/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250618031132.373216-1-inochiama@gmail.com/[v1]
+| 6.17
 |
-| Applied on usb/usb-next, will be pulled in v6.17.
 
 |===
 
@@ -424,23 +424,23 @@ Notes:
 | Jul/20/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250720-sfg-spifmc-v4-0-033188ad801e@gmail.com/[v4]
-|
-| Zixian Zeng, binding/drivers changes are applied on spi/for-next,excepted to be picked by 6.17. DTS will be picked in next cycle.
+| 6.17
+| Zixian Zeng, binding/drivers changes are picked by 6.17. DTS will be picked in 6.18.
 
 .2+| Network
 | Binding/Driver
 | Jul/08/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250708064052.507094-1-inochiama@gmail.com/[v2]
-|
-| Only support x4/x8 evb board, not pioneerbox, due to pioneerbox does not expose ethernet port for SG2042. Applied to netdev/net-next, will be pulled in 6.17.
+| 6.17
+| Only support x4/x8 evb board, not pioneerbox, due to pioneerbox does not expose ethernet port for SG2042.
 
 | DTS part
 | Jul/08/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250708064627.509363-1-inochiama@gmail.com/[v2]
-|
-| Only support x4/x8 evb board, not pioneerbox, due to pioneerbox does not expose ethernet port for SG2042. Applied to sophgo/for-next, will be pulled in 6.17.
+| 6.17
+| Only support x4/x8 evb board, not pioneerbox, due to pioneerbox does not expose ethernet port for SG2042.
 
 2+| MSI Controller
 | Feb/26/2025
@@ -496,8 +496,8 @@ Notes:
 | Jul/05/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1751700954.git.rabenda.cn@gmail.com/[v3]
+| 6.17
 |
-| Applied to sophgo/for-next, will be pulled in v6.17.
 
 |===
 
@@ -510,8 +510,8 @@ Notes:
 | Jul/05/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1751698574.git.rabenda.cn@gmail.com/[v3]
+| 6.17
 |
-| Applied to sophgo/for-next, will be pulled in v6.17.
 
 |===
 
@@ -576,21 +576,21 @@ Notes:
 | :clap:**Accepted**
 | https://lore.kernel.org/all/20250608232836.784737-4-inochiama@gmail.com/[v1]
 | 6.17
-| Require clock driver upstreamed. Applied on sophgo/for-next.
+| Require clock driver upstreamed.
 
 2+| I2C
 | Jun/9/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/all/20250608232836.784737-5-inochiama@gmail.com/[v1]
 | 6.17
-| Applied on sophgo/for-next.
+|
 
 2+| HWMON MCU
 | Jun/9/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/all/20250608232836.784737-8-inochiama@gmail.com/[v1]
 | 6.17
-| binding file in minimum DTS, DTS require I2C. Applied on sophgo/for-next.
+| binding file in minimum DTS, DTS require I2C.
 
 .3+| PCIe
 | host
@@ -598,7 +598,7 @@ Notes:
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250504004420.202685-1-inochiama@gmail.com/[v3]
 | 6.17
-| Require clock driver upstreamed. Applied on kernel/git/pci/pci.git branch next.
+| Require clock driver upstreamed.
 
 | MSI
 | Apr/14/2025
@@ -611,8 +611,8 @@ Notes:
 | Jun/18/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250618015851.272188-1-inochiama@gmail.com/[v1]
+| 6.17
 |
-| Applied to sophgo/for-next, will be pulled in 6.17.
 
 2+| Ethernet (1G)
 | Mar/07/2025
@@ -626,7 +626,7 @@ Notes:
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250528101139.28702-1-looong.bin@gmail.com/[v5]
 | 6.17
-| Depends on SG2042 PWM. Applied on pwm/for-nexxt.
+| Depends on SG2042 PWM.
 
 2+| SPI FMC
 | Mar/04/2025
@@ -639,8 +639,8 @@ Notes:
 | Jul/03/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250703003844.84617-1-inochiama@gmail.com/[v1]
+| 6.17
 |
-| Applied to sophgo/for-next, will be pulled in v6.17.
 
 |===
 
@@ -660,7 +660,7 @@ Notes:
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250608232836.784737-1-inochiama@gmail.com/[v1]
 | 6.17
-| Applied to sophgo/for-next, will be pulled in 6.17.
+|
 
 |===
 
@@ -675,14 +675,14 @@ Notes:
 | Jul/07/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/0889174f2e013e095b94940614f4a0a6e614b09c.1751858054.git.rabenda.cn@gmail.com/[v1]
+| 6.17
 |
-| Applied to sophgo/for-next, will be pulled in v6.17.
 
 2+| riscv: dts: sophgo: sophgo-srd3-10: reserve uart0 device
 | Jul/03/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250703004024.85221-1-inochiama@gmail.com/[v1]
+| 6.17
 |
-| Applied to sophgo/for-next, will be pulled in v6.17.
 
 |===

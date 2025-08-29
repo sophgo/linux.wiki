@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Aug/20/2025]**
+**[Last updated: Aug/29/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -458,11 +458,11 @@ Notes:
 |
 
 2+| PCIe
-| Jan/15/2025
+| Aug/28/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/cover.1736923025.git.unicorn_wang@outlook.com/[v3]
+| https://lore.kernel.org/linux-riscv/cover.1756344464.git.unicorn_wang@outlook.com/[v1]
 |
-| Inactive. Hard to upstream due to cadence IP is not maintained in upstream.
+| Resurrected, new design and dropping the supporting for old 32-bit PCIe devices, so posting as a new series. Old series can be found https://lore.kernel.org/linux-riscv/cover.1736923025.git.unicorn_wang@outlook.com/[here].
 
 2+| Key Poweroff
 | Oct/08/2024
@@ -693,25 +693,32 @@ Notes:
 | 6.17
 |
 
-.3+| irqchip: affinity issue about PLIC/MSI
+.4+| irqchip: affinity issue about PLIC/MSI
 | Affinity setting problem for emulated MSI on PLIC
 | Jul/23/2025
-| In-Discussing
+| Closed
 | https://lore.kernel.org/lkml/20250722224513.22125-1-inochiama@gmail.com/[Discussion]
 |
 |
 
 | irqchip/sifive-plic: Respect mask state when setting affinity
 | Aug/11/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250811002633.55275-1-inochiama@gmail.com/[v2]
 |
-|
+| Picked by irq/drivers, expected to be in 6.18
 
 | irqchip/sg2042-msi: Fix broken affinity setting
 | Aug/14/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/lkml/20250813232835.43458-1-inochiama@gmail.com/[v2]
+|
+| Picked by irq/drivers, expected to be in 6.18
+
+| PCI/MSI: Check MSI_FLAG_PCI_MSI_MASK_PARENT in cond_[startup\|shutdown]_parent()
+| Aug/28/2025
+| Under Review
+| https://lore.kernel.org/lkml/20250827230943.17829-1-inochiama@gmail.com/[v2]
 |
 |
 

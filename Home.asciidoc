@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Aug/29/2025]**
+**[Last updated: Sep/4/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -430,10 +430,10 @@ Notes:
 
 | DTS part
 | Aug/13/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250813-sfg-spidts-v1-0-99b7e2be89d9@gmail.com/[v1]
 |
-| Zixian Zeng, DTS part also includes adding support for boards such as pioneerbox/evb1/evb2. This is exepceted to be picked in 6.18.
+| Zixian Zeng, DTS part also includes adding support for boards such as pioneerbox/evb1/evb2. Picked by sophgo/for-next, exepceted to be in 6.18.
 
 .2+| Network
 | Binding/Driver
@@ -519,6 +519,13 @@ Notes:
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1751698574.git.rabenda.cn@gmail.com/[v3]
 | 6.17
+|
+
+2+| irqchip/sg2042-msi: Set irq type according to DT configuration
+| Aug/26/2025
+| Under Review
+| https://lore.kernel.org/linux-riscv/cover.1756169460.git.unicorn_wang@outlook.com/[v2]
+|
 |
 
 |===
@@ -717,9 +724,9 @@ Notes:
 
 | PCI/MSI: Check MSI_FLAG_PCI_MSI_MASK_PARENT in cond_[startup\|shutdown]_parent()
 | Aug/28/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/lkml/20250827230943.17829-1-inochiama@gmail.com/[v2]
 |
-|
+| Picked by irq/drivers, expected to be in 6.18
 
 |===

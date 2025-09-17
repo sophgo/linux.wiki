@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Sep/4/2025]**
+**[Last updated: Sep/17/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -168,10 +168,10 @@ Notes:
 
 | phy
 | Jul/8/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250708063038.497473-1-inochiama@gmail.com/[v5]
 |
-| Inochi
+| Expected to be picked in v6.18
 
 2+| SPI Nor
 | Apr/27/2024
@@ -429,11 +429,11 @@ Notes:
 | Zixian Zeng, binding/drivers changes are picked by 6.17.
 
 | DTS part
-| Aug/13/2025
-| :clap:**Accepted**
-| https://lore.kernel.org/linux-riscv/20250813-sfg-spidts-v1-0-99b7e2be89d9@gmail.com/[v1]
+| Sep/16/2025
+| Under Review
+| https://lore.kernel.org/linux-riscv/20250916-sfg-spidts-v2-0-b5d9024fe1c8@gmail.com/[v2]
 |
-| Zixian Zeng, DTS part also includes adding support for boards such as pioneerbox/evb1/evb2. Picked by sophgo/for-next, exepceted to be in 6.18.
+| Zixian Zeng, DTS part also includes adding support for boards such as pioneerbox/evb1/evb2.
 
 .2+| Network
 | Binding/Driver
@@ -458,9 +458,9 @@ Notes:
 |
 
 2+| PCIe
-| Aug/28/2025
+| Sep/12/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/cover.1756344464.git.unicorn_wang@outlook.com/[v1]
+| https://lore.kernel.org/linux-riscv/cover.1757643388.git.unicorn_wang@outlook.com/[v3]
 |
 | Resurrected, new design and dropping the supporting for old 32-bit PCIe devices, so posting as a new series. Old series can be found https://lore.kernel.org/linux-riscv/cover.1736923025.git.unicorn_wang@outlook.com/[here].
 
@@ -523,8 +523,15 @@ Notes:
 
 2+| irqchip/sg2042-msi: Set irq type according to DT configuration
 | Aug/26/2025
+| :clap:**Accepted**
+| https://lore.kernel.org/linux-riscv/cover.1756953919.git.unicorn_wang@outlook.com/[v3]
+|
+| Pulled by irq/drivers, expectd to be picked by 6.18.
+
+2+| dts: sophgo: sg2042: added numa id description
+| Sep/11/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/cover.1756169460.git.unicorn_wang@outlook.com/[v2]
+| https://lore.kernel.org/linux-riscv/20250910105531.519897-1-rabenda.cn@gmail.com/[v1]
 |
 |
 

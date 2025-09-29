@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Sep/17/2025]**
+**[Last updated: Sep/29/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -276,11 +276,11 @@ Notes:
 
 | https://milkv.io/docs/duo/getting-started/duos[Duo-S]
 | Minimal
-| Apr/21/2024
+| Sep/28/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20240421055710.143617-1-michael.opdenacker@bootlin.com/[v6]
+| https://lore.kernel.org/sophgo/175911189587.2556652.14764390640619439549.robh@kernel.org/[v1]
 |
-| Inactive
+| Resurreced, old serials see https://lore.kernel.org/linux-riscv/20240421055710.143617-1-michael.opdenacker@bootlin.com/[v6]
 
 | https://milkv.io/docs/duo/getting-started/duo-module-01[Duo Module 01 EVB]
 | Minimal (arm64 mode)
@@ -457,12 +457,20 @@ Notes:
 | 6.15
 |
 
-2+| PCIe
+.2+| PCIe
+| Binding/Driver
+| Sep/12/2025
+| :clap:**Accepted**
+| https://lore.kernel.org/linux-riscv/cover.1757643388.git.unicorn_wang@outlook.com/[v3]
+|
+| Resurrected, new design and dropping the supporting for old 32-bit PCIe devices, so posting as a new series. Old series can be found https://lore.kernel.org/linux-riscv/cover.1736923025.git.unicorn_wang@outlook.com/[here]. Picked by pci/controller/sophgo, expected to be pulled in 6.18.
+
+| DTS part
 | Sep/12/2025
 | Under Review
 | https://lore.kernel.org/linux-riscv/cover.1757643388.git.unicorn_wang@outlook.com/[v3]
 |
-| Resurrected, new design and dropping the supporting for old 32-bit PCIe devices, so posting as a new series. Old series can be found https://lore.kernel.org/linux-riscv/cover.1736923025.git.unicorn_wang@outlook.com/[here].
+|
 
 2+| Key Poweroff
 | Oct/08/2024
@@ -530,10 +538,10 @@ Notes:
 
 2+| dts: sophgo: sg2042: added numa id description
 | Sep/11/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250910105531.519897-1-rabenda.cn@gmail.com/[v1]
 |
-|
+| Pulled by sophgo/for-next, expected to be picked by 6.18.
 
 |===
 

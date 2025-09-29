@@ -530,7 +530,7 @@ Notes:
 |
 
 2+| irqchip/sg2042-msi: Set irq type according to DT configuration
-| Aug/26/2025
+| Sep/04/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1756953919.git.unicorn_wang@outlook.com/[v3]
 |

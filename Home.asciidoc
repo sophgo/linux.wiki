@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Sep/29/2025]**
+**[Last updated: Oct/14/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -170,8 +170,8 @@ Notes:
 | Jul/8/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250708063038.497473-1-inochiama@gmail.com/[v5]
+| 6.18
 |
-| Expected to be picked in v6.18
 
 2+| SPI Nor
 | Apr/27/2024
@@ -462,8 +462,8 @@ Notes:
 | Sep/12/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1757643388.git.unicorn_wang@outlook.com/[v3]
-|
-| Resurrected, new design and dropping the supporting for old 32-bit PCIe devices, so posting as a new series. Old series can be found https://lore.kernel.org/linux-riscv/cover.1736923025.git.unicorn_wang@outlook.com/[here]. Picked by pci/controller/sophgo, expected to be pulled in 6.18.
+| 6.18
+| Resurrected, new design and dropping the supporting for old 32-bit PCIe devices, so posting as a new series. Old series can be found https://lore.kernel.org/linux-riscv/cover.1736923025.git.unicorn_wang@outlook.com/[here].
 
 | DTS part
 | Sep/12/2025
@@ -533,15 +533,15 @@ Notes:
 | Sep/04/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1756953919.git.unicorn_wang@outlook.com/[v3]
+| 6.18
 |
-| Pulled by irq/drivers, expectd to be picked by 6.18.
 
 2+| dts: sophgo: sg2042: added numa id description
 | Sep/11/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250910105531.519897-1-rabenda.cn@gmail.com/[v1]
+| 6.18
 |
-| Pulled by sophgo/for-next, expected to be picked by 6.18.
 
 |===
 
@@ -727,21 +727,21 @@ Notes:
 | Aug/11/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250811002633.55275-1-inochiama@gmail.com/[v2]
+| 6.18
 |
-| Picked by irq/drivers, expected to be in 6.18
 
 | irqchip/sg2042-msi: Fix broken affinity setting
 | Aug/14/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/lkml/20250813232835.43458-1-inochiama@gmail.com/[v2]
+| 6.18
 |
-| Picked by irq/drivers, expected to be in 6.18
 
 | PCI/MSI: Check MSI_FLAG_PCI_MSI_MASK_PARENT in cond_[startup\|shutdown]_parent()
 | Aug/28/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/lkml/20250827230943.17829-1-inochiama@gmail.com/[v2]
+| 6.18
 |
-| Picked by irq/drivers, expected to be in 6.18
 
 |===

@@ -51,11 +51,11 @@ Notes:
 | Inactive
 
 2+| Top syscon
-| June/11/2025
+| Oct/12/2025
 | Under Review
-| https://lore.kernel.org/all/20250611082452.1218817-1-inochiama@gmail.com/[v1]
+| https://lore.kernel.org/linux-riscv/20251012022555.6240-1-looong.bin@gmail.com/[v1]
 |
-| Top misc system controller provides register access to configure related modules. It includes a usb2 phy and a dma multiplexer.
+| Top misc system controller provides register access to configure related modules. It includes a usb2 phy and a dma multiplexer. Longbin takes this work from Inochi. Old RFC patch is at https://lore.kernel.org/all/20250611082452.1218817-1-inochiama@gmail.com/[here].
 
 .2+| RTCSYS
 | driver
@@ -276,9 +276,9 @@ Notes:
 
 | https://milkv.io/docs/duo/getting-started/duos[Duo-S]
 | Minimal
-| Sep/28/2025
+| Oct/10/2025
 | Under Review
-| https://lore.kernel.org/sophgo/175911189587.2556652.14764390640619439549.robh@kernel.org/[v1]
+| https://lore.kernel.org/linux-riscv/20251011014811.28521-1-josh.milas@gmail.com/[v2]
 |
 | Resurreced, old serials see https://lore.kernel.org/linux-riscv/20240421055710.143617-1-michael.opdenacker@bootlin.com/[v6]
 

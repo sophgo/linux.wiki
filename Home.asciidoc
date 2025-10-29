@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Oct/14/2025]**
+**[Last updated: Oct/29/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -51,9 +51,9 @@ Notes:
 | Inactive
 
 2+| Top syscon
-| Oct/12/2025
+| Oct/24/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20251012022555.6240-1-looong.bin@gmail.com/[v1]
+| https://lore.kernel.org/linux-riscv/20251024030528.25511-1-looong.bin@gmail.com/[v4]
 |
 | Top misc system controller provides register access to configure related modules. It includes a usb2 phy and a dma multiplexer. Longbin takes this work from Inochi. Old RFC patch is at https://lore.kernel.org/all/20250611082452.1218817-1-inochiama@gmail.com/[here].
 
@@ -276,9 +276,9 @@ Notes:
 
 | https://milkv.io/docs/duo/getting-started/duos[Duo-S]
 | Minimal
-| Oct/10/2025
+| Oct/28/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20251011014811.28521-1-josh.milas@gmail.com/[v2]
+| https://lore.kernel.org/linux-riscv/20251029001052.36774-1-josh.milas@gmail.com/[v3]
 |
 | Resurreced, old serials see https://lore.kernel.org/linux-riscv/20240421055710.143617-1-michael.opdenacker@bootlin.com/[v6]
 
@@ -466,9 +466,9 @@ Notes:
 | Resurrected, new design and dropping the supporting for old 32-bit PCIe devices, so posting as a new series. Old series can be found https://lore.kernel.org/linux-riscv/cover.1736923025.git.unicorn_wang@outlook.com/[here].
 
 | DTS part
-| Sep/12/2025
+| Oct/20/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/cover.1757643388.git.unicorn_wang@outlook.com/[v3]
+| https://lore.kernel.org/linux-riscv/cover.1760929111.git.unicorn_wang@outlook.com/[v4]
 |
 |
 
@@ -541,6 +541,20 @@ Notes:
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250910105531.519897-1-rabenda.cn@gmail.com/[v1]
 | 6.18
+|
+
+2+| PCI: sg2042: Fix a reference count issue in sg2042_pcie_remove()
+| Sep/30/2025
+| :clap:**Accepted**
+| https://lore.kernel.org/linux-pci/242eca0ff6601de7966a53706e9950fbcb10aac8.1759169586.git.christophe.jaillet@wanadoo.fr/[v1]
+|
+| Queued and will be picked in 6.19
+
+2+| net: stmmac: dwmac-sophgo: Add phy interface filter
+| Oct/28/2025
+| Under Review
+| https://lore.kernel.org/sophgo/20251028003858.267040-1-inochiama@gmail.com/[v4]
+|
 |
 
 |===

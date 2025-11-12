@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Oct/29/2025]**
+**[Last updated: Nov/12/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -51,9 +51,9 @@ Notes:
 | Inactive
 
 2+| Top syscon
-| Oct/24/2025
+| Nov/01/2025
 | Under Review
-| https://lore.kernel.org/linux-riscv/20251024030528.25511-1-looong.bin@gmail.com/[v4]
+| https://lore.kernel.org/linux-riscv/20251101014329.18439-1-looong.bin@gmail.com/[v5]
 |
 | Top misc system controller provides register access to configure related modules. It includes a usb2 phy and a dma multiplexer. Longbin takes this work from Inochi. Old RFC patch is at https://lore.kernel.org/all/20250611082452.1218817-1-inochiama@gmail.com/[here].
 
@@ -470,7 +470,7 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-riscv/cover.1760929111.git.unicorn_wang@outlook.com/[v4]
 |
-|
+| Applied by sophgo/for-next, expected to be picked by 6.19.
 
 2+| Key Poweroff
 | Oct/08/2024
@@ -551,9 +551,9 @@ Notes:
 | Queued and will be picked in 6.19
 
 2+| net: stmmac: dwmac-sophgo: Add phy interface filter
-| Oct/28/2025
+| Nov/07/2025
 | Under Review
-| https://lore.kernel.org/sophgo/20251028003858.267040-1-inochiama@gmail.com/[v4]
+| https://lore.kernel.org/sophgo/20251107111715.3196746-1-inochiama@gmail.com/[v7]
 |
 |
 

@@ -52,7 +52,7 @@ Notes:
 
 2+| Top syscon
 | Nov/01/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20251101014329.18439-1-looong.bin@gmail.com/[v5]
 |
 | Top misc system controller provides register access to configure related modules. It includes a usb2 phy and a dma multiplexer. Longbin takes this work from Inochi. Old RFC patch is at https://lore.kernel.org/all/20250611082452.1218817-1-inochiama@gmail.com/[here]. Picked by sophgo/for-next, will be pulled in v6.19
@@ -552,7 +552,7 @@ Notes:
 
 2+| net: stmmac: dwmac-sophgo: Add phy interface filter
 | Nov/07/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/sophgo/20251114003805.494387-1-inochiama@gmail.com/[v8]
 |
 | Applied to netdev/net-next.git, expected to be pulled in v6.19.

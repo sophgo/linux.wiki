@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Nov/12/2025]**
+**[Last updated: Nov/26/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -55,7 +55,7 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-riscv/20251101014329.18439-1-looong.bin@gmail.com/[v5]
 |
-| Top misc system controller provides register access to configure related modules. It includes a usb2 phy and a dma multiplexer. Longbin takes this work from Inochi. Old RFC patch is at https://lore.kernel.org/all/20250611082452.1218817-1-inochiama@gmail.com/[here].
+| Top misc system controller provides register access to configure related modules. It includes a usb2 phy and a dma multiplexer. Longbin takes this work from Inochi. Old RFC patch is at https://lore.kernel.org/all/20250611082452.1218817-1-inochiama@gmail.com/[here]. Picked by sophgo/for-next, will be pulled in v6.19
 
 .2+| RTCSYS
 | driver
@@ -430,10 +430,10 @@ Notes:
 
 | DTS part
 | Sep/16/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250916-sfg-spidts-v2-0-b5d9024fe1c8@gmail.com/[v2]
 |
-| Zixian Zeng, DTS part also includes adding support for boards such as pioneerbox/evb1/evb2.
+| Zixian Zeng, DTS part also includes adding support for boards such as pioneerbox/evb1/evb2. Picked by sophgo/dt/riscv, expected to be pulled in v6.19.
 
 .2+| Network
 | Binding/Driver
@@ -553,9 +553,9 @@ Notes:
 2+| net: stmmac: dwmac-sophgo: Add phy interface filter
 | Nov/07/2025
 | Under Review
-| https://lore.kernel.org/sophgo/20251107111715.3196746-1-inochiama@gmail.com/[v7]
+| https://lore.kernel.org/sophgo/20251114003805.494387-1-inochiama@gmail.com/[v8]
 |
-|
+| Applied to netdev/net-next.git, expected to be pulled in v6.19.
 
 |===
 
@@ -757,5 +757,12 @@ Notes:
 | https://lore.kernel.org/lkml/20250827230943.17829-1-inochiama@gmail.com/[v2]
 | 6.18
 |
+
+2+| spi: sophgo: Fix incorrect use of bus width value macros
+| Nov/17/2025
+| :clap:**Accepted**
+| https://lore.kernel.org/sophgo/20251117090559.78288-1-looong.bin@gmail.com/[v1]
+|
+| Picked by spi/for-next, expected to be pulled in v6.19
 
 |===

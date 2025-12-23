@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Nov/26/2025]**
+**[Last updated: Dec/23/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -54,8 +54,8 @@ Notes:
 | Nov/01/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20251101014329.18439-1-looong.bin@gmail.com/[v5]
-|
-| Top misc system controller provides register access to configure related modules. It includes a usb2 phy and a dma multiplexer. Longbin takes this work from Inochi. Old RFC patch is at https://lore.kernel.org/all/20250611082452.1218817-1-inochiama@gmail.com/[here]. Picked by sophgo/for-next, will be pulled in v6.19
+| 6.19
+| Top misc system controller provides register access to configure related modules. It includes a usb2 phy and a dma multiplexer. Longbin takes this work from Inochi. Old RFC patch is at https://lore.kernel.org/all/20250611082452.1218817-1-inochiama@gmail.com/[here].
 
 .2+| RTCSYS
 | driver
@@ -349,6 +349,20 @@ Notes:
 | 6.17
 |
 
+2+| riscv: dts: sophgo: cv180x: fix USB dwc2 FIFO sizes
+| Nov/27/2025
+| :clap:**Accepted**
+| https://lore.kernel.org/sophgo/20251126172115.1894190-2-stavinsky@gmail.com/[v1]
+|
+| Applied to dt/riscv, will be picked in 6.20
+
+2+| riscv: sophgo: allow DMA multiplexer set channel number for DMA controller
+| Dec/15/2025
+| Under review
+| https://lore.kernel.org/sophgo/20251214224601.598358-1-inochiama@gmail.com/[v2]
+|
+|
+
 |===
 
 === SG2042
@@ -432,8 +446,8 @@ Notes:
 | Sep/16/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20250916-sfg-spidts-v2-0-b5d9024fe1c8@gmail.com/[v2]
-|
-| Zixian Zeng, DTS part also includes adding support for boards such as pioneerbox/evb1/evb2. Picked by sophgo/dt/riscv, expected to be pulled in v6.19.
+| 6.19
+| Zixian Zeng, DTS part also includes adding support for boards such as pioneerbox/evb1/evb2.
 
 .2+| Network
 | Binding/Driver
@@ -467,10 +481,10 @@ Notes:
 
 | DTS part
 | Oct/20/2025
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/cover.1760929111.git.unicorn_wang@outlook.com/[v4]
+| 6.19
 |
-| Applied by sophgo/for-next, expected to be picked by 6.19.
 
 2+| Key Poweroff
 | Oct/08/2024
@@ -554,8 +568,8 @@ Notes:
 | Nov/07/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/sophgo/20251114003805.494387-1-inochiama@gmail.com/[v8]
+| 6.19
 |
-| Applied to netdev/net-next.git, expected to be pulled in v6.19.
 
 |===
 
@@ -762,7 +776,7 @@ Notes:
 | Nov/17/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/sophgo/20251117090559.78288-1-looong.bin@gmail.com/[v1]
+| 6.19
 |
-| Picked by spi/for-next, expected to be pulled in v6.19
 
 |===

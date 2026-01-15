@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Dec/23/2025]**
+**[Last updated: Jan/15/2026]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -501,11 +501,11 @@ Notes:
 | Reuse upstream "snps,dw-apb-ssi". Zixian Zeng.
 
 2+| RTC
-| N/A
-| Not Started
+| Jan/07/2026
+| :clap:**Accepted**
+| https://lore.kernel.org/linux-riscv/20260107112922.20013-1-michael@orlitzky.com/[v2]
 |
-|
-| Low priority, may not needed.
+| Applied on sophgo/dt/riscv, will picked by 6.20. Thank you, Michael Orlitzky
 
 |===
 
@@ -561,14 +561,28 @@ Notes:
 | Sep/30/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-pci/242eca0ff6601de7966a53706e9950fbcb10aac8.1759169586.git.christophe.jaillet@wanadoo.fr/[v1]
+| 6.19
 |
-| Queued and will be picked in 6.19
 
 2+| net: stmmac: dwmac-sophgo: Add phy interface filter
 | Nov/07/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/sophgo/20251114003805.494387-1-inochiama@gmail.com/[v8]
 | 6.19
+|
+
+2+| PCI/sg2042: Avoid L0s and L1 on Sophgo 2042 PCIe Root Ports
+| Jan/09/2026
+| Under review
+| https://lore.kernel.org/linux-pci/20260109040756.731169-2-inochiama@gmail.com/[v1]
+|
+|
+
+2+| riscv: dts: Move plic/clint into sg2042-cpu and sort peripherals by addresses.
+| Jan/13/2026
+| Under review
+| https://lore.kernel.org/linux-riscv/20260113023828.790136-1-inochiama@gmail.com/[v1]
+|
 |
 
 |===
@@ -705,6 +719,7 @@ Notes:
 .Board Status
 |===
 2+| Board | Patch Submitted Date | Status | Link | In mainline since version x | Comments
+
 .2+| SRD3-10
 | Minimal
 | Apr/14/2025
@@ -726,7 +741,6 @@ Notes:
 .Other Activities (New features)
 
 |===
-
 2+| Activity | Patch Submitted Date | Status | Link | In mainline since version x | Comments
 
 2+| riscv: dts: sophgo: sg2044: add ziccrse extension
@@ -778,5 +792,12 @@ Notes:
 | https://lore.kernel.org/sophgo/20251117090559.78288-1-looong.bin@gmail.com/[v1]
 | 6.19
 |
+
+2+| PCI/sophgo: Avoid L0s and L1 on Sophgo 2044 PCIe Root Ports
+| Jan/09/2026
+| :clap:**Accepted**
+| https://lore.kernel.org/linux-pci/20260109040756.731169-1-inochiama@gmail.com/[v1]
+|
+| Applied on pci/controller/dwc-sophgo. Will be picked by 6.20.
 
 |===

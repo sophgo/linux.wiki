@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Jan/15/2026]**
+**[Last updated: Jan/21/2026]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -260,6 +260,13 @@ Notes:
 |
 |
 
+2+| I2S/Audio
+| Jan/20/2026
+| Under Review
+| https://lore.kernel.org/sophgo/20260120-cv1800b-i2s-driver-v4-0-6ef787dc6426@gmail.com/[v4]
+|
+|
+
 |===
 
 .Board Status
@@ -357,9 +364,9 @@ Notes:
 | Applied to dt/riscv, will be picked in 6.20
 
 2+| riscv: sophgo: allow DMA multiplexer set channel number for DMA controller
-| Dec/15/2025
+| Jan/20/2025
 | Under review
-| https://lore.kernel.org/sophgo/20251214224601.598358-1-inochiama@gmail.com/[v2]
+| https://lore.kernel.org/linux-riscv/20260120013706.436742-1-inochiama@gmail.com/[v3]
 |
 |
 
@@ -580,10 +587,10 @@ Notes:
 
 2+| riscv: dts: Move plic/clint into sg2042-cpu and sort peripherals by addresses.
 | Jan/13/2026
-| Under review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20260113023828.790136-1-inochiama@gmail.com/[v1]
 |
-|
+| Applied to sophgo/dt/riscv, will be picked by 6.20.
 
 |===
 
@@ -799,5 +806,12 @@ Notes:
 | https://lore.kernel.org/linux-pci/20260109040756.731169-1-inochiama@gmail.com/[v1]
 |
 | Applied on pci/controller/dwc-sophgo. Will be picked by 6.20.
+
+2+| riscv: dts: sophgo: sg2044: Add "b" ISA extension
+| Jan/15/2026
+| :clap:**Accepted**
+| https://lore.kernel.org/linux-riscv/20260115-adding-b-dtsi-v2-3-254dd61cf947@riscstar.com/[v2]
+|
+| Applied on sophgo/dt/riscv. Will be picked by 6.20.
 
 |===

@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Jan/21/2026]**
+**[Last updated: Feb/28/2026]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -265,7 +265,7 @@ Notes:
 | Under Review
 | https://lore.kernel.org/sophgo/20260120-cv1800b-i2s-driver-v4-0-6ef787dc6426@gmail.com/[v4]
 |
-|
+| drivers part [1/6]~[5/6] are applied on sound/for-next, dts part still need some improvement
 
 |===
 
@@ -360,16 +360,15 @@ Notes:
 | Nov/27/2025
 | :clap:**Accepted**
 | https://lore.kernel.org/sophgo/20251126172115.1894190-2-stavinsky@gmail.com/[v1]
+| 7.0
 |
-| Applied to dt/riscv, will be picked in 6.20
 
 2+| riscv: sophgo: allow DMA multiplexer set channel number for DMA controller
-| Jan/20/2025
-| Under review
-| https://lore.kernel.org/linux-riscv/20260120013706.436742-1-inochiama@gmail.com/[v3]
+| Feb/25/2025
+| :clap:**Accepted**
+| https://lore.kernel.org/sophgo/20260225104042.1138901-1-inochiama@gmail.com/[v4]
 |
-|
-
+| Driver/bindings are applied by Vinod, dts part is applied by sophgo/dt/riscv. Expected to be picked by 7.1
 |===
 
 === SG2042
@@ -511,8 +510,8 @@ Notes:
 | Jan/07/2026
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20260107112922.20013-1-michael@orlitzky.com/[v2]
-|
-| Applied on sophgo/dt/riscv, will picked by 6.20. Thank you, Michael Orlitzky
+| 7.0
+| Thank you, Michael Orlitzky
 
 |===
 
@@ -579,18 +578,18 @@ Notes:
 |
 
 2+| PCI/sg2042: Avoid L0s and L1 on Sophgo 2042 PCIe Root Ports
-| Jan/09/2026
+| Feb/27/2026
 | Under review
-| https://lore.kernel.org/linux-pci/20260109040756.731169-2-inochiama@gmail.com/[v1]
+| https://lore.kernel.org/linux-pci/20260227181925.52475-1-me@ziyao.cc/[v2]
 |
-|
+| Yao Zi took this work from Inochi and continue. Thank you Yao.
 
 2+| riscv: dts: Move plic/clint into sg2042-cpu and sort peripherals by addresses.
 | Jan/13/2026
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20260113023828.790136-1-inochiama@gmail.com/[v1]
+| v7.0
 |
-| Applied to sophgo/dt/riscv, will be picked by 6.20.
 
 |===
 
@@ -804,14 +803,14 @@ Notes:
 | Jan/09/2026
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-pci/20260109040756.731169-1-inochiama@gmail.com/[v1]
+| 7.0
 |
-| Applied on pci/controller/dwc-sophgo. Will be picked by 6.20.
 
 2+| riscv: dts: sophgo: sg2044: Add "b" ISA extension
 | Jan/15/2026
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20260115-adding-b-dtsi-v2-3-254dd61cf947@riscstar.com/[v2]
+| 7.0
 |
-| Applied on sophgo/dt/riscv. Will be picked by 6.20.
 
 |===

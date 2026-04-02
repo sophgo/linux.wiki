@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Feb/28/2026]**
+**[Last updated: Apr/02/2026]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -283,9 +283,9 @@ Notes:
 
 | https://milkv.io/docs/duo/getting-started/duos[Duo-S]
 | Minimal
-| Oct/28/2025
+| Mar/28/2026
 | Under Review
-| https://lore.kernel.org/linux-riscv/20251029001052.36774-1-josh.milas@gmail.com/[v3]
+| https://lore.kernel.org/linux-riscv/20260328173450.219664-1-josh.milas@gmail.com/[v4]
 |
 | Resurreced, old serials see https://lore.kernel.org/linux-riscv/20240421055710.143617-1-michael.opdenacker@bootlin.com/[v6]
 
@@ -582,7 +582,7 @@ Notes:
 | Under review
 | https://lore.kernel.org/linux-pci/20260227181925.52475-1-me@ziyao.cc/[v2]
 |
-| Yao Zi took this work from Inochi and continue. Thank you Yao.
+| Yao Zi took this work from Inochi and continue. Thank you Yao. Maintainer provide some suggestions, need revision.
 
 2+| riscv: dts: Move plic/clint into sg2042-cpu and sort peripherals by addresses.
 | Jan/13/2026
@@ -590,6 +590,27 @@ Notes:
 | https://lore.kernel.org/linux-riscv/20260113023828.790136-1-inochiama@gmail.com/[v1]
 | v7.0
 |
+
+2+| riscv: sophgo: sg2042: Enable PCIe DMA coherence
+| Apr/1/2026
+| Under Review
+| https://lore.kernel.org/linux-riscv/20260331171248.973014-1-gaohan@iscas.ac.cn/[v1]
+|
+| With recent https://github.com/sophgo/edk2-non-osi/commit/017a5aea26a066fd2bf501b7893937183165af36/[firmware updates], it allows to use DMA coherent.
+
+2+| PCI: Allow disabling port services on broken root ports
+| Apr/1/2026
+| Under Review
+| https://lore.kernel.org/linux-riscv/20260331175658.1015829-1-gaohan@iscas.ac.cn/[v1]
+|
+| This fix is common but was found on SG2042, so log here.
+
+2+| pinctrl: sophgo: Fix SoC module in the module description string
+| Apr/1/2026
+| Under Review
+| https://lore.kernel.org/sophgo/20260401003552.363205-1-inochiama@gmail.com/[v1]
+|
+| Also fix similar issue for SG2044. Do not repeat records.
 
 |===
 

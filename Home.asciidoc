@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Apr/16/2026]**
+**[Last updated: Apr/30/2026]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -365,10 +365,10 @@ Notes:
 
 2+| riscv: sophgo: allow DMA multiplexer set channel number for DMA controller
 | Feb/25/2025
-| :clap:**Accepted**
-| https://lore.kernel.org/sophgo/20260225104042.1138901-1-inochiama@gmail.com/[v4]
+| Under Review
+| https://lore.kernel.org/linux-riscv/20260426012921.673953-1-inochiama@gmail.com/[v5]
 |
-| Driver/bindings are applied by Vinod, dts part is applied by sophgo/dt/riscv. Expected to be picked by 7.1
+| Driver/bindings are applied by Vinod, dts part is applied by sophgo/dt/riscv, but rejected when PR, revised to v5.
 |===
 
 === SG2042
@@ -581,14 +581,14 @@ Notes:
 | Apr/05/2026
 | :clap:**Accepted**
 | https://lore.kernel.org/lkml/20260405154154.46829-1-me@ziyao.cc/[v3]
-|
-| Yao Zi took this work from Inochi and continue. Thank you Yao. Applied by pci, may be picked by next 7.1.
+| 7.1
+| Yao Zi took this work from Inochi and continue. Thank you Yao.
 
 2+| riscv: dts: Move plic/clint into sg2042-cpu and sort peripherals by addresses.
 | Jan/13/2026
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20260113023828.790136-1-inochiama@gmail.com/[v1]
-| v7.0
+| 7.0
 |
 
 2+| riscv: sophgo: sg2042: Enable PCIe DMA coherence
@@ -609,13 +609,13 @@ Notes:
 | Apr/1/2026
 | :clap:**Accepted**
 | https://lore.kernel.org/sophgo/20260401003552.363205-1-inochiama@gmail.com/[v1]
-|
-| Also fix similar issue for SG2044. Do not repeat records. Applied by pinctrl, may be picked in v7.1.
+| 7.1
+| Also fix similar issue for SG2044. Do not repeat records.
 
 2+| riscv: dts: sophgo: Fix CPU unit address for SG2042/SG2044
-| Apr/07/2026
+| Apr/26/2026
 | Under Review
-| https://lore.kernel.org/lkml/20260406232655.144043-1-inochiama@gmail.com/[v1]
+| https://lore.kernel.org/linux-riscv/20260426013449.694435-1-inochiama@gmail.com/[v2]
 |
 | Also fix similar issue for SG2044. Do not repeat records.
 

@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Apr/30/2026]**
+**[Last updated: Jun/03/2026]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -285,9 +285,9 @@ Notes:
 | Minimal
 | Apr/03/2026
 | Under Review
-| https://lore.kernel.org/linux-riscv/20260403111516.379795-1-josh.milas@gmail.com/[v5]
+| https://lore.kernel.org/linux-riscv/20260530173347.33533-1-josh.milas@gmail.com/[v5]
 |
-| Resurreced, old serials see https://lore.kernel.org/linux-riscv/20240421055710.143617-1-michael.opdenacker@bootlin.com/[v6]
+| Resurreced, old serials see https://lore.kernel.org/linux-riscv/20240421055710.143617-1-michael.opdenacker@bootlin.com/[v6]. Bindings part have been applied on sophgo/for-next, expected to be in v7.2, others are still need improving.
 
 | https://milkv.io/docs/duo/getting-started/duo-module-01[Duo Module 01 EVB]
 | Minimal (arm64 mode)
@@ -364,11 +364,11 @@ Notes:
 |
 
 2+| riscv: sophgo: allow DMA multiplexer set channel number for DMA controller
-| Feb/25/2025
+| May/11/2026
 | Under Review
-| https://lore.kernel.org/linux-riscv/20260426012921.673953-1-inochiama@gmail.com/[v5]
+| https://lore.kernel.org/linux-riscv/20260511063818.463877-1-inochiama@gmail.com/[v6]
 |
-| Driver/bindings are applied by Vinod, dts part is applied by sophgo/dt/riscv, but rejected when PR, revised to v5.
+| Driver/bindings are applied by Vinod, dts part is applied by sophgo/dt/riscv, but rejected when PR due to not compatible with old code. Continue revising.
 |===
 
 === SG2042
@@ -593,10 +593,10 @@ Notes:
 
 2+| riscv: sophgo: sg2042: Enable PCIe DMA coherence
 | Apr/1/2026
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20260331171248.973014-1-gaohan@iscas.ac.cn/[v1]
 |
-| With recent https://github.com/sophgo/edk2-non-osi/commit/017a5aea26a066fd2bf501b7893937183165af36/[firmware updates], it allows to use DMA coherent.
+| With recent https://github.com/sophgo/edk2-non-osi/commit/017a5aea26a066fd2bf501b7893937183165af36/[firmware updates], it allows to use DMA coherent. Applied on sophgo/for-next, expected to see in v7.2
 
 2+| PCI: Allow disabling port services on broken root ports
 | Apr/1/2026
@@ -614,17 +614,17 @@ Notes:
 
 2+| riscv: dts: sophgo: Fix CPU unit address for SG2042/SG2044
 | Apr/26/2026
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20260426013449.694435-1-inochiama@gmail.com/[v2]
 |
-| Also fix similar issue for SG2044. Do not repeat records.
+| Also fix similar issue for SG2044. Do not repeat records. Picked by sophgo/for-next, expected to be in v7.2.
 
 2+| riscv: dts: sophgo: reduce SG2042 MSI count to 16
 | Apr/08/2026
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/lkml/20260407160143.1182430-1-zhengxingda@iscas.ac.cn/[v1]
 |
-|
+| Picked by sophgo/for-next, expected to be in v7.2.
 
 
 |===

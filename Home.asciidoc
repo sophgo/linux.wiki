@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Jun/03/2026]**
+**[Last updated: Jun/11/2026]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -279,6 +279,14 @@ Notes:
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20231006121449.721-1-jszhang@kernel.org/[v2]
 | 6.7
+|
+
+| https://milkv.io/duo[Duo 256M]
+| Minimal
+| Jun/10/2026
+| Under review
+| https://lore.kernel.org/sophgo/20260610121026.1517621-1-chenyou910331@gmail.com/[v2]
+|
 |
 
 | https://milkv.io/docs/duo/getting-started/duos[Duo-S]
@@ -848,5 +856,12 @@ Notes:
 | https://lore.kernel.org/linux-riscv/20260115-adding-b-dtsi-v2-3-254dd61cf947@riscstar.com/[v2]
 | 7.0
 |
+
+2+| riscv: dts: sophgo: sg2044: Add Zic64b ISA extension
+| Jun/03/2026
+| Under Review
+| https://lore.kernel.org/linux-riscv/20260603-rva23u64-hwprobe-v2-v3-11-5529a7b28384@gmail.com/[v3]
+|
+| This patch is part of https://lore.kernel.org/linux-riscv/20260603-rva23u64-hwprobe-v2-v3-0-5529a7b28384@gmail.com/[riscv: hwprobe: Expose RVA23U64 base behavior].
 
 |===

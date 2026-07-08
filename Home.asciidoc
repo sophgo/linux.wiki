@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Jun/11/2026]**
+**[Last updated: Jul/08/2026]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -291,9 +291,9 @@ Notes:
 
 | https://milkv.io/docs/duo/getting-started/duos[Duo-S]
 | Minimal
-| Apr/03/2026
+| Jun/15/2026
 | Under Review
-| https://lore.kernel.org/linux-riscv/20260530173347.33533-1-josh.milas@gmail.com/[v5]
+| https://lore.kernel.org/linux-riscv/20260615120324.1527881-1-josh.milas@gmail.com/[v6]
 |
 | Resurreced, old serials see https://lore.kernel.org/linux-riscv/20240421055710.143617-1-michael.opdenacker@bootlin.com/[v6]. Bindings part have been applied on sophgo/for-next, expected to be in v7.2, others are still need improving.
 
@@ -603,8 +603,8 @@ Notes:
 | Apr/1/2026
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20260331171248.973014-1-gaohan@iscas.ac.cn/[v1]
-|
-| With recent https://github.com/sophgo/edk2-non-osi/commit/017a5aea26a066fd2bf501b7893937183165af36/[firmware updates], it allows to use DMA coherent. Applied on sophgo/for-next, expected to see in v7.2
+| 7.2
+| With recent https://github.com/sophgo/edk2-non-osi/commit/017a5aea26a066fd2bf501b7893937183165af36/[firmware updates], it allows to use DMA coherent.
 
 2+| PCI: Allow disabling port services on broken root ports
 | Apr/1/2026
@@ -624,15 +624,15 @@ Notes:
 | Apr/26/2026
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20260426013449.694435-1-inochiama@gmail.com/[v2]
+| 7.2
 |
-| Also fix similar issue for SG2044. Do not repeat records. Picked by sophgo/for-next, expected to be in v7.2.
 
 2+| riscv: dts: sophgo: reduce SG2042 MSI count to 16
 | Apr/08/2026
 | :clap:**Accepted**
 | https://lore.kernel.org/lkml/20260407160143.1182430-1-zhengxingda@iscas.ac.cn/[v1]
+| 7.2
 |
-| Picked by sophgo/for-next, expected to be in v7.2.
 
 
 |===
@@ -862,6 +862,6 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-riscv/20260603-rva23u64-hwprobe-v2-v3-11-5529a7b28384@gmail.com/[v3]
 |
-| This patch is part of https://lore.kernel.org/linux-riscv/20260603-rva23u64-hwprobe-v2-v3-0-5529a7b28384@gmail.com/[riscv: hwprobe: Expose RVA23U64 base behavior].
+| This patch is part of https://lore.kernel.org/linux-riscv/20260611-rva23u64-hwprobe-v2-v4-0-3f01a2449488@gmail.com/[riscv: hwprobe: Expose RVA23U64 base behavior].
 
 |===

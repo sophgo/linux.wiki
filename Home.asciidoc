@@ -862,6 +862,6 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-riscv/20260603-rva23u64-hwprobe-v2-v3-11-5529a7b28384@gmail.com/[v3]
 |
-| This patch is part of https://lore.kernel.org/linux-riscv/20260611-rva23u64-hwprobe-v2-v4-0-3f01a2449488@gmail.com/[riscv: hwprobe: Expose RVA23U64 base behavior].
+| This patch is part of https://lore.kernel.org/linux-riscv/20260701-rva23u64-hwprobe-v2-v5-0-2c61f94a695a@gmail.com/[riscv: hwprobe: Expose RVA23U64 base behavior], which has been picked by riscv/linux.git (fixes).
 
 |===

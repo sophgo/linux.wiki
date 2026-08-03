@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Jul/08/2026]**
+**[Last updated: Aug/03/2026]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -283,19 +283,19 @@ Notes:
 
 | https://milkv.io/duo[Duo 256M]
 | Minimal
-| Jun/10/2026
-| Under review
-| https://lore.kernel.org/sophgo/20260610121026.1517621-1-chenyou910331@gmail.com/[v2]
+| Jul/26/2026
+| :clap:**Accepted**
+| https://lore.kernel.org/sophgo/20260725175346.139173-1-chenyou910331@gmail.com/[v5]
 |
-|
+| Applied by sophgo/dt/riscv, expected to be picked by v7.3.
 
 | https://milkv.io/docs/duo/getting-started/duos[Duo-S]
 | Minimal
 | Jun/15/2026
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20260615120324.1527881-1-josh.milas@gmail.com/[v6]
 |
-| Resurreced, old serials see https://lore.kernel.org/linux-riscv/20240421055710.143617-1-michael.opdenacker@bootlin.com/[v6]. Bindings part have been applied on sophgo/for-next, expected to be in v7.2, others are still need improving.
+| Resurreced, old serials see https://lore.kernel.org/linux-riscv/20240421055710.143617-1-michael.opdenacker@bootlin.com/[v6]. Bindings part have been applied in v7.2; dts part are picked by sophgo/dt/arm and sophgo/dt/riscv, expecetd to be applied in v7.3.
 
 | https://milkv.io/docs/duo/getting-started/duo-module-01[Duo Module 01 EVB]
 | Minimal (arm64 mode)
@@ -373,10 +373,10 @@ Notes:
 
 2+| riscv: sophgo: allow DMA multiplexer set channel number for DMA controller
 | May/11/2026
-| Under Review
+| :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20260511063818.463877-1-inochiama@gmail.com/[v6]
 |
-| Driver/bindings are applied by Vinod, dts part is applied by sophgo/dt/riscv, but rejected when PR due to not compatible with old code. Continue revising.
+| Revised to meet compatible requirement. Binding part is applied by Vinod, dts part is applied by sophgo/dt/riscv. Expected to be picked by v7.3.
 |===
 
 === SG2042

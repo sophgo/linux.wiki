@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Aug/03/2026]**
+**[Last updated: Sep/02/2026]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -286,16 +286,16 @@ Notes:
 | Jul/26/2026
 | :clap:**Accepted**
 | https://lore.kernel.org/sophgo/20260725175346.139173-1-chenyou910331@gmail.com/[v5]
+| 7.3
 |
-| Applied by sophgo/dt/riscv, expected to be picked by v7.3.
 
 | https://milkv.io/docs/duo/getting-started/duos[Duo-S]
 | Minimal
 | Jun/15/2026
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20260615120324.1527881-1-josh.milas@gmail.com/[v6]
-|
-| Resurreced, old serials see https://lore.kernel.org/linux-riscv/20240421055710.143617-1-michael.opdenacker@bootlin.com/[v6]. Bindings part have been applied in v7.2; dts part are picked by sophgo/dt/arm and sophgo/dt/riscv, expecetd to be applied in v7.3.
+| 7.3
+| Resurreced, old serials see https://lore.kernel.org/linux-riscv/20240421055710.143617-1-michael.opdenacker@bootlin.com/[v6].
 
 | https://milkv.io/docs/duo/getting-started/duo-module-01[Duo Module 01 EVB]
 | Minimal (arm64 mode)
@@ -375,8 +375,8 @@ Notes:
 | May/11/2026
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20260511063818.463877-1-inochiama@gmail.com/[v6]
+| 7.3
 |
-| Revised to meet compatible requirement. Binding part is applied by Vinod, dts part is applied by sophgo/dt/riscv. Expected to be picked by v7.3.
 |===
 
 === SG2042
@@ -858,10 +858,17 @@ Notes:
 |
 
 2+| riscv: dts: sophgo: sg2044: Add Zic64b ISA extension
-| Jun/03/2026
+| Aug/12/2026
 | Under Review
-| https://lore.kernel.org/linux-riscv/20260603-rva23u64-hwprobe-v2-v3-11-5529a7b28384@gmail.com/[v3]
+| https://lore.kernel.org/sophgo/20260812-rva23u64-hwprobe-v2-v6-7-c985af3256b8@oss.qualcomm.com/[v6]
 |
-| This patch is part of https://lore.kernel.org/linux-riscv/20260701-rva23u64-hwprobe-v2-v5-0-2c61f94a695a@gmail.com/[riscv: hwprobe: Expose RVA23U64 base behavior], which has been picked by riscv/linux.git (fixes).
+| This patch is part of https://lore.kernel.org/sophgo/20260812-rva23u64-hwprobe-v2-v6-0-c985af3256b8@oss.qualcomm.com/[riscv: hwprobe: Expose RVA23U64 base behavior]
+
+2+| riscv: dts: sophgo: sg2044: srd3: add spifmc node
+| Sep/02/2026
+| Under Review
+| https://lore.kernel.org/linux-riscv/20260902-sg2044-dts-v1-1-aa1fd1a4ec0d@iscas.ac.cn//[v1]
+|
+|
 
 |===

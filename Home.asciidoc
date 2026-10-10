@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Sep/02/2026]**
+**[Last updated: Oct/10/2026]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -377,6 +377,21 @@ Notes:
 | https://lore.kernel.org/linux-riscv/20260511063818.463877-1-inochiama@gmail.com/[v6]
 | 7.3
 |
+
+2+| Do not reserve memory for coprocessor FW
+| Sep/21/2026
+| :clap:**Accepted**
+| https://lore.kernel.org/sophgo/20260921-sophgo-remove-coprocessor-node-v1-0-ace29446b327@gmail.com//[v1]
+|
+| Applied by sophgo/for-next, expected to be in 7.4
+
+2+| riscv: dts: sophgo: Milk-V Duo 256M ethernet support
+| Oct/05/2026
+| :clap:**Accepted**
+| https://lore.kernel.org/linux-riscv/20261005093749.645014-1-chenyou910331@gmail.com/[v3]
+|
+| Applied by sophgo/for-next, expected to be in 7.4
+
 |===
 
 === SG2042
@@ -634,6 +649,13 @@ Notes:
 | 7.2
 |
 
+2+| riscv: dts: sophgo: Limit SG2042 SPI NOR to 12.5 MHz
+| Oct/01/2026
+| :clap:**Accepted**
+| https://lore.kernel.org/sophgo/20261001-fix-sg204xspi-v2-4-014dbaf22b5e@iscas.ac.cn/[v2]
+|
+| Applied by sophgo/for-next, expected to be in 7.4
+
 
 |===
 
@@ -864,11 +886,11 @@ Notes:
 |
 | This patch is part of https://lore.kernel.org/sophgo/20260812-rva23u64-hwprobe-v2-v6-0-c985af3256b8@oss.qualcomm.com/[riscv: hwprobe: Expose RVA23U64 base behavior]
 
-2+| riscv: dts: sophgo: sg2044: srd3: add spifmc node
-| Sep/02/2026
-| Under Review
-| https://lore.kernel.org/linux-riscv/20260902-sg2044-dts-v1-1-aa1fd1a4ec0d@iscas.ac.cn//[v1]
+2+| riscv: dts: sophgo: Enable SPI NOR on SRD3-10
+| Oct/01/2026
+| :clap:**Accepted**
+| https://lore.kernel.org/sophgo/20261001-fix-sg204xspi-v2-3-014dbaf22b5e@iscas.ac.cn/[v2]
 |
-|
+| Applied by sophgo/for-next, expected to be in 7.4
 
 |===

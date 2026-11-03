@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Oct/10/2026]**
+**[Last updated: Nov/03/2026]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -48,7 +48,7 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-riscv/20231119131332.999-1-jszhang@kernel.org/[v1]
 |
-| Inactive
+| Yuxuan Zeng <djmolq@gmail.com> would like to take over this work, thank you Yuxuan Zeng.
 
 2+| Top syscon
 | Nov/01/2025
@@ -120,7 +120,7 @@ Notes:
 | Under Review
 | https://lore.kernel.org/linux-pwm/20250509-pwm_sophgo-v8-0-cfaebeb8ee17@bootlin.com/[v8]
 |
-| Thomas Bonnefille <thomas.bonnefille@bootlin.com> has taken over and continue this work. Inochi suggest to reuse upstreamed sg2042 pwm drivers becasue they share the same IP from sophgo.
+| Hiago De Franco <hfranco@baylibre.com> would like to take over this work, thank you Hiago. See https://lore.kernel.org/sophgo/DMFT97DWMREU.2S2E4MOTT54I7@bootlin.com//[email].
 
 2+| SysCtrl
 | Feb/14/2024
@@ -381,16 +381,16 @@ Notes:
 2+| Do not reserve memory for coprocessor FW
 | Sep/21/2026
 | :clap:**Accepted**
-| https://lore.kernel.org/sophgo/20260921-sophgo-remove-coprocessor-node-v1-0-ace29446b327@gmail.com//[v1]
+| https://lore.kernel.org/sophgo/20260921-sophgo-remove-coprocessor-node-v1-0-ace29446b327@gmail.com/[v1]
+| 7.4
 |
-| Applied by sophgo/for-next, expected to be in 7.4
 
 2+| riscv: dts: sophgo: Milk-V Duo 256M ethernet support
 | Oct/05/2026
 | :clap:**Accepted**
 | https://lore.kernel.org/linux-riscv/20261005093749.645014-1-chenyou910331@gmail.com/[v3]
+| 7.4
 |
-| Applied by sophgo/for-next, expected to be in 7.4
 
 |===
 
@@ -653,8 +653,8 @@ Notes:
 | Oct/01/2026
 | :clap:**Accepted**
 | https://lore.kernel.org/sophgo/20261001-fix-sg204xspi-v2-4-014dbaf22b5e@iscas.ac.cn/[v2]
+| 7.4
 |
-| Applied by sophgo/for-next, expected to be in 7.4
 
 
 |===
@@ -786,6 +786,13 @@ Notes:
 | 6.17
 |
 
+2+| eFuse
+| Oct/14/2026
+| Under Review
+| https://lore.kernel.org/sophgo/20261014074516.240247-1-inochiama@gmail.com/[v1]
+|
+|
+
 |===
 
 .Board Status
@@ -890,7 +897,7 @@ Notes:
 | Oct/01/2026
 | :clap:**Accepted**
 | https://lore.kernel.org/sophgo/20261001-fix-sg204xspi-v2-3-014dbaf22b5e@iscas.ac.cn/[v2]
+| 7.4
 |
-| Applied by sophgo/for-next, expected to be in 7.4
 
 |===

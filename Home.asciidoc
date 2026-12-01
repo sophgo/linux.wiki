@@ -2,7 +2,7 @@ Welcome to the Sophgo linux wiki!
 
 **This wiki will collect activities related to Linux upstream for Sophgo products.**
 
-**[Last updated: Nov/03/2026]**
+**[Last updated: Dec/01/2026]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -116,11 +116,11 @@ Notes:
 |
 
 2+| PWM
-| May/09/2024
+| Nov/17/2026
 | Under Review
-| https://lore.kernel.org/linux-pwm/20250509-pwm_sophgo-v8-0-cfaebeb8ee17@bootlin.com/[v8]
+| https://lore.kernel.org/linux-riscv/20261117-milkv-duo-pwm-v1-0-3f1786ea57b7@baylibre.com/[v1]
 |
-| Hiago De Franco <hfranco@baylibre.com> would like to take over this work, thank you Hiago. See https://lore.kernel.org/sophgo/DMFT97DWMREU.2S2E4MOTT54I7@bootlin.com//[email].
+| Hiago De Franco <hfranco@baylibre.com> would like to take over this work, thank you Hiago. See https://lore.kernel.org/sophgo/DMFT97DWMREU.2S2E4MOTT54I7@bootlin.com//[email]. Old patchsets archived https://lore.kernel.org/linux-pwm/20250509-pwm_sophgo-v8-0-cfaebeb8ee17@bootlin.com/[v8]
 
 2+| SysCtrl
 | Feb/14/2024
@@ -392,6 +392,20 @@ Notes:
 | 7.4
 |
 
+2+| riscv: dts: sophgo: add cv1800b ethernet support overlay
+| Nov/04/2026
+| Under Review
+| https://lore.kernel.org/sophgo/20261104-milkv-duo-eth-overlay-v2-0-e3d2d39cf229@baylibre.com/[v2]
+|
+|
+
+2+| usb: dwc2: Add USB DRD support on CV1800 Series SoC
+| Nov/10/2026
+| Under Review
+| https://lore.kernel.org/sophgo/20261110070627.217946-1-inochiama@gmail.com/[v1]
+|
+|
+
 |===
 
 === SG2042
@@ -656,6 +670,19 @@ Notes:
 | 7.4
 |
 
+2+|clk: sophgo: sg2042: Keep gates used by firmware enabled
+| Nov/22/2026
+| Under Review
+| https://lore.kernel.org/sophgo/20261122-b4-sg2042-efi-rtc-v2-0-6d087e03e4e8@iscas.ac.cn/[v2]
+|
+|
+
+2+|riscv: dts: sophgo: Enable the RTC on SG2042 EVB v1/v2
+| Nov/22/2026
+| Under Review
+| https://lore.kernel.org/sophgo/20261122-sg2042-evb-rtc-v1-0-f222c64cc7b9@iscas.ac.cn/[v1]
+|
+|
 
 |===
 
@@ -787,9 +814,9 @@ Notes:
 |
 
 2+| eFuse
-| Oct/14/2026
+| Nov/24/2026
 | Under Review
-| https://lore.kernel.org/sophgo/20261014074516.240247-1-inochiama@gmail.com/[v1]
+| https://lore.kernel.org/sophgo/20261124072924.556678-1-inochiama@gmail.com/[v2]
 |
 |
 
@@ -898,6 +925,13 @@ Notes:
 | :clap:**Accepted**
 | https://lore.kernel.org/sophgo/20261001-fix-sg204xspi-v2-3-014dbaf22b5e@iscas.ac.cn/[v2]
 | 7.4
+|
+
+2+| riscv: dts: sophgo: sophgo-srd3-10: Increase PHY reset deassert delay
+| Dec/01/2026
+| Under Review
+| https://lore.kernel.org/linux-riscv/20261201-srd3-10-phy-reset-v1-1-8ed7d97ee80c@iscas.ac.cn/[v1]
+|
 |
 
 |===
